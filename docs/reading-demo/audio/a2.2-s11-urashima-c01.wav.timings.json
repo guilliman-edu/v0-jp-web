@@ -1,0 +1,247 @@
+{
+  "audio_file": "a2.2-s11-urashima-c01.wav",
+  "sample_rate": 44100,
+  "pause_ms": 500,
+  "total_duration_ms": 60109,
+  "sentences": [
+    {
+      "index": 0,
+      "text": "うみのまち",
+      "start_ms": 0,
+      "end_ms": 1669,
+      "duration_ms": 1669,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "うみのまち",
+          "start_ms": 0,
+          "end_ms": 1669,
+          "duration_ms": 1669
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "むかし、うみのちかくのまちに、うらしまたろうというわかいりょうしがいました。",
+      "start_ms": 2169,
+      "end_ms": 8973,
+      "duration_ms": 6804,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "むかし、うみのちかくのまちに、",
+          "start_ms": 2169,
+          "end_ms": 5034,
+          "duration_ms": 2865
+        },
+        {
+          "index": 1,
+          "text": "うらしまたろうというわかいりょうしがいました。",
+          "start_ms": 5284,
+          "end_ms": 8973,
+          "duration_ms": 3689
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "まいにち、ふねでうみへ行って、さかなを取っていました。",
+      "start_ms": 9473,
+      "end_ms": 16222,
+      "duration_ms": 6749,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "まいにち、",
+          "start_ms": 9473,
+          "end_ms": 11212,
+          "duration_ms": 1739
+        },
+        {
+          "index": 1,
+          "text": "ふねでうみへ行って、",
+          "start_ms": 11462,
+          "end_ms": 13537,
+          "duration_ms": 2075
+        },
+        {
+          "index": 2,
+          "text": "さかなを取っていました。",
+          "start_ms": 13787,
+          "end_ms": 16222,
+          "duration_ms": 2435
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "りょうしんとふるいいえに住んでいました。",
+      "start_ms": 16722,
+      "end_ms": 19935,
+      "duration_ms": 3213,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "りょうしんとふるいいえに住んでいました。",
+          "start_ms": 16722,
+          "end_ms": 19935,
+          "duration_ms": 3213
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "あるひ、浦島はまちへ帰りました。",
+      "start_ms": 20435,
+      "end_ms": 24986,
+      "duration_ms": 4551,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "あるひ、",
+          "start_ms": 20435,
+          "end_ms": 21767,
+          "duration_ms": 1332
+        },
+        {
+          "index": 1,
+          "text": "浦島はまちへ帰りました。",
+          "start_ms": 22017,
+          "end_ms": 24986,
+          "duration_ms": 2969
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "そのとき、おとこのこたちがかめをけっていました。",
+      "start_ms": 25486,
+      "end_ms": 31163,
+      "duration_ms": 5677,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "そのとき、",
+          "start_ms": 25486,
+          "end_ms": 27120,
+          "duration_ms": 1634
+        },
+        {
+          "index": 1,
+          "text": "おとこのこたちがかめをけっていました。",
+          "start_ms": 27370,
+          "end_ms": 31163,
+          "duration_ms": 3793
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "「やめてください」と言いましたが、おとこのこたちはやめませんでした。",
+      "start_ms": 31663,
+      "end_ms": 38304,
+      "duration_ms": 6641,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "「やめてください」と言いましたが、",
+          "start_ms": 31663,
+          "end_ms": 34539,
+          "duration_ms": 2876
+        },
+        {
+          "index": 1,
+          "text": "おとこのこたちはやめませんでした。",
+          "start_ms": 34789,
+          "end_ms": 38304,
+          "duration_ms": 3515
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "浦島は「そのかめを売ってください。",
+      "start_ms": 38804,
+      "end_ms": 42284,
+      "duration_ms": 3480,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "浦島は「そのかめを売ってください。",
+          "start_ms": 38804,
+          "end_ms": 42284,
+          "duration_ms": 3480
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "おかねをあげます」と言って、かめを買いました。",
+      "start_ms": 42784,
+      "end_ms": 47626,
+      "duration_ms": 4842,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "おかねをあげます」と言って、",
+          "start_ms": 42784,
+          "end_ms": 45289,
+          "duration_ms": 2505
+        },
+        {
+          "index": 1,
+          "text": "かめを買いました。",
+          "start_ms": 45539,
+          "end_ms": 47626,
+          "duration_ms": 2087
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "浦島はかめをうみへ連れて行って、「うみへ帰ってください」と言いました。",
+      "start_ms": 48126,
+      "end_ms": 54930,
+      "duration_ms": 6804,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "浦島はかめをうみへ連れて行って、",
+          "start_ms": 48126,
+          "end_ms": 51548,
+          "duration_ms": 3422
+        },
+        {
+          "index": 1,
+          "text": "「うみへ帰ってください」と言いました。",
+          "start_ms": 51798,
+          "end_ms": 54930,
+          "duration_ms": 3132
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "かめはうみに入って、いなくなりました。",
+      "start_ms": 55430,
+      "end_ms": 60109,
+      "duration_ms": 4679,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "かめはうみに入って、",
+          "start_ms": 55430,
+          "end_ms": 57912,
+          "duration_ms": 2482
+        },
+        {
+          "index": 1,
+          "text": "いなくなりました。",
+          "start_ms": 58162,
+          "end_ms": 60109,
+          "duration_ms": 1947
+        }
+      ]
+    }
+  ]
+}

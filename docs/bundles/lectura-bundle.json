@@ -3663,6 +3663,652 @@
     "apiVersion": "v1",
     "kind": "ActividadLectura",
     "metadata": {
+      "name": "a2.2-s11-urashima"
+    },
+    "data": {
+      "genero": "practica",
+      "titulo": "浦島太郎",
+      "tituloEs": "Urashima Tarō",
+      "procedencia": "Adaptación educativa de «浦島太郎» de 楠山正雄 (青空文庫, https://www.aozora.gr.jp/cards/000329/files/3390_33153.html).",
+      "modoFurigana": "templado",
+      "furiganaList": [
+        "海",
+        "漁師",
+        "ある日",
+        "亀",
+        "助ける",
+        "たつ",
+        "玉手箱",
+        "守る",
+        "おばあさん",
+        "雲",
+        "むらさき",
+        "ひげ"
+      ],
+      "ilustracion": {
+        "escena": "urashima",
+        "alt": "Urashima Tarō, joven pescador con hachimaki blanco y kimono azul, de pie en la arena junto a una tortuga verde; sostiene una caña de pescar y apoya la mano en la tortuga; al fondo, el mar con una barca de vela y el sol pálido.",
+        "ruta": "lectura/imagenes/a2.2-s11-urashima.webp"
+      },
+      "nombres_propios": [
+        {
+          "literal": "浦島太郎",
+          "lectura": "うらしまたろう",
+          "significado": "Urashima Tarō"
+        },
+        {
+          "literal": "乙姫",
+          "lectura": "おとひめ",
+          "significado": "Otohime"
+        },
+        {
+          "literal": "竜宮",
+          "lectura": "りゅうぐう",
+          "significado": "el palacio del dragón"
+        }
+      ],
+      "preguntas": [
+        "浦島は、なぜ男の子たちにお金をあげましたか。",
+        "亀は、浦島をどこへ連れて行きましたか。",
+        "乙姫は、浦島に何を見せてくれましたか。",
+        "浦島は、どうして家へ帰りたくなりましたか。",
+        "乙姫は、玉手箱のことを何と言いましたか。",
+        "浦島が玉手箱を開けたとき、どうなりましたか。"
+      ],
+      "preguntasEs": [
+        "¿Por qué le dio Urashima dinero a los niños?",
+        "¿Adónde llevó la tortuga a Urashima?",
+        "¿Qué le mostró Otohime a Urashima?",
+        "¿Por qué sintió Urashima ganas de volver a casa?",
+        "¿Qué dijo Otohime sobre la caja mágica?",
+        "¿Qué le pasó a Urashima cuando abrió la caja mágica?"
+      ],
+      "vocabulario": [
+        {
+          "literal": "昔",
+          "lectura": "むかし",
+          "significado": "hace mucho tiempo, tiempos pasados"
+        },
+        {
+          "literal": "海",
+          "lectura": "うみ",
+          "significado": "mar",
+          "exclusion": true
+        },
+        {
+          "literal": "近く",
+          "lectura": "ちかく",
+          "significado": "cerca, alrededores"
+        },
+        {
+          "literal": "町",
+          "lectura": "まち",
+          "significado": "pueblo"
+        },
+        {
+          "literal": "漁師",
+          "lectura": "りょうし",
+          "significado": "pescador",
+          "exclusion": true
+        },
+        {
+          "literal": "毎日",
+          "lectura": "まいにち",
+          "significado": "todos los días"
+        },
+        {
+          "literal": "船",
+          "lectura": "ふね",
+          "significado": "barco, nave"
+        },
+        {
+          "literal": "行く",
+          "lectura": "いく",
+          "significado": "ir"
+        },
+        {
+          "literal": "魚",
+          "lectura": "さかな",
+          "significado": "pescado"
+        },
+        {
+          "literal": "取る",
+          "lectura": "とる",
+          "significado": "tomar (clase), obtener"
+        },
+        {
+          "literal": "両親",
+          "lectura": "りょうしん",
+          "significado": "padres"
+        },
+        {
+          "literal": "古い",
+          "lectura": "ふるい",
+          "significado": "viejo, antiguo"
+        },
+        {
+          "literal": "若い",
+          "lectura": "わかい",
+          "significado": "joven"
+        },
+        {
+          "literal": "家",
+          "lectura": "いえ",
+          "significado": "casa"
+        },
+        {
+          "literal": "住む",
+          "lectura": "すむ",
+          "significado": "vivir (residir)"
+        },
+        {
+          "literal": "ある",
+          "lectura": "ある",
+          "significado": "haber"
+        },
+        {
+          "literal": "ある日",
+          "lectura": "あるひ",
+          "significado": "un día",
+          "exclusion": true
+        },
+        {
+          "literal": "帰る",
+          "lectura": "かえる",
+          "significado": "volver a casa"
+        },
+        {
+          "literal": "男の子",
+          "lectura": "おとこのこ",
+          "significado": "niño"
+        },
+        {
+          "literal": "亀",
+          "lectura": "かめ",
+          "significado": "tortuga",
+          "exclusion": true
+        },
+        {
+          "literal": "ける",
+          "lectura": "ける",
+          "significado": "patear"
+        },
+        {
+          "literal": "やめる",
+          "lectura": "やめる",
+          "significado": "renunciar, dejar"
+        },
+        {
+          "literal": "言う",
+          "lectura": "いう",
+          "significado": "decir"
+        },
+        {
+          "literal": "売る",
+          "lectura": "うる",
+          "significado": "vender"
+        },
+        {
+          "literal": "お金",
+          "lectura": "おかね",
+          "significado": "dinero"
+        },
+        {
+          "literal": "買う",
+          "lectura": "かう",
+          "significado": "comprar"
+        },
+        {
+          "literal": "連れていく",
+          "lectura": "つれていく",
+          "significado": "llevar a alguien (a un lugar)"
+        },
+        {
+          "literal": "入る",
+          "lectura": "はいる",
+          "significado": "entrar"
+        },
+        {
+          "literal": "いなくなる",
+          "lectura": "いなくなる",
+          "significado": "irse; desaparecer"
+        },
+        {
+          "literal": "二三日",
+          "lectura": "にさんにち",
+          "significado": "dos o tres días"
+        },
+        {
+          "literal": "声",
+          "lectura": "こえ",
+          "significado": "voz"
+        },
+        {
+          "literal": "聞こえる",
+          "lectura": "きこえる",
+          "significado": "oírse, ser audible"
+        },
+        {
+          "literal": "誰",
+          "lectura": "だれ",
+          "significado": "quién"
+        },
+        {
+          "literal": "いる",
+          "lectura": "いる",
+          "significado": "estar, existir (seres vivos)"
+        },
+        {
+          "literal": "前",
+          "lectura": "まえ",
+          "significado": "delante"
+        },
+        {
+          "literal": "後ろ",
+          "lectura": "うしろ",
+          "significado": "detrás"
+        },
+        {
+          "literal": "この間",
+          "lectura": "このあいだ",
+          "significado": "el otro día, recientemente"
+        },
+        {
+          "literal": "お礼",
+          "lectura": "おれい",
+          "significado": "agradecimiento, gratitud"
+        },
+        {
+          "literal": "案内する",
+          "lectura": "あんないする",
+          "significado": "guiar, acompañar, mostrar el camino"
+        },
+        {
+          "literal": "水",
+          "lectura": "みず",
+          "significado": "agua"
+        },
+        {
+          "literal": "中",
+          "lectura": "なか",
+          "significado": "dentro"
+        },
+        {
+          "literal": "遠い",
+          "lectura": "とおい",
+          "significado": "lejano, distante"
+        },
+        {
+          "literal": "下",
+          "lectura": "した",
+          "significado": "debajo"
+        },
+        {
+          "literal": "大きい",
+          "lectura": "おおきい",
+          "significado": "grande"
+        },
+        {
+          "literal": "きれい",
+          "lectura": "きれい",
+          "significado": "bonito, limpio"
+        },
+        {
+          "literal": "女",
+          "lectura": "おんな",
+          "significado": "mujer"
+        },
+        {
+          "literal": "人",
+          "lectura": "ひと",
+          "significado": "persona"
+        },
+        {
+          "literal": "助ける",
+          "lectura": "たすける",
+          "significado": "salvar, auxiliar",
+          "exclusion": true
+        },
+        {
+          "literal": "休む",
+          "lectura": "やすむ",
+          "significado": "descansar / faltar"
+        },
+        {
+          "literal": "お酒",
+          "lectura": "おさけ",
+          "significado": "sake"
+        },
+        {
+          "literal": "飲む",
+          "lectura": "のむ",
+          "significado": "beber"
+        },
+        {
+          "literal": "食べ物",
+          "lectura": "たべもの",
+          "significado": "comida"
+        },
+        {
+          "literal": "歌",
+          "lectura": "うた",
+          "significado": "canción"
+        },
+        {
+          "literal": "歌う",
+          "lectura": "うたう",
+          "significado": "cantar"
+        },
+        {
+          "literal": "踊る",
+          "lectura": "おどる",
+          "significado": "bailar"
+        },
+        {
+          "literal": "部屋",
+          "lectura": "へや",
+          "significado": "habitación, cuarto"
+        },
+        {
+          "literal": "見せる",
+          "lectura": "みせる",
+          "significado": "mostrar, enseñar"
+        },
+        {
+          "literal": "春",
+          "lectura": "はる",
+          "significado": "primavera"
+        },
+        {
+          "literal": "桜",
+          "lectura": "さくら",
+          "significado": "cerezo (flor del cerezo)"
+        },
+        {
+          "literal": "夏",
+          "lectura": "なつ",
+          "significado": "verano"
+        },
+        {
+          "literal": "青い",
+          "lectura": "あおい",
+          "significado": "azul"
+        },
+        {
+          "literal": "葉",
+          "lectura": "は",
+          "significado": "hoja"
+        },
+        {
+          "literal": "秋",
+          "lectura": "あき",
+          "significado": "otoño"
+        },
+        {
+          "literal": "紅葉",
+          "lectura": "こうよう",
+          "significado": "hojas otoñales, colores de otoño"
+        },
+        {
+          "literal": "冬",
+          "lectura": "ふゆ",
+          "significado": "invierno"
+        },
+        {
+          "literal": "白い",
+          "lectura": "しろい",
+          "significado": "blanco"
+        },
+        {
+          "literal": "雪",
+          "lectura": "ゆき",
+          "significado": "nieve"
+        },
+        {
+          "literal": "時間",
+          "lectura": "じかん",
+          "significado": "tiempo"
+        },
+        {
+          "literal": "忘れる",
+          "lectura": "わすれる",
+          "significado": "olvidar"
+        },
+        {
+          "literal": "たつ",
+          "lectura": "たつ",
+          "significado": "pasar (el tiempo)",
+          "exclusion": true
+        },
+        {
+          "literal": "夢",
+          "lectura": "ゆめ",
+          "significado": "sueño"
+        },
+        {
+          "literal": "会う",
+          "lectura": "あう",
+          "significado": "encontrarse"
+        },
+        {
+          "literal": "悲しい",
+          "lectura": "かなしい",
+          "significado": "triste"
+        },
+        {
+          "literal": "わかる",
+          "lectura": "わかる",
+          "significado": "entender"
+        },
+        {
+          "literal": "大切",
+          "lectura": "たいせつ",
+          "significado": "importante, valioso"
+        },
+        {
+          "literal": "玉手箱",
+          "lectura": "たまてばこ",
+          "significado": "caja mágica",
+          "exclusion": true
+        },
+        {
+          "literal": "開ける",
+          "lectura": "あける",
+          "significado": "abrir"
+        },
+        {
+          "literal": "守る",
+          "lectura": "まもる",
+          "significado": "cumplir (una promesa)",
+          "exclusion": true
+        },
+        {
+          "literal": "もらう",
+          "lectura": "もらう",
+          "significado": "recibir (de alguien)"
+        },
+        {
+          "literal": "持っていく",
+          "lectura": "もっていく",
+          "significado": "llevar"
+        },
+        {
+          "literal": "違う",
+          "lectura": "ちがう",
+          "significado": "ser diferente; estar equivocado"
+        },
+        {
+          "literal": "知る",
+          "lectura": "しる",
+          "significado": "llegar a conocer"
+        },
+        {
+          "literal": "なくなる",
+          "lectura": "なくなる",
+          "significado": "perderse; desaparecer"
+        },
+        {
+          "literal": "おばあさん",
+          "lectura": "おばあさん",
+          "significado": "abuela",
+          "exclusion": true
+        },
+        {
+          "literal": "聞く",
+          "lectura": "きく",
+          "significado": "escuchar"
+        },
+        {
+          "literal": "どこ",
+          "lectura": "どこ",
+          "significado": "dónde"
+        },
+        {
+          "literal": "話",
+          "lectura": "はなし",
+          "significado": "historia"
+        },
+        {
+          "literal": "約束",
+          "lectura": "やくそく",
+          "significado": "promesa; cita"
+        },
+        {
+          "literal": "顔",
+          "lectura": "かお",
+          "significado": "cara, rostro"
+        },
+        {
+          "literal": "包む",
+          "lectura": "つつむ",
+          "significado": "envolver"
+        },
+        {
+          "literal": "雲",
+          "lectura": "くも",
+          "significado": "nube",
+          "exclusion": true
+        },
+        {
+          "literal": "むらさき",
+          "lectura": "むらさき",
+          "significado": "morado",
+          "exclusion": true
+        },
+        {
+          "literal": "髪",
+          "lectura": "かみ",
+          "significado": "cabello, pelo"
+        },
+        {
+          "literal": "ひげ",
+          "lectura": "ひげ",
+          "significado": "barba, bigote",
+          "exclusion": true
+        },
+        {
+          "literal": "おじいさん",
+          "lectura": "おじいさん",
+          "significado": "abuelo; anciano"
+        },
+        {
+          "literal": "静か",
+          "lectura": "しずか",
+          "significado": "tranquilo"
+        },
+        {
+          "literal": "色",
+          "lectura": "いろ",
+          "significado": "color"
+        }
+      ],
+      "mapaGramatica": [
+        {
+          "oracion": "そのとき、男の子たちが亀をけっていました。",
+          "alias": "verbo-te-imasu"
+        },
+        {
+          "oracion": "「やめてください」と言いましたが、男の子たちはやめませんでした。",
+          "alias": "conjuncion-adversativa-ga"
+        },
+        {
+          "oracion": "浦島は亀を海へ連れて行って、「海へ帰ってください」と言いました。",
+          "alias": "unir-verbos-te"
+        },
+        {
+          "oracion": "お礼に、竜宮へ案内します」と言って、浦島を海の下へ連れて行ってくれました。",
+          "alias": "dar-recibir-agemasu-moraimasu"
+        },
+        {
+          "oracion": "乙姫は「亀を助けてくれて、ありがとうございました。",
+          "alias": "dar-recibir-agemasu-moraimasu"
+        },
+        {
+          "oracion": "女の人たちが歌って、踊りました。",
+          "alias": "unir-verbos-te"
+        },
+        {
+          "oracion": "それから、乙姫は四つの部屋を見せてくれました。",
+          "alias": "dar-recibir-agemasu-moraimasu"
+        },
+        {
+          "oracion": "ある日、浦島は両親の夢を見て、会いたくなりました。",
+          "alias": "cambio-estado-narimasu"
+        },
+        {
+          "oracion": "約束を守らなければいけません」と言いました。",
+          "alias": "obligacion-nakereba-ikemasen"
+        },
+        {
+          "oracion": "浦島は玉手箱をもらって、亀と海へ帰りました。",
+          "alias": "dar-recibir-agemasu-moraimasu"
+        },
+        {
+          "oracion": "浦島の家はなくなっていました。",
+          "alias": "verbo-te-imasu"
+        },
+        {
+          "oracion": "海へ魚を取りに行って、帰りませんでした。」",
+          "alias": "unir-verbos-te"
+        },
+        {
+          "oracion": "浦島は竜宮へ帰りたくなりました。",
+          "alias": "cambio-estado-narimasu"
+        },
+        {
+          "oracion": "約束を忘れて、玉手箱を開けました。",
+          "alias": "unir-verbos-te"
+        },
+        {
+          "oracion": "浦島は、白い髪と白いひげのおじいさんになりました。",
+          "alias": "cambio-estado-narimasu"
+        },
+        {
+          "oracion": "「あの玉手箱には、私の時間が入っていたんですね。」",
+          "alias": "verbo-te-imasu"
+        },
+        {
+          "oracion": "浦島は、竜宮のことを思い出しました。",
+          "alias": "substantivacion-koto"
+        }
+      ],
+      "referencias": [
+        "forma-te",
+        "usos-forma-te",
+        "forma-simple",
+        "particula-ga",
+        "dar-recibir-agemasu-moraimasu",
+        "obligacion-nakereba-ikemasen"
+      ],
+      "nivel": "A2.2",
+      "texto": "海の町\n昔、海の近くの町に、浦島太郎という若い漁師がいました。毎日、船で海へ行って、魚を取っていました。両親と古い家に住んでいました。\n\nある日、浦島は町へ帰りました。そのとき、男の子たちが亀をけっていました。「やめてください」と言いましたが、男の子たちはやめませんでした。浦島は「その亀を売ってください。お金をあげます」と言って、亀を買いました。\n\n浦島は亀を海へ連れて行って、「海へ帰ってください」と言いました。亀は海に入って、いなくなりました。\n\n\n---\n\n竜宮\n二、三日後、浦島は船で海へ行って、魚を取っていました。そのとき、後ろで「浦島さん」という声が聞こえました。でも、誰もいませんでした。船の近くに、前の亀がいました。\n\n亀は「この間はありがとうございました。お礼に、竜宮へ案内します」と言って、浦島を海の下へ連れて行ってくれました。水の中を遠くまで行きました。そして、きれいで大きい家がありました。そこが竜宮でした。\n\n家の中に、乙姫というきれいな女の人がいました。乙姫は「亀を助けてくれて、ありがとうございました。ここで休んでください」と言いました。\n\nお酒を飲んだり、食べ物を食べたりしました。女の人たちが歌って、踊りました。それから、乙姫は四つの部屋を見せてくれました。春の部屋は桜、夏の部屋は青い葉、秋の部屋は紅葉、冬の部屋は白い雪でした。浦島は、時間を忘れました。\n\n\n---\n\n玉手箱\n三年がたちました。ある日、浦島は両親の夢を見て、会いたくなりました。\n\n「家へ帰りたいです。両親に会いたいです。」\n\n乙姫は悲しくなりましたが、「わかりました。これを持って帰ってください。これは大切な玉手箱です。開けないでください。約束を守らなければいけません」と言いました。\n\n浦島は玉手箱をもらって、亀と海へ帰りました。亀は浦島を海の近くまで連れて行きました。\n\n\n---\n\n三百年\n浦島は町へ帰りました。でも、町は前と違っていました。誰も浦島を知りませんでした。浦島の家はなくなっていました。\n\nおばあさんに聞きました。「浦島太郎の家はどこですか。」おばあさんは言いました。「浦島太郎？三百年前の話です。海へ魚を取りに行って、帰りませんでした。」\n\n「三百年？」と浦島は言いました。\n\n浦島は竜宮へ帰りたくなりました。約束を忘れて、玉手箱を開けました。玉手箱から、むらさき色の雲が出ました。雲は浦島の顔を包みました。そして、いなくなりました。浦島は、白い髪と白いひげのおじいさんになりました。\n\n「あの玉手箱には、私の時間が入っていたんですね。」\n\n海は静かでした。遠くで歌が聞こえました。浦島は、竜宮のことを思い出しました。\n",
+      "textoEs": "El pueblo del mar\nHace mucho tiempo, en un pueblo cerca del mar vivía un joven pescador llamado Urashima Tarō. Todos los días iba al mar en barco y pescaba. Vivía con sus padres en una casa vieja.\n\nUn día, Urashima volvió al pueblo. En ese momento, unos niños estaban pateando a una tortuga. Les dijo «¡Dejadla, por favor!», pero los niños no pararon. Urashima dijo «Vendedme esa tortuga. Os daré dinero» y compró la tortuga.\n\nUrashima llevó la tortuga al mar y le dijo «Vuelve al mar». La tortuga entró en el agua y desapareció.\n\n\n---\n\nEl palacio del dragón\nDos o tres días después, Urashima fue al mar en barco y estaba pescando. En ese momento, oyó detrás una voz que decía «¡Urashima!». Pero no había nadie. Cerca del barco estaba la tortuga de antes.\n\nLa tortuga dijo «Gracias por el otro día. En agradecimiento, te llevaré al palacio del dragón» y llevó a Urashima bajo el mar. Fueron muy lejos por el agua. Y había una casa grande y bonita. Aquel era el palacio del dragón.\n\nDentro de la casa había una mujer bonita llamada Otohime. Otohime dijo «Gracias por salvar a la tortuga. Descansa aquí».\n\nBebieron sake y comieron. Las mujeres cantaron y bailaron. Después, Otohime le mostró cuatro habitaciones. La habitación de primavera era de cerezos, la de verano de hojas azules, la de otoño de hojas otoñales y la de invierno de nieve blanca. Urashima olvidó el tiempo.\n\n\n---\n\nLa caja mágica\nPasaron tres años. Un día, Urashima soñó con sus padres y sintió ganas de verlos.\n\n«Quiero volver a casa. Quiero ver a mis padres».\n\nOtohime se entristeció, pero dijo «Entendido. Llévate esto a casa. Es una caja mágica muy importante. No la abras. Tienes que cumplir tu promesa».\n\nUrashima recibió la caja mágica y volvió al mar con la tortuga. La tortuga lo llevó hasta cerca del mar.\n\n\n---\n\nTrescientos años\nUrashima volvió al pueblo. Pero el pueblo era distinto de antes. Nadie conocía a Urashima. Su casa ya no estaba.\n\nPreguntó a una anciana: «¿Dónde está la casa de Urashima Tarō?». La anciana dijo: «¿Urashima Tarō? Es una historia de hace trescientos años. Fue al mar a pescar y no volvió».\n\n«¿Trescientos años?», dijo Urashima.\n\nUrashima sintió ganas de volver al palacio del dragón. Olvidó la promesa y abrió la caja mágica. De la caja salió una nube de color morado. La nube envolvió el rostro de Urashima. Y desapareció. Urashima se convirtió en un anciano de pelo blanco y barba blanca.\n\n«En aquella caja mágica estaba mi tiempo, ¿verdad?».\n\nEl mar estaba tranquilo. A lo lejos se oía una canción. Urashima recordó el palacio del dragón.\n"
+    }
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "ActividadLectura",
+    "metadata": {
       "name": "a2.2-s2-choushiro"
     },
     "data": {

@@ -1,0 +1,432 @@
+{
+  "audio_file": "a2.2-s11-urashima-c04.wav",
+  "sample_rate": 44100,
+  "pause_ms": 500,
+  "total_duration_ms": 90566,
+  "sentences": [
+    {
+      "index": 0,
+      "text": "三百年",
+      "start_ms": 0,
+      "end_ms": 1762,
+      "duration_ms": 1762,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "三百年",
+          "start_ms": 0,
+          "end_ms": 1762,
+          "duration_ms": 1762
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "浦島はまちへ帰りました。",
+      "start_ms": 2262,
+      "end_ms": 5185,
+      "duration_ms": 2923,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "浦島はまちへ帰りました。",
+          "start_ms": 2262,
+          "end_ms": 5185,
+          "duration_ms": 2923
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "でも、まちはまえと違っていました。",
+      "start_ms": 5685,
+      "end_ms": 9888,
+      "duration_ms": 4203,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "でも、",
+          "start_ms": 5685,
+          "end_ms": 6657,
+          "duration_ms": 972
+        },
+        {
+          "index": 1,
+          "text": "まちはまえと違っていました。",
+          "start_ms": 6907,
+          "end_ms": 9888,
+          "duration_ms": 2981
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "だれも浦島を知りませんでした。",
+      "start_ms": 10388,
+      "end_ms": 13438,
+      "duration_ms": 3050,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "だれも浦島を知りませんでした。",
+          "start_ms": 10388,
+          "end_ms": 13438,
+          "duration_ms": 3050
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "浦島のいえはなくなっていました。",
+      "start_ms": 13938,
+      "end_ms": 17174,
+      "duration_ms": 3236,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "浦島のいえはなくなっていました。",
+          "start_ms": 13938,
+          "end_ms": 17174,
+          "duration_ms": 3236
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "おばあさんに聞きました。",
+      "start_ms": 17674,
+      "end_ms": 20109,
+      "duration_ms": 2435,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "おばあさんに聞きました。",
+          "start_ms": 17674,
+          "end_ms": 20109,
+          "duration_ms": 2435
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "「うらしまたろうのいえはどこですか。」",
+      "start_ms": 20609,
+      "end_ms": 23764,
+      "duration_ms": 3155,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "「うらしまたろうのいえはどこですか。」",
+          "start_ms": 20609,
+          "end_ms": 23764,
+          "duration_ms": 3155
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "おばあさんは言いました。",
+      "start_ms": 24264,
+      "end_ms": 26676,
+      "duration_ms": 2412,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "おばあさんは言いました。",
+          "start_ms": 24264,
+          "end_ms": 26676,
+          "duration_ms": 2412
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "「うらしまたろう？",
+      "start_ms": 27176,
+      "end_ms": 29042,
+      "duration_ms": 1866,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "「うらしまたろう？",
+          "start_ms": 27176,
+          "end_ms": 29042,
+          "duration_ms": 1866
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "三百年まえのはなしです。",
+      "start_ms": 29542,
+      "end_ms": 32395,
+      "duration_ms": 2853,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "三百年まえのはなしです。",
+          "start_ms": 29542,
+          "end_ms": 32395,
+          "duration_ms": 2853
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "うみへさかなを取りに行って、帰りませんでした。」",
+      "start_ms": 32895,
+      "end_ms": 37899,
+      "duration_ms": 5004,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "うみへさかなを取りに行って、",
+          "start_ms": 32895,
+          "end_ms": 35527,
+          "duration_ms": 2632
+        },
+        {
+          "index": 1,
+          "text": "帰りませんでした。」",
+          "start_ms": 35777,
+          "end_ms": 37899,
+          "duration_ms": 2122
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "text": "「三百年？」",
+      "start_ms": 38399,
+      "end_ms": 40196,
+      "duration_ms": 1797,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "「三百年？」",
+          "start_ms": 38399,
+          "end_ms": 40196,
+          "duration_ms": 1797
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "text": "と浦島は言いました。",
+      "start_ms": 40696,
+      "end_ms": 43096,
+      "duration_ms": 2400,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "と浦島は言いました。",
+          "start_ms": 40696,
+          "end_ms": 43096,
+          "duration_ms": 2400
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "text": "浦島はりゅうぐうへ帰りたくなりました。",
+      "start_ms": 43596,
+      "end_ms": 47506,
+      "duration_ms": 3910,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "浦島はりゅうぐうへ帰りたくなりました。",
+          "start_ms": 43596,
+          "end_ms": 47506,
+          "duration_ms": 3910
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "text": "やくそくを忘れて、たまてばこを開けました。",
+      "start_ms": 48006,
+      "end_ms": 52929,
+      "duration_ms": 4923,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "やくそくを忘れて、",
+          "start_ms": 48006,
+          "end_ms": 50186,
+          "duration_ms": 2180
+        },
+        {
+          "index": 1,
+          "text": "たまてばこを開けました。",
+          "start_ms": 50436,
+          "end_ms": 52929,
+          "duration_ms": 2493
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "text": "たまてばこから、むらさきいろのくもが出ました。",
+      "start_ms": 53429,
+      "end_ms": 58537,
+      "duration_ms": 5108,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "たまてばこから、",
+          "start_ms": 53429,
+          "end_ms": 55376,
+          "duration_ms": 1947
+        },
+        {
+          "index": 1,
+          "text": "むらさきいろのくもが出ました。",
+          "start_ms": 55626,
+          "end_ms": 58537,
+          "duration_ms": 2911
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "text": "くもは浦島のかおを包みました。",
+      "start_ms": 59037,
+      "end_ms": 62343,
+      "duration_ms": 3306,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "くもは浦島のかおを包みました。",
+          "start_ms": 59037,
+          "end_ms": 62343,
+          "duration_ms": 3306
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "text": "そして、いなくなりました。",
+      "start_ms": 62843,
+      "end_ms": 66419,
+      "duration_ms": 3576,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "そして、",
+          "start_ms": 62843,
+          "end_ms": 64210,
+          "duration_ms": 1367
+        },
+        {
+          "index": 1,
+          "text": "いなくなりました。",
+          "start_ms": 64460,
+          "end_ms": 66419,
+          "duration_ms": 1959
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "text": "浦島は、しろいかみとしろいひげのおじいさんになりました。",
+      "start_ms": 66919,
+      "end_ms": 73050,
+      "duration_ms": 6131,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "浦島は、",
+          "start_ms": 66919,
+          "end_ms": 68356,
+          "duration_ms": 1437
+        },
+        {
+          "index": 1,
+          "text": "しろいかみとしろいひげのおじいさんになりました。",
+          "start_ms": 68606,
+          "end_ms": 73050,
+          "duration_ms": 4444
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "text": "「あのたまてばこには、私のじかんが入っていたんですね。」",
+      "start_ms": 73550,
+      "end_ms": 79274,
+      "duration_ms": 5724,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "「あのたまてばこには、",
+          "start_ms": 73550,
+          "end_ms": 75765,
+          "duration_ms": 2215
+        },
+        {
+          "index": 1,
+          "text": "私のじかんが入っていたんですね。」",
+          "start_ms": 76015,
+          "end_ms": 79274,
+          "duration_ms": 3259
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "text": "うみはしずかでした。",
+      "start_ms": 79774,
+      "end_ms": 82081,
+      "duration_ms": 2307,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "うみはしずかでした。",
+          "start_ms": 79774,
+          "end_ms": 82081,
+          "duration_ms": 2307
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "text": "遠くでうたが聞こえました。",
+      "start_ms": 82581,
+      "end_ms": 85318,
+      "duration_ms": 2737,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "遠くでうたが聞こえました。",
+          "start_ms": 82581,
+          "end_ms": 85318,
+          "duration_ms": 2737
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "text": "浦島は、りゅうぐうのことを思い出しました。",
+      "start_ms": 85818,
+      "end_ms": 90566,
+      "duration_ms": 4748,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "浦島は、",
+          "start_ms": 85818,
+          "end_ms": 87173,
+          "duration_ms": 1355
+        },
+        {
+          "index": 1,
+          "text": "りゅうぐうのことを思い出しました。",
+          "start_ms": 87423,
+          "end_ms": 90566,
+          "duration_ms": 3143
+        }
+      ]
+    }
+  ]
+}
