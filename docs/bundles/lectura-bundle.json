@@ -3641,6 +3641,700 @@
     "apiVersion": "v1",
     "kind": "ActividadLectura",
     "metadata": {
+      "name": "a2.2-s11-oshougatsu"
+    },
+    "data": {
+      "genero": "practica",
+      "titulo": "お正月の話",
+      "tituloEs": "La historia del Año Nuevo",
+      "procedencia": "Adaptación educativa de «お正月ってなに？由来や意味を子どもたちにわかりやすく伝えよう！» (こどもっと 保育情報共有サイト, https://kodomotto-hoiku.com/new-year/).",
+      "modoFurigana": "templado",
+      "furiganaList": [
+        "年神様",
+        "大掃除",
+        "門松",
+        "しめ飾り",
+        "迎える",
+        "鏡餅",
+        "餅",
+        "大晦日",
+        "除夜の鐘",
+        "心",
+        "つく",
+        "年越しそば",
+        "そば",
+        "生きる",
+        "一日",
+        "十一日",
+        "三十一日",
+        "年賀状",
+        "初詣",
+        "初日の出",
+        "おせち料理",
+        "例えば",
+        "海老",
+        "鏡開き",
+        "手",
+        "開く",
+        "包丁",
+        "力",
+        "元気",
+        "固い",
+        "一番上",
+        "お年玉",
+        "子ども",
+        "かるた",
+        "たこ",
+        "過ごす",
+        "みんな"
+      ],
+      "ilustracion": {
+        "escena": "oshougatsu",
+        "alt": "Bodegón de Año Nuevo: kagami-mochi de dos discos con una naranja encima sobre un soporte de madera, y un kadomatsu de tres bambús con shimenawa y tiras de papel blanco; sol pálido al fondo.",
+        "ruta": "lectura/imagenes/a2.2-s11-oshougatsu.webp"
+      },
+      "nombres_propios": [],
+      "capitulos": [
+        {
+          "titulo": "お正月の前",
+          "tituloEs": "Antes del Año Nuevo",
+          "ilustracion": {
+            "escena": "oshougatsu_mae",
+            "alt": "Entrada de una casa japonesa con puerta shoji, un kadomatsu con shimenawa y una escoba apoyada.",
+            "ruta": "lectura/imagenes/a2.2-s11-oshougatsu-1.webp"
+          },
+          "texto": "もうすぐお正月です。お正月は、新しい一年の始まりの大切なときです。お正月には、年神様という神様が家に来るそうです。年神様は、家族に良いことをしてくれます。年神様は大切なお客さんです。だから、お正月の前に、家族で家を掃除します。これを大掃除といいます。家の前に、門松やしめ飾りを置いて、年神様を迎える家もあります。\n\n年神様は、鏡餅というお餅にいるそうです。だから、お正月の前に、お米で丸いお餅を作ります。それが年神様の家になります。今は、お店でも鏡餅を売っていますが、家で作る人もいます。\n",
+          "textoEs": "Ya falta poco para el Año Nuevo. El Año Nuevo es un momento importante al comienzo de un nuevo año. Dicen que en Año Nuevo un dios llamado Toshigami-sama viene a casa. Toshigami-sama hace cosas buenas por la familia. Toshigami-sama es un invitado importante. Por eso, antes de Año Nuevo, la familia limpia la casa. A esto se le llama gran limpieza. Hay casas que colocan una decoración de pino en la entrada y un adorno de paja sagrado, y reciben a Toshigami-sama.\n\nDicen que Toshigami-sama está en un mochi ritual de Año Nuevo llamado kagami-mochi. Por eso, antes de Año Nuevo, hacemos con arroz unos mochis redondos. Eso se convierte en la casa de Toshigami-sama. Ahora, también en las tiendas se vende kagami-mochi, pero también hay personas que lo hacen en casa.\n"
+        },
+        {
+          "titulo": "大晦日",
+          "tituloEs": "Nochevieja",
+          "ilustracion": {
+            "escena": "oshougatsu_omisoka",
+            "alt": "Campana de templo colgada de una viga, con el mazo de madera y un cuenco de soba en primer plano.",
+            "ruta": "lectura/imagenes/a2.2-s11-oshougatsu-2.webp"
+          },
+          "texto": "一年が終わる日は、十二月三十一日です。この日を大晦日といいます。家族と一年のことを話して、「一年、ありがとうございました」とお礼を言います。\n\n夜には、近くの寺から大きな音が聞こえます。これを除夜の鐘といいます。人には悪い心が百八あるそうです。だから、寺では除夜の鐘を百八回つきます。その後で、悪い心が終わって、新しい一年になります。それから、年越しそばを食べます。そばは長いですから、長く生きられるそうです。\n",
+          "textoEs": "El día en que termina el año es el 31 de diciembre. A este día se le llama Nochevieja. Hablamos con la familia sobre el año y decimos «Muchas gracias por este año» como agradecimiento.\n\nPor la noche, desde el templo cercano se oye un gran sonido. A esto se le llama la campana de fin de año. Dicen que las personas tienen ciento ocho malos sentimientos. Por eso, en el templo tocan la campana de fin de año ciento ocho veces. Después de eso, terminan los malos sentimientos y comienza un nuevo año. Después, comemos soba de fin de año. Dicen que, como la soba es larga, se puede vivir mucho tiempo.\n"
+        },
+        {
+          "titulo": "新しい一年",
+          "tituloEs": "Un nuevo año",
+          "ilustracion": {
+            "escena": "oshougatsu_nyunen",
+            "alt": "Torii rojo con el sol naciente al fondo y tres tarjetas de Año Nuevo apiladas.",
+            "ruta": "lectura/imagenes/a2.2-s11-oshougatsu-3.webp"
+          },
+          "texto": "一月一日は、新しい一年の始まりです。「あけましておめでとうございます。今年もよろしくお願いします」と、家族や友達に言います。友達や親戚に年賀状という手紙を出す人も多いです。お正月に、神社や寺へ行く人も多いです。これを初詣といいます。一月一日の朝、初日の出を見に行く人もいます。\n",
+          "textoEs": "El 1 de enero es el comienzo de un nuevo año. Decimos a la familia y a los amigos: «Feliz Año Nuevo. Este año también, por favor, cuento con vosotros». También hay muchas personas que envían a amigos y parientes una carta llamada tarjeta de Año Nuevo. En Año Nuevo, también hay muchas personas que van a santuarios y templos. A esto se le llama la primera visita al santuario. La mañana del 1 de enero, también hay personas que van a ver la primera salida del sol.\n"
+        },
+        {
+          "titulo": "食べ物とお年玉",
+          "tituloEs": "La comida y el aguinaldo",
+          "ilustracion": {
+            "escena": "oshougatsu_tabemono",
+            "alt": "Caja lacada de osechi con compartimentos de colores y un sobre de otoshidama con el rótulo お年玉.",
+            "ruta": "lectura/imagenes/a2.2-s11-oshougatsu-4.webp"
+          },
+          "texto": "お正月には、美味しい食べ物をたくさん食べます。おせち料理には、良い意味があります。例えば、海老は長く生きるという意味です。一月十一日は鏡開きです。この日に、鏡餅を手で開いて食べます。包丁で切りません。年神様の力が入っているお餅を食べて、元気になります。固いですから、よくかんで食べましょう。\n\n昔は、家の一番上の人が、そのお餅を家族にあげました。それがお年玉の始まりです。今は、大人から子どもへお金をあげます。お年玉をもらいます。そのとき、「ありがとうございます」と言います。\n",
+          "textoEs": "En Año Nuevo comemos mucha comida deliciosa. La comida ritual de Año Nuevo tiene un buen significado. Por ejemplo, el langostino significa vivir mucho tiempo. El 11 de enero es la apertura del kagami-mochi. En este día, abrimos el kagami-mochi con las manos y lo comemos. No lo cortamos con un cuchillo. Comemos el mochi que tiene dentro el poder de Toshigami-sama y nos llenamos de energía. Como es duro, hay que morderlo bien antes de comerlo.\n\nHace mucho tiempo, la persona de mayor rango de la casa dio el mochi a la familia. Ese fue el comienzo del aguinaldo de Año Nuevo. Ahora, los adultos dan dinero a los niños. Recibimos el aguinaldo de Año Nuevo. En ese momento, decimos «Gracias».\n"
+        },
+        {
+          "titulo": "家族と遊ぶ",
+          "tituloEs": "Jugar con la familia",
+          "ilustracion": {
+            "escena": "oshougatsu_asobi",
+            "alt": "Tres cartas de karuta con las sílabas か, る y た, y una cometa azul con cola.",
+            "ruta": "lectura/imagenes/a2.2-s11-oshougatsu-5.webp"
+          },
+          "texto": "お正月は、家族といることも大切です。昔の人は、かるたをしたり、たこをあげたりしました。今も、家族みんなで楽しく過ごします。新しい一年も、家族と楽しく過ごしましょう。\n",
+          "textoEs": "En Año Nuevo también es importante estar con la familia. Hace mucho tiempo, las personas jugaban al karuta y elevaban cometas. Ahora también, toda la familia pasa el tiempo de forma divertida. Este nuevo año también, pasemos el tiempo de forma divertida con la familia.\n"
+        }
+      ],
+      "preguntas": [
+        "お正月に、年神様はどこに来ますか。",
+        "お正月の前に、家族で何をしますか。",
+        "除夜の鐘は、何回つきますか。",
+        "一月一日に、神社や寺へ行くことを何といいますか。",
+        "お年玉をもらったとき、何と言いますか。",
+        "昔の人は、お正月に何をして遊びましたか。"
+      ],
+      "preguntasEs": [
+        "¿Adónde viene Toshigami-sama en Año Nuevo?",
+        "¿Qué hace la familia antes de Año Nuevo?",
+        "¿Cuántas veces se toca la campana de fin de año?",
+        "¿Cómo se llama ir a santuarios y templos el 1 de enero?",
+        "¿Qué se dice al recibir el aguinaldo de Año Nuevo?",
+        "¿Qué hacían antes las personas para jugar en Año Nuevo?"
+      ],
+      "vocabulario": [
+        {
+          "literal": "お正月",
+          "lectura": "おしょうがつ",
+          "significado": "Año Nuevo"
+        },
+        {
+          "literal": "一年",
+          "lectura": "いちねん",
+          "significado": "un año (periodo)"
+        },
+        {
+          "literal": "新しい",
+          "lectura": "あたらしい",
+          "significado": "nuevo/a"
+        },
+        {
+          "literal": "始まり",
+          "lectura": "はじまり",
+          "significado": "comienzo, origen"
+        },
+        {
+          "literal": "大切",
+          "lectura": "たいせつ",
+          "significado": "importante, valioso"
+        },
+        {
+          "literal": "年神様",
+          "lectura": "としがみさま",
+          "significado": "Toshigami-sama (dios del año)",
+          "exclusion": true
+        },
+        {
+          "literal": "神様",
+          "lectura": "かみさま",
+          "significado": "dios, divinidad"
+        },
+        {
+          "literal": "家",
+          "lectura": "いえ",
+          "significado": "casa"
+        },
+        {
+          "literal": "来る",
+          "lectura": "くる",
+          "significado": "venir"
+        },
+        {
+          "literal": "家族",
+          "lectura": "かぞく",
+          "significado": "familia"
+        },
+        {
+          "literal": "良い",
+          "lectura": "よい",
+          "significado": "bueno"
+        },
+        {
+          "literal": "お客さん",
+          "lectura": "おきゃくさん",
+          "significado": "cliente"
+        },
+        {
+          "literal": "前",
+          "lectura": "まえ",
+          "significado": "delante"
+        },
+        {
+          "literal": "掃除する",
+          "lectura": "そうじする",
+          "significado": "limpiar"
+        },
+        {
+          "literal": "大掃除",
+          "lectura": "おおそうじ",
+          "significado": "gran limpieza de fin de año",
+          "exclusion": true
+        },
+        {
+          "literal": "門松",
+          "lectura": "かどまつ",
+          "significado": "decoración de pino en la entrada",
+          "exclusion": true
+        },
+        {
+          "literal": "しめ飾り",
+          "lectura": "しめかざり",
+          "significado": "adorno de paja sagrado",
+          "exclusion": true
+        },
+        {
+          "literal": "置く",
+          "lectura": "おく",
+          "significado": "poner, colocar"
+        },
+        {
+          "literal": "迎える",
+          "lectura": "むかえる",
+          "significado": "recibir (a alguien)",
+          "exclusion": true
+        },
+        {
+          "literal": "鏡餅",
+          "lectura": "かがみもち",
+          "significado": "kagami-mochi (mochi ritual de Año Nuevo)",
+          "exclusion": true
+        },
+        {
+          "literal": "餅",
+          "lectura": "もち",
+          "significado": "mochi",
+          "exclusion": true
+        },
+        {
+          "literal": "米",
+          "lectura": "こめ",
+          "significado": "arroz (grano)"
+        },
+        {
+          "literal": "丸い",
+          "lectura": "まるい",
+          "significado": "redondo"
+        },
+        {
+          "literal": "作る",
+          "lectura": "つくる",
+          "significado": "hacer"
+        },
+        {
+          "literal": "今",
+          "lectura": "いま",
+          "significado": "ahora"
+        },
+        {
+          "literal": "今年",
+          "lectura": "ことし",
+          "significado": "este año"
+        },
+        {
+          "literal": "店",
+          "lectura": "みせ",
+          "significado": "tienda"
+        },
+        {
+          "literal": "売る",
+          "lectura": "うる",
+          "significado": "vender"
+        },
+        {
+          "literal": "人",
+          "lectura": "ひと",
+          "significado": "persona"
+        },
+        {
+          "literal": "終わる",
+          "lectura": "おわる",
+          "significado": "terminar (intr.)"
+        },
+        {
+          "literal": "大晦日",
+          "lectura": "おおみそか",
+          "significado": "Nochevieja (31 de diciembre)",
+          "exclusion": true
+        },
+        {
+          "literal": "話す",
+          "lectura": "はなす",
+          "significado": "hablar"
+        },
+        {
+          "literal": "お礼",
+          "lectura": "おれい",
+          "significado": "agradecimiento, gratitud"
+        },
+        {
+          "literal": "言う",
+          "lectura": "いう",
+          "significado": "decir"
+        },
+        {
+          "literal": "夜",
+          "lectura": "よる",
+          "significado": "noche"
+        },
+        {
+          "literal": "近く",
+          "lectura": "ちかく",
+          "significado": "cerca, alrededores"
+        },
+        {
+          "literal": "寺",
+          "lectura": "てら",
+          "significado": "templo"
+        },
+        {
+          "literal": "音",
+          "lectura": "おと",
+          "significado": "sonido"
+        },
+        {
+          "literal": "聞こえる",
+          "lectura": "きこえる",
+          "significado": "oírse, ser audible"
+        },
+        {
+          "literal": "除夜の鐘",
+          "lectura": "じょやのかね",
+          "significado": "campana de fin de año",
+          "exclusion": true
+        },
+        {
+          "literal": "悪い",
+          "lectura": "わるい",
+          "significado": "malo"
+        },
+        {
+          "literal": "心",
+          "lectura": "こころ",
+          "significado": "corazón; sentimiento",
+          "exclusion": true
+        },
+        {
+          "literal": "回",
+          "lectura": "かい",
+          "significado": "veces (contador de frecuencia)"
+        },
+        {
+          "literal": "つく",
+          "lectura": "つく",
+          "significado": "tocar (una campana)",
+          "exclusion": true
+        },
+        {
+          "literal": "後",
+          "lectura": "あと",
+          "significado": "después"
+        },
+        {
+          "literal": "年越しそば",
+          "lectura": "としこしそば",
+          "significado": "soba de fin de año",
+          "exclusion": true
+        },
+        {
+          "literal": "そば",
+          "lectura": "そば",
+          "significado": "soba",
+          "exclusion": true
+        },
+        {
+          "literal": "長い",
+          "lectura": "ながい",
+          "significado": "largo"
+        },
+        {
+          "literal": "生きる",
+          "lectura": "いきる",
+          "significado": "vivir",
+          "exclusion": true
+        },
+        {
+          "literal": "一月",
+          "lectura": "いちがつ",
+          "significado": "enero"
+        },
+        {
+          "literal": "一日",
+          "lectura": "いちにち",
+          "significado": "día 1 (del mes)",
+          "apuntilla": "ついたち",
+          "exclusion": true
+        },
+        {
+          "literal": "十一日",
+          "lectura": "じゅういちにち",
+          "significado": "día 11 (del mes)",
+          "exclusion": true
+        },
+        {
+          "literal": "三十一日",
+          "lectura": "さんじゅういちにち",
+          "significado": "día 31 (del mes)",
+          "exclusion": true
+        },
+        {
+          "literal": "友達",
+          "lectura": "ともだち",
+          "significado": "amigo"
+        },
+        {
+          "literal": "親戚",
+          "lectura": "しんせき",
+          "significado": "parientes, familiares"
+        },
+        {
+          "literal": "年賀状",
+          "lectura": "ねんがじょう",
+          "significado": "tarjeta de Año Nuevo",
+          "exclusion": true
+        },
+        {
+          "literal": "手紙",
+          "lectura": "てがみ",
+          "significado": "carta"
+        },
+        {
+          "literal": "出す",
+          "lectura": "だす",
+          "significado": "sacar, entregar, presentar"
+        },
+        {
+          "literal": "多い",
+          "lectura": "おおい",
+          "significado": "muchos"
+        },
+        {
+          "literal": "神社",
+          "lectura": "じんじゃ",
+          "significado": "santuario sintoísta"
+        },
+        {
+          "literal": "行く",
+          "lectura": "いく",
+          "significado": "ir"
+        },
+        {
+          "literal": "初詣",
+          "lectura": "はつもうで",
+          "significado": "primera visita al santuario",
+          "exclusion": true
+        },
+        {
+          "literal": "朝",
+          "lectura": "あさ",
+          "significado": "mañana"
+        },
+        {
+          "literal": "初日の出",
+          "lectura": "はつひので",
+          "significado": "primera salida del sol del año",
+          "exclusion": true
+        },
+        {
+          "literal": "見る",
+          "lectura": "みる",
+          "significado": "ver"
+        },
+        {
+          "literal": "美味しい",
+          "lectura": "おいしい",
+          "significado": "delicioso"
+        },
+        {
+          "literal": "食べ物",
+          "lectura": "たべもの",
+          "significado": "comida"
+        },
+        {
+          "literal": "たくさん",
+          "lectura": "たくさん",
+          "significado": "muchos, mucho"
+        },
+        {
+          "literal": "おせち料理",
+          "lectura": "おせちりょうり",
+          "significado": "comida ritual de Año Nuevo",
+          "exclusion": true
+        },
+        {
+          "literal": "意味",
+          "lectura": "いみ",
+          "significado": "significado"
+        },
+        {
+          "literal": "例えば",
+          "lectura": "たとえば",
+          "significado": "por ejemplo",
+          "exclusion": true
+        },
+        {
+          "literal": "海老",
+          "lectura": "えび",
+          "significado": "langostino",
+          "exclusion": true
+        },
+        {
+          "literal": "鏡開き",
+          "lectura": "かがみびらき",
+          "significado": "apertura del kagami-mochi",
+          "exclusion": true
+        },
+        {
+          "literal": "手",
+          "lectura": "て",
+          "significado": "mano",
+          "exclusion": true
+        },
+        {
+          "literal": "開く",
+          "lectura": "ひらく",
+          "significado": "abrir",
+          "exclusion": true
+        },
+        {
+          "literal": "食べる",
+          "lectura": "たべる",
+          "significado": "comer"
+        },
+        {
+          "literal": "包丁",
+          "lectura": "ほうちょう",
+          "significado": "cuchillo de cocina",
+          "exclusion": true
+        },
+        {
+          "literal": "切る",
+          "lectura": "きる",
+          "significado": "cortar"
+        },
+        {
+          "literal": "力",
+          "lectura": "ちから",
+          "significado": "fuerza, poder",
+          "exclusion": true
+        },
+        {
+          "literal": "入る",
+          "lectura": "はいる",
+          "significado": "entrar; estar dentro"
+        },
+        {
+          "literal": "元気",
+          "lectura": "げんき",
+          "significado": "energía, salud",
+          "exclusion": true
+        },
+        {
+          "literal": "固い",
+          "lectura": "かたい",
+          "significado": "duro",
+          "exclusion": true
+        },
+        {
+          "literal": "かむ",
+          "lectura": "かむ",
+          "significado": "morder"
+        },
+        {
+          "literal": "昔",
+          "lectura": "むかし",
+          "significado": "hace mucho tiempo, tiempos pasados"
+        },
+        {
+          "literal": "一番上",
+          "lectura": "いちばんうえ",
+          "significado": "el más alto, el de mayor rango",
+          "exclusion": true
+        },
+        {
+          "literal": "お年玉",
+          "lectura": "おとしだま",
+          "significado": "aguinaldo de Año Nuevo",
+          "exclusion": true
+        },
+        {
+          "literal": "大人",
+          "lectura": "おとな",
+          "significado": "adulto"
+        },
+        {
+          "literal": "子ども",
+          "lectura": "こども",
+          "significado": "niño/a",
+          "exclusion": true
+        },
+        {
+          "literal": "お金",
+          "lectura": "おかね",
+          "significado": "dinero"
+        },
+        {
+          "literal": "もらう",
+          "lectura": "もらう",
+          "significado": "recibir (de alguien)"
+        },
+        {
+          "literal": "かるた",
+          "lectura": "かるた",
+          "significado": "karuta (juego de cartas tradicional)",
+          "exclusion": true
+        },
+        {
+          "literal": "たこ",
+          "lectura": "たこ",
+          "significado": "cometa",
+          "exclusion": true
+        },
+        {
+          "literal": "楽しい",
+          "lectura": "たのしい",
+          "significado": "divertido/a, agradable"
+        },
+        {
+          "literal": "過ごす",
+          "lectura": "すごす",
+          "significado": "pasar (el tiempo)",
+          "exclusion": true
+        },
+        {
+          "literal": "みんな",
+          "lectura": "みんな",
+          "significado": "todos / todo el mundo",
+          "exclusion": true
+        }
+      ],
+      "referencias": [
+        "forma-te",
+        "usos-forma-te",
+        "dar-recibir-agemasu-moraimasu",
+        "noticia-sou",
+        "frases-causa-kara",
+        "substantivacion-koto",
+        "particula-ga",
+        "forma-simple",
+        "fechas-japones"
+      ],
+      "nivel": "A2.2",
+      "mapaGramatica": [
+        {
+          "oracion": "お正月には、年神様という神様が家に来るそうです。",
+          "alias": "noticia-sou"
+        },
+        {
+          "oracion": "年神様は、家族に良いことをしてくれます。",
+          "alias": "dar-recibir-agemasu-moraimasu"
+        },
+        {
+          "oracion": "それが年神様の家になります。",
+          "alias": "cambio-estado-narimasu"
+        },
+        {
+          "oracion": "今は、お店でも鏡餅を売っていますが、家で作る人もいます。",
+          "alias": "conjuncion-adversativa-ga"
+        },
+        {
+          "oracion": "一年が終わる日は、十二月三十一日です。",
+          "alias": "subordinadas-modificar-sustantivo"
+        },
+        {
+          "oracion": "そばは長いですから、長く生きられるそうです。",
+          "alias": "frases-causa-kara"
+        },
+        {
+          "oracion": "この日に、鏡餅を手で開いて食べます。",
+          "alias": "unir-verbos-te"
+        },
+        {
+          "oracion": "お正月は、家族といることも大切です。",
+          "alias": "substantivacion-koto"
+        }
+      ],
+      "texto": "お正月の前\nもうすぐお正月です。お正月は、新しい一年の始まりの大切なときです。お正月には、年神様という神様が家に来るそうです。年神様は、家族に良いことをしてくれます。年神様は大切なお客さんです。だから、お正月の前に、家族で家を掃除します。これを大掃除といいます。家の前に、門松やしめ飾りを置いて、年神様を迎える家もあります。\n\n年神様は、鏡餅というお餅にいるそうです。だから、お正月の前に、お米で丸いお餅を作ります。それが年神様の家になります。今は、お店でも鏡餅を売っていますが、家で作る人もいます。\n\n\n---\n\n大晦日\n一年が終わる日は、十二月三十一日です。この日を大晦日といいます。家族と一年のことを話して、「一年、ありがとうございました」とお礼を言います。\n\n夜には、近くの寺から大きな音が聞こえます。これを除夜の鐘といいます。人には悪い心が百八あるそうです。だから、寺では除夜の鐘を百八回つきます。その後で、悪い心が終わって、新しい一年になります。それから、年越しそばを食べます。そばは長いですから、長く生きられるそうです。\n\n\n---\n\n新しい一年\n一月一日は、新しい一年の始まりです。「あけましておめでとうございます。今年もよろしくお願いします」と、家族や友達に言います。友達や親戚に年賀状という手紙を出す人も多いです。お正月に、神社や寺へ行く人も多いです。これを初詣といいます。一月一日の朝、初日の出を見に行く人もいます。\n\n\n---\n\n食べ物とお年玉\nお正月には、美味しい食べ物をたくさん食べます。おせち料理には、良い意味があります。例えば、海老は長く生きるという意味です。一月十一日は鏡開きです。この日に、鏡餅を手で開いて食べます。包丁で切りません。年神様の力が入っているお餅を食べて、元気になります。固いですから、よくかんで食べましょう。\n\n昔は、家の一番上の人が、そのお餅を家族にあげました。それがお年玉の始まりです。今は、大人から子どもへお金をあげます。お年玉をもらいます。そのとき、「ありがとうございます」と言います。\n\n\n---\n\n家族と遊ぶ\nお正月は、家族といることも大切です。昔の人は、かるたをしたり、たこをあげたりしました。今も、家族みんなで楽しく過ごします。新しい一年も、家族と楽しく過ごしましょう。\n"
+    }
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "ActividadLectura",
+    "metadata": {
       "name": "a2.2-s11-urashima"
     },
     "data": {

@@ -1,0 +1,164 @@
+{
+  "audio_file": "a2.2-s11-oshougatsu-c03-slow.wav",
+  "sample_rate": 44100,
+  "pause_ms": 500,
+  "total_duration_ms": 43815,
+  "sentences": [
+    {
+      "index": 0,
+      "text": "あたらしいいちねん",
+      "start_ms": 0,
+      "end_ms": 2267,
+      "duration_ms": 2267,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "あたらしいいちねん",
+          "start_ms": 0,
+          "end_ms": 2267,
+          "duration_ms": 2267
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "いちがつついたちは、あたらしいいちねんのはじまりです。",
+      "start_ms": 2767,
+      "end_ms": 8863,
+      "duration_ms": 6096,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "いちがつついたちは、",
+          "start_ms": 2767,
+          "end_ms": 5231,
+          "duration_ms": 2464
+        },
+        {
+          "index": 1,
+          "text": "あたらしいいちねんのはじまりです。",
+          "start_ms": 5481,
+          "end_ms": 8863,
+          "duration_ms": 3382
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "「あけましておめでとうございます。",
+      "start_ms": 9363,
+      "end_ms": 13047,
+      "duration_ms": 3684,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "「あけましておめでとうございます。",
+          "start_ms": 9363,
+          "end_ms": 13047,
+          "duration_ms": 3684
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "ことしもよろしくお願いします」と、かぞくやともだちに言います。",
+      "start_ms": 13547,
+      "end_ms": 20189,
+      "duration_ms": 6642,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "ことしもよろしくお願いします」と、",
+          "start_ms": 13547,
+          "end_ms": 16917,
+          "duration_ms": 3370
+        },
+        {
+          "index": 1,
+          "text": "かぞくやともだちに言います。",
+          "start_ms": 17167,
+          "end_ms": 20189,
+          "duration_ms": 3022
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "ともだちやしんせきにねんがじょうというてがみをだすひともおおいです。",
+      "start_ms": 20689,
+      "end_ms": 26497,
+      "duration_ms": 5808,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "ともだちやしんせきにねんがじょうというてがみをだすひともおおいです。",
+          "start_ms": 20689,
+          "end_ms": 26497,
+          "duration_ms": 5808
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "おしょうがつに、じんじゃやてらへいくひともおおいです。",
+      "start_ms": 26997,
+      "end_ms": 33105,
+      "duration_ms": 6108,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "おしょうがつに、",
+          "start_ms": 26997,
+          "end_ms": 28904,
+          "duration_ms": 1907
+        },
+        {
+          "index": 1,
+          "text": "じんじゃやてらへいくひともおおいです。",
+          "start_ms": 29154,
+          "end_ms": 33105,
+          "duration_ms": 3951
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "これをはつもうでといいます。",
+      "start_ms": 33605,
+      "end_ms": 36453,
+      "duration_ms": 2848,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "これをはつもうでといいます。",
+          "start_ms": 33605,
+          "end_ms": 36453,
+          "duration_ms": 2848
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "いちがつついたちのあさ、はつひのでを見にいくひともいます。",
+      "start_ms": 36953,
+      "end_ms": 43815,
+      "duration_ms": 6862,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "いちがつついたちのあさ、",
+          "start_ms": 36953,
+          "end_ms": 39777,
+          "duration_ms": 2824
+        },
+        {
+          "index": 1,
+          "text": "はつひのでを見にいくひともいます。",
+          "start_ms": 40027,
+          "end_ms": 43815,
+          "duration_ms": 3788
+        }
+      ]
+    }
+  ]
+}
