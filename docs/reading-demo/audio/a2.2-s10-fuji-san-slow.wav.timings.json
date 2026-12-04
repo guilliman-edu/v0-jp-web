@@ -2,190 +2,190 @@
   "audio_file": "a2.2-s10-fuji-san-slow.wav",
   "sample_rate": 44100,
   "pause_ms": 500,
-  "total_duration_ms": 213972,
+  "total_duration_ms": 213900,
   "sentences": [
     {
       "index": 0,
       "text": "ふじさん",
       "start_ms": 0,
-      "end_ms": 1698,
-      "duration_ms": 1698,
+      "end_ms": 1687,
+      "duration_ms": 1687,
       "clauses": [
         {
           "index": 0,
           "text": "ふじさん",
           "start_ms": 0,
-          "end_ms": 1698,
-          "duration_ms": 1698
+          "end_ms": 1687,
+          "duration_ms": 1687
         }
       ]
     },
     {
       "index": 1,
       "text": "ふじさんは、日本で一番たかいやまです。",
-      "start_ms": 2198,
-      "end_ms": 7679,
-      "duration_ms": 5481,
+      "start_ms": 2187,
+      "end_ms": 7691,
+      "duration_ms": 5504,
       "clauses": [
         {
           "index": 0,
           "text": "ふじさんは、",
-          "start_ms": 2198,
-          "end_ms": 4094,
-          "duration_ms": 1896
+          "start_ms": 2187,
+          "end_ms": 4059,
+          "duration_ms": 1872
         },
         {
           "index": 1,
           "text": "日本で一番たかいやまです。",
-          "start_ms": 4344,
-          "end_ms": 7679,
-          "duration_ms": 3335
+          "start_ms": 4309,
+          "end_ms": 7691,
+          "duration_ms": 3382
         }
       ]
     },
     {
       "index": 2,
       "text": "やまなしけんとしずおかけんにあります。",
-      "start_ms": 8179,
-      "end_ms": 11932,
-      "duration_ms": 3753,
+      "start_ms": 8191,
+      "end_ms": 11956,
+      "duration_ms": 3765,
       "clauses": [
         {
           "index": 0,
           "text": "やまなしけんとしずおかけんにあります。",
-          "start_ms": 8179,
-          "end_ms": 11932,
-          "duration_ms": 3753
+          "start_ms": 8191,
+          "end_ms": 11956,
+          "duration_ms": 3765
         }
       ]
     },
     {
       "index": 3,
       "text": "さんぜんななひゃくななじゅうろくメートルで、日本でこれよりたかいやまはありません。",
-      "start_ms": 12432,
-      "end_ms": 20316,
-      "duration_ms": 7884,
+      "start_ms": 12456,
+      "end_ms": 20363,
+      "duration_ms": 7907,
       "clauses": [
         {
           "index": 0,
           "text": "さんぜんななひゃくななじゅうろくメートルで、",
-          "start_ms": 12432,
-          "end_ms": 16208,
-          "duration_ms": 3776
+          "start_ms": 12456,
+          "end_ms": 16174,
+          "duration_ms": 3718
         },
         {
           "index": 1,
           "text": "日本でこれよりたかいやまはありません。",
-          "start_ms": 16458,
-          "end_ms": 20316,
-          "duration_ms": 3858
+          "start_ms": 16424,
+          "end_ms": 20363,
+          "duration_ms": 3939
         }
       ]
     },
     {
       "index": 4,
       "text": "ふじさんはかつかざんです。",
-      "start_ms": 20816,
-      "end_ms": 24105,
-      "duration_ms": 3289,
+      "start_ms": 20863,
+      "end_ms": 24163,
+      "duration_ms": 3300,
       "clauses": [
         {
           "index": 0,
           "text": "ふじさんはかつかざんです。",
-          "start_ms": 20816,
-          "end_ms": 24105,
-          "duration_ms": 3289
+          "start_ms": 20863,
+          "end_ms": 24163,
+          "duration_ms": 3300
         }
       ]
     },
     {
       "index": 5,
       "text": "いまはふんかしていませんが、むかしはなんかいもふんかしました。",
-      "start_ms": 24605,
-      "end_ms": 31409,
-      "duration_ms": 6804,
+      "start_ms": 24663,
+      "end_ms": 31455,
+      "duration_ms": 6792,
       "clauses": [
         {
           "index": 0,
           "text": "いまはふんかしていませんが、",
-          "start_ms": 24605,
-          "end_ms": 27499,
-          "duration_ms": 2894
+          "start_ms": 24663,
+          "end_ms": 27638,
+          "duration_ms": 2975
         },
         {
           "index": 1,
           "text": "むかしはなんかいもふんかしました。",
-          "start_ms": 27749,
-          "end_ms": 31409,
-          "duration_ms": 3660
+          "start_ms": 27888,
+          "end_ms": 31455,
+          "duration_ms": 3567
         }
       ]
     },
     {
       "index": 6,
       "text": "だから、いまのきれいなかたちになりました。",
-      "start_ms": 31909,
-      "end_ms": 36937,
-      "duration_ms": 5028,
+      "start_ms": 31955,
+      "end_ms": 37029,
+      "duration_ms": 5074,
       "clauses": [
         {
           "index": 0,
           "text": "だから、",
-          "start_ms": 31909,
-          "end_ms": 33212,
+          "start_ms": 31955,
+          "end_ms": 33258,
           "duration_ms": 1303
         },
         {
           "index": 1,
           "text": "いまのきれいなかたちになりました。",
-          "start_ms": 33462,
-          "end_ms": 36937,
-          "duration_ms": 3475
+          "start_ms": 33508,
+          "end_ms": 37029,
+          "duration_ms": 3521
         }
       ]
     },
     {
       "index": 7,
       "text": "ふじさんのきれいなかたちは、せかいでゆうめいです。",
-      "start_ms": 37437,
-      "end_ms": 43255,
-      "duration_ms": 5818,
+      "start_ms": 37529,
+      "end_ms": 43335,
+      "duration_ms": 5806,
       "clauses": [
         {
           "index": 0,
           "text": "ふじさんのきれいなかたちは、",
-          "start_ms": 37437,
-          "end_ms": 40494,
-          "duration_ms": 3057
+          "start_ms": 37529,
+          "end_ms": 40562,
+          "duration_ms": 3033
         },
         {
           "index": 1,
           "text": "せかいでゆうめいです。",
-          "start_ms": 40744,
-          "end_ms": 43255,
-          "duration_ms": 2511
+          "start_ms": 40812,
+          "end_ms": 43335,
+          "duration_ms": 2523
         }
       ]
     },
     {
       "index": 8,
       "text": "外国の人がふじさんのしゃしんを見たとき、すぐに日本のやまだと思います。",
-      "start_ms": 43755,
-      "end_ms": 51848,
-      "duration_ms": 8093,
+      "start_ms": 43835,
+      "end_ms": 51997,
+      "duration_ms": 8162,
       "clauses": [
         {
           "index": 0,
           "text": "外国の人がふじさんのしゃしんを見たとき、",
-          "start_ms": 43755,
-          "end_ms": 48089,
-          "duration_ms": 4334
+          "start_ms": 43835,
+          "end_ms": 48238,
+          "duration_ms": 4403
         },
         {
           "index": 1,
           "text": "すぐに日本のやまだと思います。",
-          "start_ms": 48339,
-          "end_ms": 51848,
+          "start_ms": 48488,
+          "end_ms": 51997,
           "duration_ms": 3509
         }
       ]
@@ -193,543 +193,543 @@
     {
       "index": 9,
       "text": "やまのちかくにすむ人も、とおいまちにすむ人も、ふじさんが好きです。",
-      "start_ms": 52348,
-      "end_ms": 60798,
-      "duration_ms": 8450,
+      "start_ms": 52497,
+      "end_ms": 61051,
+      "duration_ms": 8554,
       "clauses": [
         {
           "index": 0,
           "text": "やまのちかくにすむ人も、",
-          "start_ms": 52348,
-          "end_ms": 55172,
-          "duration_ms": 2824
+          "start_ms": 52497,
+          "end_ms": 55437,
+          "duration_ms": 2940
         },
         {
           "index": 1,
           "text": "とおいまちにすむ人も、",
-          "start_ms": 55422,
-          "end_ms": 58072,
+          "start_ms": 55687,
+          "end_ms": 58337,
           "duration_ms": 2650
         },
         {
           "index": 2,
           "text": "ふじさんが好きです。",
-          "start_ms": 58322,
-          "end_ms": 60798,
-          "duration_ms": 2476
+          "start_ms": 58587,
+          "end_ms": 61051,
+          "duration_ms": 2464
         }
       ]
     },
     {
       "index": 10,
       "text": "やまの一番たかいところはさんぜんななひゃくななじゅうろくてんいちにメートルです。",
-      "start_ms": 61298,
-      "end_ms": 68430,
-      "duration_ms": 7132,
+      "start_ms": 61551,
+      "end_ms": 68694,
+      "duration_ms": 7143,
       "clauses": [
         {
           "index": 0,
           "text": "やまの一番たかいところはさんぜんななひゃくななじゅうろくてんいちにメートルです。",
-          "start_ms": 61298,
-          "end_ms": 68430,
-          "duration_ms": 7132
+          "start_ms": 61551,
+          "end_ms": 68694,
+          "duration_ms": 7143
         }
       ]
     },
     {
       "index": 11,
-      "text": "でも、そくりょうの点はさんぜんななひゃくななじゅうごてんごろくメートルです。",
-      "start_ms": 68930,
-      "end_ms": 76536,
-      "duration_ms": 7606,
+      "text": "でも、そくりょうした高さはさんぜんななひゃくななじゅうごてんごろくメートルです。",
+      "start_ms": 69194,
+      "end_ms": 77450,
+      "duration_ms": 8256,
       "clauses": [
         {
           "index": 0,
           "text": "でも、",
-          "start_ms": 68930,
-          "end_ms": 70013,
-          "duration_ms": 1083
+          "start_ms": 69194,
+          "end_ms": 70300,
+          "duration_ms": 1106
         },
         {
           "index": 1,
-          "text": "そくりょうの点はさんぜんななひゃくななじゅうごてんごろくメートルです。",
-          "start_ms": 70263,
-          "end_ms": 76536,
-          "duration_ms": 6273
+          "text": "そくりょうした高さはさんぜんななひゃくななじゅうごてんごろくメートルです。",
+          "start_ms": 70550,
+          "end_ms": 77450,
+          "duration_ms": 6900
         }
       ]
     },
     {
       "index": 12,
       "text": "少し違います。",
-      "start_ms": 77036,
-      "end_ms": 79315,
-      "duration_ms": 2279,
+      "start_ms": 77950,
+      "end_ms": 80206,
+      "duration_ms": 2256,
       "clauses": [
         {
           "index": 0,
           "text": "少し違います。",
-          "start_ms": 77036,
-          "end_ms": 79315,
-          "duration_ms": 2279
+          "start_ms": 77950,
+          "end_ms": 80206,
+          "duration_ms": 2256
         }
       ]
     },
     {
       "index": 13,
       "text": "むかしから、日本人はふじさんをかみさまのやまだと思っていました。",
-      "start_ms": 79815,
-      "end_ms": 87560,
-      "duration_ms": 7745,
+      "start_ms": 80706,
+      "end_ms": 88404,
+      "duration_ms": 7698,
       "clauses": [
         {
           "index": 0,
           "text": "むかしから、",
-          "start_ms": 79815,
-          "end_ms": 81571,
-          "duration_ms": 1756
+          "start_ms": 80706,
+          "end_ms": 82474,
+          "duration_ms": 1768
         },
         {
           "index": 1,
           "text": "日本人はふじさんをかみさまのやまだと思っていました。",
-          "start_ms": 81821,
-          "end_ms": 87560,
-          "duration_ms": 5739
+          "start_ms": 82724,
+          "end_ms": 88404,
+          "duration_ms": 5680
         }
       ]
     },
     {
       "index": 14,
       "text": "やまの上には、せんげんじんじゃがあります。",
-      "start_ms": 88060,
-      "end_ms": 93111,
-      "duration_ms": 5051,
+      "start_ms": 88904,
+      "end_ms": 94014,
+      "duration_ms": 5110,
       "clauses": [
         {
           "index": 0,
           "text": "やまの上には、",
-          "start_ms": 88060,
-          "end_ms": 90048,
-          "duration_ms": 1988
+          "start_ms": 88904,
+          "end_ms": 91032,
+          "duration_ms": 2128
         },
         {
           "index": 1,
           "text": "せんげんじんじゃがあります。",
-          "start_ms": 90298,
-          "end_ms": 93111,
-          "duration_ms": 2813
+          "start_ms": 91282,
+          "end_ms": 94014,
+          "duration_ms": 2732
         }
       ]
     },
     {
       "index": 15,
-      "text": "むかしは、ふじさんにのぼることは、かみさまのたいせつなぎょうじでした。",
-      "start_ms": 93611,
-      "end_ms": 102004,
-      "duration_ms": 8393,
+      "text": "むかしは、ふじさんにのぼることは、かみさまへのたいせつなぎょうじでした。",
+      "start_ms": 94514,
+      "end_ms": 103010,
+      "duration_ms": 8496,
       "clauses": [
         {
           "index": 0,
           "text": "むかしは、",
-          "start_ms": 93611,
-          "end_ms": 95216,
+          "start_ms": 94514,
+          "end_ms": 96119,
           "duration_ms": 1605
         },
         {
           "index": 1,
           "text": "ふじさんにのぼることは、",
-          "start_ms": 95466,
-          "end_ms": 98198,
-          "duration_ms": 2732
+          "start_ms": 96369,
+          "end_ms": 99042,
+          "duration_ms": 2673
         },
         {
           "index": 2,
-          "text": "かみさまのたいせつなぎょうじでした。",
-          "start_ms": 98448,
-          "end_ms": 102004,
-          "duration_ms": 3556
+          "text": "かみさまへのたいせつなぎょうじでした。",
+          "start_ms": 99292,
+          "end_ms": 103010,
+          "duration_ms": 3718
         }
       ]
     },
     {
       "index": 16,
       "text": "せんげんじんじゃは、ふじさんのかみさまのじんじゃです。",
-      "start_ms": 102504,
-      "end_ms": 108612,
-      "duration_ms": 6108,
+      "start_ms": 103510,
+      "end_ms": 109549,
+      "duration_ms": 6039,
       "clauses": [
         {
           "index": 0,
           "text": "せんげんじんじゃは、",
-          "start_ms": 102504,
-          "end_ms": 104806,
-          "duration_ms": 2302
+          "start_ms": 103510,
+          "end_ms": 105766,
+          "duration_ms": 2256
         },
         {
           "index": 1,
           "text": "ふじさんのかみさまのじんじゃです。",
-          "start_ms": 105056,
-          "end_ms": 108612,
-          "duration_ms": 3556
+          "start_ms": 106016,
+          "end_ms": 109549,
+          "duration_ms": 3533
         }
       ]
     },
     {
       "index": 17,
       "text": "日本には、せんげんじんじゃがたくさんあります。",
-      "start_ms": 109112,
-      "end_ms": 114547,
-      "duration_ms": 5435,
+      "start_ms": 110049,
+      "end_ms": 115507,
+      "duration_ms": 5458,
       "clauses": [
         {
           "index": 0,
           "text": "日本には、",
-          "start_ms": 109112,
-          "end_ms": 110880,
+          "start_ms": 110049,
+          "end_ms": 111817,
           "duration_ms": 1768
         },
         {
           "index": 1,
           "text": "せんげんじんじゃがたくさんあります。",
-          "start_ms": 111130,
-          "end_ms": 114547,
-          "duration_ms": 3417
+          "start_ms": 112067,
+          "end_ms": 115507,
+          "duration_ms": 3440
         }
       ]
     },
     {
       "index": 18,
-      "text": "むかしから、ふじさんをえがく人がたくさんいました。",
-      "start_ms": 115047,
-      "end_ms": 120923,
-      "duration_ms": 5876,
+      "text": "むかしから、ふじさんをかく人がたくさんいました。",
+      "start_ms": 116007,
+      "end_ms": 121651,
+      "duration_ms": 5644,
       "clauses": [
         {
           "index": 0,
           "text": "むかしから、",
-          "start_ms": 115047,
-          "end_ms": 116827,
-          "duration_ms": 1780
+          "start_ms": 116007,
+          "end_ms": 117845,
+          "duration_ms": 1838
         },
         {
           "index": 1,
-          "text": "ふじさんをえがく人がたくさんいました。",
-          "start_ms": 117077,
-          "end_ms": 120923,
-          "duration_ms": 3846
+          "text": "ふじさんをかく人がたくさんいました。",
+          "start_ms": 118095,
+          "end_ms": 121651,
+          "duration_ms": 3556
         }
       ]
     },
     {
       "index": 19,
       "text": "いまも、ふじさんは日本のれきしとぶんかのたいせつなばしょです。",
-      "start_ms": 121423,
-      "end_ms": 128262,
-      "duration_ms": 6839,
+      "start_ms": 122151,
+      "end_ms": 128851,
+      "duration_ms": 6700,
       "clauses": [
         {
           "index": 0,
           "text": "いまも、",
-          "start_ms": 121423,
-          "end_ms": 122494,
-          "duration_ms": 1071
+          "start_ms": 122151,
+          "end_ms": 123176,
+          "duration_ms": 1025
         },
         {
           "index": 1,
           "text": "ふじさんは日本のれきしとぶんかのたいせつなばしょです。",
-          "start_ms": 122744,
-          "end_ms": 128262,
-          "duration_ms": 5518
+          "start_ms": 123426,
+          "end_ms": 128851,
+          "duration_ms": 5425
         }
       ]
     },
     {
       "index": 20,
       "text": "にせんじゅうさん年、ふじさんはせかいぶんかいさんになりました。",
-      "start_ms": 128762,
-      "end_ms": 135683,
-      "duration_ms": 6921,
+      "start_ms": 129351,
+      "end_ms": 136283,
+      "duration_ms": 6932,
       "clauses": [
         {
           "index": 0,
           "text": "にせんじゅうさん年、",
-          "start_ms": 128762,
-          "end_ms": 130983,
-          "duration_ms": 2221
+          "start_ms": 129351,
+          "end_ms": 131630,
+          "duration_ms": 2279
         },
         {
           "index": 1,
           "text": "ふじさんはせかいぶんかいさんになりました。",
-          "start_ms": 131233,
-          "end_ms": 135683,
-          "duration_ms": 4450
+          "start_ms": 131880,
+          "end_ms": 136283,
+          "duration_ms": 4403
         }
       ]
     },
     {
       "index": 21,
       "text": "その名前は「しんこうのたいしょうとげいじゅつのげんせん」です。",
-      "start_ms": 136183,
-      "end_ms": 141724,
-      "duration_ms": 5541,
+      "start_ms": 136783,
+      "end_ms": 142382,
+      "duration_ms": 5599,
       "clauses": [
         {
           "index": 0,
           "text": "その名前は「しんこうのたいしょうとげいじゅつのげんせん」です。",
-          "start_ms": 136183,
-          "end_ms": 141724,
-          "duration_ms": 5541
+          "start_ms": 136783,
+          "end_ms": 142382,
+          "duration_ms": 5599
         }
       ]
     },
     {
       "index": 22,
-      "text": "日本人は、ふじさんを日本で一番たいせつなやまだと思っています。",
-      "start_ms": 142224,
-      "end_ms": 150097,
-      "duration_ms": 7873,
+      "text": "日本人は、ふじさんを日本のたいせつなやまだと思っています。",
+      "start_ms": 142882,
+      "end_ms": 150186,
+      "duration_ms": 7304,
       "clauses": [
         {
           "index": 0,
           "text": "日本人は、",
-          "start_ms": 142224,
-          "end_ms": 144143,
-          "duration_ms": 1919
+          "start_ms": 142882,
+          "end_ms": 144778,
+          "duration_ms": 1896
         },
         {
           "index": 1,
-          "text": "ふじさんを日本で一番たいせつなやまだと思っています。",
-          "start_ms": 144393,
-          "end_ms": 150097,
-          "duration_ms": 5704
+          "text": "ふじさんを日本のたいせつなやまだと思っています。",
+          "start_ms": 145028,
+          "end_ms": 150186,
+          "duration_ms": 5158
         }
       ]
     },
     {
       "index": 23,
       "text": "なつは、ふじさんにのぼる人がたくさんいます。",
-      "start_ms": 150597,
-      "end_ms": 156055,
-      "duration_ms": 5458,
+      "start_ms": 150686,
+      "end_ms": 156121,
+      "duration_ms": 5435,
       "clauses": [
         {
           "index": 0,
           "text": "なつは、",
-          "start_ms": 150597,
-          "end_ms": 152098,
-          "duration_ms": 1501
+          "start_ms": 150686,
+          "end_ms": 152222,
+          "duration_ms": 1536
         },
         {
           "index": 1,
           "text": "ふじさんにのぼる人がたくさんいます。",
-          "start_ms": 152348,
-          "end_ms": 156055,
-          "duration_ms": 3707
+          "start_ms": 152472,
+          "end_ms": 156121,
+          "duration_ms": 3649
         }
       ]
     },
     {
       "index": 24,
-      "text": "ふじさんのちかくには、かんこうのばしょがたくさんあります。",
-      "start_ms": 156555,
-      "end_ms": 163058,
-      "duration_ms": 6503,
+      "text": "ふじさんのちかくには、かんこう地がたくさんあります。",
+      "start_ms": 156621,
+      "end_ms": 162543,
+      "duration_ms": 5922,
       "clauses": [
         {
           "index": 0,
           "text": "ふじさんのちかくには、",
-          "start_ms": 156555,
-          "end_ms": 159159,
-          "duration_ms": 2604
+          "start_ms": 156621,
+          "end_ms": 159202,
+          "duration_ms": 2581
         },
         {
           "index": 1,
-          "text": "かんこうのばしょがたくさんあります。",
-          "start_ms": 159409,
-          "end_ms": 163058,
-          "duration_ms": 3649
+          "text": "かんこう地がたくさんあります。",
+          "start_ms": 159452,
+          "end_ms": 162543,
+          "duration_ms": 3091
         }
       ]
     },
     {
       "index": 25,
       "text": "でも、ふゆはゆきが多く、みちがしまるので、のぼることはできません。",
-      "start_ms": 163558,
-      "end_ms": 172866,
-      "duration_ms": 9308,
+      "start_ms": 163043,
+      "end_ms": 172536,
+      "duration_ms": 9493,
       "clauses": [
         {
           "index": 0,
           "text": "でも、",
-          "start_ms": 163558,
-          "end_ms": 164641,
-          "duration_ms": 1083
+          "start_ms": 163043,
+          "end_ms": 164103,
+          "duration_ms": 1060
         },
         {
           "index": 1,
           "text": "ふゆはゆきが多く、",
-          "start_ms": 164891,
-          "end_ms": 167495,
-          "duration_ms": 2604
+          "start_ms": 164353,
+          "end_ms": 167119,
+          "duration_ms": 2766
         },
         {
           "index": 2,
           "text": "みちがしまるので、",
-          "start_ms": 167745,
-          "end_ms": 169931,
-          "duration_ms": 2186
+          "start_ms": 167369,
+          "end_ms": 169578,
+          "duration_ms": 2209
         },
         {
           "index": 3,
           "text": "のぼることはできません。",
-          "start_ms": 170181,
-          "end_ms": 172866,
-          "duration_ms": 2685
+          "start_ms": 169828,
+          "end_ms": 172536,
+          "duration_ms": 2708
         }
       ]
     },
     {
       "index": 26,
       "text": "ふじさんにのぼる人は、あたたかいふくを持っていかなければいけません。",
-      "start_ms": 173366,
-      "end_ms": 180425,
-      "duration_ms": 7059,
+      "start_ms": 173036,
+      "end_ms": 180119,
+      "duration_ms": 7083,
       "clauses": [
         {
           "index": 0,
           "text": "ふじさんにのぼる人は、",
-          "start_ms": 173366,
-          "end_ms": 176074,
-          "duration_ms": 2708
+          "start_ms": 173036,
+          "end_ms": 175663,
+          "duration_ms": 2627
         },
         {
           "index": 1,
           "text": "あたたかいふくを持っていかなければいけません。",
-          "start_ms": 176324,
-          "end_ms": 180425,
-          "duration_ms": 4101
+          "start_ms": 175913,
+          "end_ms": 180119,
+          "duration_ms": 4206
         }
       ]
     },
     {
       "index": 27,
       "text": "やまの上は、なつでもさむいからです。",
-      "start_ms": 180925,
-      "end_ms": 185918,
-      "duration_ms": 4993,
+      "start_ms": 180619,
+      "end_ms": 185555,
+      "duration_ms": 4936,
       "clauses": [
         {
           "index": 0,
           "text": "やまの上は、",
-          "start_ms": 180925,
-          "end_ms": 182867,
-          "duration_ms": 1942
+          "start_ms": 180619,
+          "end_ms": 182573,
+          "duration_ms": 1954
         },
         {
           "index": 1,
           "text": "なつでもさむいからです。",
-          "start_ms": 183117,
-          "end_ms": 185918,
-          "duration_ms": 2801
+          "start_ms": 182823,
+          "end_ms": 185555,
+          "duration_ms": 2732
         }
       ]
     },
     {
       "index": 28,
       "text": "これは、私のよていです。",
-      "start_ms": 186418,
-      "end_ms": 190308,
-      "duration_ms": 3890,
+      "start_ms": 186055,
+      "end_ms": 190026,
+      "duration_ms": 3971,
       "clauses": [
         {
           "index": 0,
           "text": "これは、",
-          "start_ms": 186418,
-          "end_ms": 187710,
-          "duration_ms": 1292
+          "start_ms": 186055,
+          "end_ms": 187358,
+          "duration_ms": 1303
         },
         {
           "index": 1,
           "text": "私のよていです。",
-          "start_ms": 187960,
-          "end_ms": 190308,
-          "duration_ms": 2348
+          "start_ms": 187608,
+          "end_ms": 190026,
+          "duration_ms": 2418
         }
       ]
     },
     {
       "index": 29,
       "text": "私は、らいねんのなつ、ともだちとふじさんに登ろうと思っています。",
-      "start_ms": 190808,
-      "end_ms": 199398,
-      "duration_ms": 8590,
+      "start_ms": 190526,
+      "end_ms": 199256,
+      "duration_ms": 8730,
       "clauses": [
         {
           "index": 0,
           "text": "私は、",
-          "start_ms": 190808,
-          "end_ms": 192437,
-          "duration_ms": 1629
+          "start_ms": 190526,
+          "end_ms": 192224,
+          "duration_ms": 1698
         },
         {
           "index": 1,
           "text": "らいねんのなつ、",
-          "start_ms": 192687,
-          "end_ms": 194768,
-          "duration_ms": 2081
+          "start_ms": 192474,
+          "end_ms": 194579,
+          "duration_ms": 2105
         },
         {
           "index": 2,
           "text": "ともだちとふじさんに登ろうと思っています。",
-          "start_ms": 195018,
-          "end_ms": 199398,
-          "duration_ms": 4380
+          "start_ms": 194829,
+          "end_ms": 199256,
+          "duration_ms": 4427
         }
       ]
     },
     {
       "index": 30,
       "text": "そのときは、みずやたべものをたくさん持っていこうと思っています。",
-      "start_ms": 199898,
-      "end_ms": 207016,
-      "duration_ms": 7118,
+      "start_ms": 199756,
+      "end_ms": 206897,
+      "duration_ms": 7141,
       "clauses": [
         {
           "index": 0,
           "text": "そのときは、",
-          "start_ms": 199898,
-          "end_ms": 201805,
-          "duration_ms": 1907
+          "start_ms": 199756,
+          "end_ms": 201675,
+          "duration_ms": 1919
         },
         {
           "index": 1,
           "text": "みずやたべものをたくさん持っていこうと思っています。",
-          "start_ms": 202055,
-          "end_ms": 207016,
-          "duration_ms": 4961
+          "start_ms": 201925,
+          "end_ms": 206897,
+          "duration_ms": 4972
         }
       ]
     },
     {
       "index": 31,
-      "text": "のぼる前に、てんきをよくしらべるほうがいいと思います。",
-      "start_ms": 207516,
-      "end_ms": 213972,
-      "duration_ms": 6456,
+      "text": "のぼる前に、てんきをよく調べたほうがいいと思います。",
+      "start_ms": 207397,
+      "end_ms": 213900,
+      "duration_ms": 6503,
       "clauses": [
         {
           "index": 0,
           "text": "のぼる前に、",
-          "start_ms": 207516,
-          "end_ms": 209458,
-          "duration_ms": 1942
+          "start_ms": 207397,
+          "end_ms": 209351,
+          "duration_ms": 1954
         },
         {
           "index": 1,
-          "text": "てんきをよくしらべるほうがいいと思います。",
-          "start_ms": 209708,
-          "end_ms": 213972,
-          "duration_ms": 4264
+          "text": "てんきをよく調べたほうがいいと思います。",
+          "start_ms": 209601,
+          "end_ms": 213900,
+          "duration_ms": 4299
         }
       ]
     }
