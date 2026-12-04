@@ -2,248 +2,248 @@
   "audio_file": "a2.2-s10-fuji-san-c03.wav",
   "sample_rate": 44100,
   "pause_ms": 500,
-  "total_duration_ms": 60968,
+  "total_duration_ms": 60376,
   "sentences": [
     {
       "index": 0,
       "text": "ふじさんにのぼる",
       "start_ms": 0,
-      "end_ms": 2075,
-      "duration_ms": 2075,
+      "end_ms": 2098,
+      "duration_ms": 2098,
       "clauses": [
         {
           "index": 0,
           "text": "ふじさんにのぼる",
           "start_ms": 0,
-          "end_ms": 2075,
-          "duration_ms": 2075
+          "end_ms": 2098,
+          "duration_ms": 2098
         }
       ]
     },
     {
       "index": 1,
       "text": "なつは、ふじさんにのぼる人がたくさんいます。",
-      "start_ms": 2575,
-      "end_ms": 7614,
-      "duration_ms": 5039,
+      "start_ms": 2598,
+      "end_ms": 7521,
+      "duration_ms": 4923,
       "clauses": [
         {
           "index": 0,
           "text": "なつは、",
-          "start_ms": 2575,
-          "end_ms": 3988,
-          "duration_ms": 1413
+          "start_ms": 2598,
+          "end_ms": 3977,
+          "duration_ms": 1379
         },
         {
           "index": 1,
           "text": "ふじさんにのぼる人がたくさんいます。",
-          "start_ms": 4238,
-          "end_ms": 7614,
-          "duration_ms": 3376
+          "start_ms": 4227,
+          "end_ms": 7521,
+          "duration_ms": 3294
         }
       ]
     },
     {
       "index": 2,
-      "text": "ふじさんのちかくには、かんこうのばしょがたくさんあります。",
-      "start_ms": 8114,
-      "end_ms": 13885,
-      "duration_ms": 5771,
+      "text": "ふじさんのちかくには、かんこう地がたくさんあります。",
+      "start_ms": 8021,
+      "end_ms": 13351,
+      "duration_ms": 5330,
       "clauses": [
         {
           "index": 0,
           "text": "ふじさんのちかくには、",
-          "start_ms": 8114,
-          "end_ms": 10468,
-          "duration_ms": 2354
+          "start_ms": 8021,
+          "end_ms": 10236,
+          "duration_ms": 2215
         },
         {
           "index": 1,
-          "text": "かんこうのばしょがたくさんあります。",
-          "start_ms": 10718,
-          "end_ms": 13885,
-          "duration_ms": 3167
+          "text": "かんこう地がたくさんあります。",
+          "start_ms": 10486,
+          "end_ms": 13351,
+          "duration_ms": 2865
         }
       ]
     },
     {
       "index": 3,
       "text": "でも、ふゆはゆきが多く、みちがしまるので、のぼることはできません。",
-      "start_ms": 14385,
-      "end_ms": 22984,
-      "duration_ms": 8599,
+      "start_ms": 13851,
+      "end_ms": 22565,
+      "duration_ms": 8714,
       "clauses": [
         {
           "index": 0,
           "text": "でも、",
-          "start_ms": 14385,
-          "end_ms": 15404,
-          "duration_ms": 1019
+          "start_ms": 13851,
+          "end_ms": 14846,
+          "duration_ms": 995
         },
         {
           "index": 1,
           "text": "ふゆはゆきが多く、",
-          "start_ms": 15654,
-          "end_ms": 18089,
-          "duration_ms": 2435
+          "start_ms": 15096,
+          "end_ms": 17566,
+          "duration_ms": 2470
         },
         {
           "index": 2,
           "text": "みちがしまるので、",
-          "start_ms": 18339,
-          "end_ms": 20345,
+          "start_ms": 17816,
+          "end_ms": 19822,
           "duration_ms": 2006
         },
         {
           "index": 3,
           "text": "のぼることはできません。",
-          "start_ms": 20595,
-          "end_ms": 22984,
-          "duration_ms": 2389
+          "start_ms": 20072,
+          "end_ms": 22565,
+          "duration_ms": 2493
         }
       ]
     },
     {
       "index": 4,
       "text": "ふじさんにのぼる人は、あたたかいふくを持っていかなければいけません。",
-      "start_ms": 23484,
-      "end_ms": 29963,
-      "duration_ms": 6479,
+      "start_ms": 23065,
+      "end_ms": 29497,
+      "duration_ms": 6432,
       "clauses": [
         {
           "index": 0,
           "text": "ふじさんにのぼる人は、",
-          "start_ms": 23484,
-          "end_ms": 25896,
-          "duration_ms": 2412
+          "start_ms": 23065,
+          "end_ms": 25488,
+          "duration_ms": 2423
         },
         {
           "index": 1,
           "text": "あたたかいふくを持っていかなければいけません。",
-          "start_ms": 26146,
-          "end_ms": 29963,
-          "duration_ms": 3817
+          "start_ms": 25738,
+          "end_ms": 29497,
+          "duration_ms": 3759
         }
       ]
     },
     {
       "index": 5,
       "text": "やまの上は、なつでもさむいからです。",
-      "start_ms": 30463,
-      "end_ms": 34956,
-      "duration_ms": 4493,
+      "start_ms": 29997,
+      "end_ms": 34478,
+      "duration_ms": 4481,
       "clauses": [
         {
           "index": 0,
           "text": "やまの上は、",
-          "start_ms": 30463,
-          "end_ms": 32213,
-          "duration_ms": 1750
+          "start_ms": 29997,
+          "end_ms": 31712,
+          "duration_ms": 1715
         },
         {
           "index": 1,
           "text": "なつでもさむいからです。",
-          "start_ms": 32463,
-          "end_ms": 34956,
-          "duration_ms": 2493
+          "start_ms": 31962,
+          "end_ms": 34478,
+          "duration_ms": 2516
         }
       ]
     },
     {
       "index": 6,
       "text": "これは、私のよていです。",
-      "start_ms": 35456,
-      "end_ms": 39066,
-      "duration_ms": 3610,
+      "start_ms": 34978,
+      "end_ms": 38589,
+      "duration_ms": 3611,
       "clauses": [
         {
           "index": 0,
           "text": "これは、",
-          "start_ms": 35456,
-          "end_ms": 36660,
-          "duration_ms": 1204
+          "start_ms": 34978,
+          "end_ms": 36171,
+          "duration_ms": 1193
         },
         {
           "index": 1,
           "text": "私のよていです。",
-          "start_ms": 36910,
-          "end_ms": 39066,
-          "duration_ms": 2156
+          "start_ms": 36421,
+          "end_ms": 38589,
+          "duration_ms": 2168
         }
       ]
     },
     {
       "index": 7,
       "text": "私は、らいねんのなつ、ともだちとふじさんに登ろうと思っています。",
-      "start_ms": 39566,
-      "end_ms": 47534,
-      "duration_ms": 7968,
+      "start_ms": 39089,
+      "end_ms": 46999,
+      "duration_ms": 7910,
       "clauses": [
         {
           "index": 0,
           "text": "私は、",
-          "start_ms": 39566,
-          "end_ms": 41096,
-          "duration_ms": 1530
+          "start_ms": 39089,
+          "end_ms": 40642,
+          "duration_ms": 1553
         },
         {
           "index": 1,
           "text": "らいねんのなつ、",
-          "start_ms": 41346,
-          "end_ms": 43224,
+          "start_ms": 40892,
+          "end_ms": 42770,
           "duration_ms": 1878
         },
         {
           "index": 2,
           "text": "ともだちとふじさんに登ろうと思っています。",
-          "start_ms": 43474,
-          "end_ms": 47534,
-          "duration_ms": 4060
+          "start_ms": 43020,
+          "end_ms": 46999,
+          "duration_ms": 3979
         }
       ]
     },
     {
       "index": 8,
       "text": "そのときは、みずやたべものをたくさん持っていこうと思っています。",
-      "start_ms": 48034,
-      "end_ms": 54582,
-      "duration_ms": 6548,
+      "start_ms": 47499,
+      "end_ms": 54024,
+      "duration_ms": 6525,
       "clauses": [
         {
           "index": 0,
           "text": "そのときは、",
-          "start_ms": 48034,
-          "end_ms": 49784,
-          "duration_ms": 1750
+          "start_ms": 47499,
+          "end_ms": 49272,
+          "duration_ms": 1773
         },
         {
           "index": 1,
           "text": "みずやたべものをたくさん持っていこうと思っています。",
-          "start_ms": 50034,
-          "end_ms": 54582,
-          "duration_ms": 4548
+          "start_ms": 49522,
+          "end_ms": 54024,
+          "duration_ms": 4502
         }
       ]
     },
     {
       "index": 9,
-      "text": "のぼる前に、てんきをよくしらべるほうがいいと思います。",
-      "start_ms": 55082,
-      "end_ms": 60968,
-      "duration_ms": 5886,
+      "text": "のぼる前に、てんきをよく調べたほうがいいと思います。",
+      "start_ms": 54524,
+      "end_ms": 60376,
+      "duration_ms": 5852,
       "clauses": [
         {
           "index": 0,
           "text": "のぼる前に、",
-          "start_ms": 55082,
-          "end_ms": 56855,
-          "duration_ms": 1773
+          "start_ms": 54524,
+          "end_ms": 56263,
+          "duration_ms": 1739
         },
         {
           "index": 1,
-          "text": "てんきをよくしらべるほうがいいと思います。",
-          "start_ms": 57105,
-          "end_ms": 60968,
+          "text": "てんきをよく調べたほうがいいと思います。",
+          "start_ms": 56513,
+          "end_ms": 60376,
           "duration_ms": 3863
         }
       ]
