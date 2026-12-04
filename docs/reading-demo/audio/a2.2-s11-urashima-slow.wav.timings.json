@@ -2,43 +2,43 @@
   "audio_file": "a2.2-s11-urashima-slow.wav",
   "sample_rate": 44100,
   "pause_ms": 500,
-  "total_duration_ms": 320565,
+  "total_duration_ms": 322815,
   "sentences": [
     {
       "index": 0,
       "text": "うらしまたろう",
       "start_ms": 0,
-      "end_ms": 2081,
-      "duration_ms": 2081,
+      "end_ms": 2012,
+      "duration_ms": 2012,
       "clauses": [
         {
           "index": 0,
           "text": "うらしまたろう",
           "start_ms": 0,
-          "end_ms": 2081,
-          "duration_ms": 2081
+          "end_ms": 2012,
+          "duration_ms": 2012
         }
       ]
     },
     {
       "index": 1,
       "text": "むかし、うみのちかくのまちに、うらしまたろうというわかいりょうしがいました。",
-      "start_ms": 2581,
-      "end_ms": 10012,
+      "start_ms": 2512,
+      "end_ms": 9943,
       "duration_ms": 7431,
       "clauses": [
         {
           "index": 0,
           "text": "むかし、うみのちかくのまちに、",
-          "start_ms": 2581,
-          "end_ms": 5719,
+          "start_ms": 2512,
+          "end_ms": 5650,
           "duration_ms": 3138
         },
         {
           "index": 1,
           "text": "うらしまたろうというわかいりょうしがいました。",
-          "start_ms": 5969,
-          "end_ms": 10012,
+          "start_ms": 5900,
+          "end_ms": 9943,
           "duration_ms": 4043
         }
       ]
@@ -46,351 +46,351 @@
     {
       "index": 2,
       "text": "まいにち、ふねでうみへ行って、さかなを取っていました。",
-      "start_ms": 10512,
-      "end_ms": 17848,
-      "duration_ms": 7336,
+      "start_ms": 10443,
+      "end_ms": 17780,
+      "duration_ms": 7337,
       "clauses": [
         {
           "index": 0,
           "text": "まいにち、",
-          "start_ms": 10512,
-          "end_ms": 12419,
-          "duration_ms": 1907
+          "start_ms": 10443,
+          "end_ms": 12281,
+          "duration_ms": 1838
         },
         {
           "index": 1,
           "text": "ふねでうみへ行って、",
-          "start_ms": 12669,
-          "end_ms": 14913,
-          "duration_ms": 2244
+          "start_ms": 12531,
+          "end_ms": 14810,
+          "duration_ms": 2279
         },
         {
           "index": 2,
           "text": "さかなを取っていました。",
-          "start_ms": 15163,
-          "end_ms": 17848,
-          "duration_ms": 2685
+          "start_ms": 15060,
+          "end_ms": 17780,
+          "duration_ms": 2720
         }
       ]
     },
     {
       "index": 3,
       "text": "りょうしんとふるいいえに住んでいました。",
-      "start_ms": 18348,
-      "end_ms": 21915,
-      "duration_ms": 3567,
+      "start_ms": 18280,
+      "end_ms": 21882,
+      "duration_ms": 3602,
       "clauses": [
         {
           "index": 0,
           "text": "りょうしんとふるいいえに住んでいました。",
-          "start_ms": 18348,
-          "end_ms": 21915,
-          "duration_ms": 3567
+          "start_ms": 18280,
+          "end_ms": 21882,
+          "duration_ms": 3602
         }
       ]
     },
     {
       "index": 4,
-      "text": "あるひ、浦島はまちへ帰りました。",
-      "start_ms": 22415,
-      "end_ms": 27303,
-      "duration_ms": 4888,
+      "text": "あるひ、浦島ははまへ帰りました。",
+      "start_ms": 22382,
+      "end_ms": 27190,
+      "duration_ms": 4808,
       "clauses": [
         {
           "index": 0,
           "text": "あるひ、",
-          "start_ms": 22415,
-          "end_ms": 23927,
-          "duration_ms": 1512
+          "start_ms": 22382,
+          "end_ms": 23802,
+          "duration_ms": 1420
         },
         {
           "index": 1,
-          "text": "浦島はまちへ帰りました。",
-          "start_ms": 24177,
-          "end_ms": 27303,
-          "duration_ms": 3126
+          "text": "浦島ははまへ帰りました。",
+          "start_ms": 24052,
+          "end_ms": 27190,
+          "duration_ms": 3138
         }
       ]
     },
     {
       "index": 5,
       "text": "そのとき、おとこのこたちがかめをけっていました。",
-      "start_ms": 27803,
-      "end_ms": 34062,
-      "duration_ms": 6259,
+      "start_ms": 27690,
+      "end_ms": 33983,
+      "duration_ms": 6293,
       "clauses": [
         {
           "index": 0,
           "text": "そのとき、",
-          "start_ms": 27803,
-          "end_ms": 29594,
+          "start_ms": 27690,
+          "end_ms": 29481,
           "duration_ms": 1791
         },
         {
           "index": 1,
           "text": "おとこのこたちがかめをけっていました。",
-          "start_ms": 29844,
-          "end_ms": 34062,
-          "duration_ms": 4218
+          "start_ms": 29731,
+          "end_ms": 33983,
+          "duration_ms": 4252
         }
       ]
     },
     {
       "index": 6,
       "text": "「やめてください」と言いましたが、おとこのこたちはやめませんでした。",
-      "start_ms": 34562,
-      "end_ms": 41808,
-      "duration_ms": 7246,
+      "start_ms": 34483,
+      "end_ms": 41682,
+      "duration_ms": 7199,
       "clauses": [
         {
           "index": 0,
           "text": "「やめてください」と言いましたが、",
-          "start_ms": 34562,
-          "end_ms": 37677,
+          "start_ms": 34483,
+          "end_ms": 37598,
           "duration_ms": 3115
         },
         {
           "index": 1,
           "text": "おとこのこたちはやめませんでした。",
-          "start_ms": 37927,
-          "end_ms": 41808,
-          "duration_ms": 3881
+          "start_ms": 37848,
+          "end_ms": 41682,
+          "duration_ms": 3834
         }
       ]
     },
     {
       "index": 7,
       "text": "浦島は「そのかめを売ってください。",
-      "start_ms": 42308,
-      "end_ms": 46212,
-      "duration_ms": 3904,
+      "start_ms": 42182,
+      "end_ms": 46098,
+      "duration_ms": 3916,
       "clauses": [
         {
           "index": 0,
           "text": "浦島は「そのかめを売ってください。",
-          "start_ms": 42308,
-          "end_ms": 46212,
-          "duration_ms": 3904
+          "start_ms": 42182,
+          "end_ms": 46098,
+          "duration_ms": 3916
         }
       ]
     },
     {
       "index": 8,
       "text": "おかねをあげます」と言って、かめを買いました。",
-      "start_ms": 46712,
-      "end_ms": 51902,
-      "duration_ms": 5190,
+      "start_ms": 46598,
+      "end_ms": 51847,
+      "duration_ms": 5249,
       "clauses": [
         {
           "index": 0,
           "text": "おかねをあげます」と言って、",
-          "start_ms": 46712,
-          "end_ms": 49455,
-          "duration_ms": 2743
+          "start_ms": 46598,
+          "end_ms": 49283,
+          "duration_ms": 2685
         },
         {
           "index": 1,
           "text": "かめを買いました。",
-          "start_ms": 49705,
-          "end_ms": 51902,
-          "duration_ms": 2197
+          "start_ms": 49533,
+          "end_ms": 51847,
+          "duration_ms": 2314
         }
       ]
     },
     {
       "index": 9,
       "text": "浦島はかめをうみへ連れて行って、「うみへ帰ってください」と言いました。",
-      "start_ms": 52402,
-      "end_ms": 59764,
-      "duration_ms": 7362,
+      "start_ms": 52347,
+      "end_ms": 59813,
+      "duration_ms": 7466,
       "clauses": [
         {
           "index": 0,
           "text": "浦島はかめをうみへ連れて行って、",
-          "start_ms": 52402,
-          "end_ms": 56109,
-          "duration_ms": 3707
+          "start_ms": 52347,
+          "end_ms": 56112,
+          "duration_ms": 3765
         },
         {
           "index": 1,
           "text": "「うみへ帰ってください」と言いました。",
-          "start_ms": 56359,
-          "end_ms": 59764,
-          "duration_ms": 3405
+          "start_ms": 56362,
+          "end_ms": 59813,
+          "duration_ms": 3451
         }
       ]
     },
     {
       "index": 10,
       "text": "かめはうみに入って、いなくなりました。",
-      "start_ms": 60264,
-      "end_ms": 65327,
-      "duration_ms": 5063,
+      "start_ms": 60313,
+      "end_ms": 65515,
+      "duration_ms": 5202,
       "clauses": [
         {
           "index": 0,
           "text": "かめはうみに入って、",
-          "start_ms": 60264,
-          "end_ms": 62926,
-          "duration_ms": 2662
+          "start_ms": 60313,
+          "end_ms": 63068,
+          "duration_ms": 2755
         },
         {
           "index": 1,
           "text": "いなくなりました。",
-          "start_ms": 63176,
-          "end_ms": 65327,
-          "duration_ms": 2151
+          "start_ms": 63318,
+          "end_ms": 65515,
+          "duration_ms": 2197
         }
       ]
     },
     {
       "index": 11,
       "text": "二、三日後、浦島はふねでうみへ行って、さかなを取っていました。",
-      "start_ms": 65827,
-      "end_ms": 74763,
-      "duration_ms": 8936,
+      "start_ms": 66015,
+      "end_ms": 74963,
+      "duration_ms": 8948,
       "clauses": [
         {
           "index": 0,
           "text": "二、",
-          "start_ms": 65827,
-          "end_ms": 66411,
-          "duration_ms": 584
+          "start_ms": 66015,
+          "end_ms": 66622,
+          "duration_ms": 607
         },
         {
           "index": 1,
           "text": "三日後、",
-          "start_ms": 66661,
-          "end_ms": 68475,
-          "duration_ms": 1814
+          "start_ms": 66872,
+          "end_ms": 68675,
+          "duration_ms": 1803
         },
         {
           "index": 2,
           "text": "浦島はふねでうみへ行って、",
-          "start_ms": 68725,
-          "end_ms": 71816,
-          "duration_ms": 3091
+          "start_ms": 68925,
+          "end_ms": 72005,
+          "duration_ms": 3080
         },
         {
           "index": 3,
           "text": "さかなを取っていました。",
-          "start_ms": 72066,
-          "end_ms": 74763,
-          "duration_ms": 2697
+          "start_ms": 72255,
+          "end_ms": 74963,
+          "duration_ms": 2708
         }
       ]
     },
     {
       "index": 12,
       "text": "そのとき、うしろで「浦島さん」というこえが聞こえました。",
-      "start_ms": 75263,
-      "end_ms": 81789,
-      "duration_ms": 6526,
+      "start_ms": 75463,
+      "end_ms": 81930,
+      "duration_ms": 6467,
       "clauses": [
         {
           "index": 0,
           "text": "そのとき、",
-          "start_ms": 75263,
-          "end_ms": 77066,
-          "duration_ms": 1803
+          "start_ms": 75463,
+          "end_ms": 77219,
+          "duration_ms": 1756
         },
         {
           "index": 1,
           "text": "うしろで「浦島さん」というこえが聞こえました。",
-          "start_ms": 77316,
-          "end_ms": 81789,
-          "duration_ms": 4473
+          "start_ms": 77469,
+          "end_ms": 81930,
+          "duration_ms": 4461
         }
       ]
     },
     {
       "index": 13,
       "text": "でも、だれもいませんでした。",
-      "start_ms": 82289,
-      "end_ms": 86156,
-      "duration_ms": 3867,
+      "start_ms": 82430,
+      "end_ms": 86308,
+      "duration_ms": 3878,
       "clauses": [
         {
           "index": 0,
           "text": "でも、",
-          "start_ms": 82289,
-          "end_ms": 83372,
-          "duration_ms": 1083
+          "start_ms": 82430,
+          "end_ms": 83501,
+          "duration_ms": 1071
         },
         {
           "index": 1,
           "text": "だれもいませんでした。",
-          "start_ms": 83622,
-          "end_ms": 86156,
-          "duration_ms": 2534
+          "start_ms": 83751,
+          "end_ms": 86308,
+          "duration_ms": 2557
         }
       ]
     },
     {
       "index": 14,
-      "text": "ふねのちかくに、まえのかめがいました。",
-      "start_ms": 86656,
-      "end_ms": 91522,
-      "duration_ms": 4866,
+      "text": "ふねのちかくに、あのかめがいました。",
+      "start_ms": 86808,
+      "end_ms": 91651,
+      "duration_ms": 4843,
       "clauses": [
         {
           "index": 0,
           "text": "ふねのちかくに、",
-          "start_ms": 86656,
-          "end_ms": 88703,
-          "duration_ms": 2047
+          "start_ms": 86808,
+          "end_ms": 88878,
+          "duration_ms": 2070
         },
         {
           "index": 1,
-          "text": "まえのかめがいました。",
-          "start_ms": 88953,
-          "end_ms": 91522,
-          "duration_ms": 2569
+          "text": "あのかめがいました。",
+          "start_ms": 89128,
+          "end_ms": 91651,
+          "duration_ms": 2523
         }
       ]
     },
     {
       "index": 15,
       "text": "かめは「このあいだはありがとうございました。",
-      "start_ms": 92022,
-      "end_ms": 96251,
-      "duration_ms": 4229,
+      "start_ms": 92151,
+      "end_ms": 96438,
+      "duration_ms": 4287,
       "clauses": [
         {
           "index": 0,
           "text": "かめは「このあいだはありがとうございました。",
-          "start_ms": 92022,
-          "end_ms": 96251,
-          "duration_ms": 4229
+          "start_ms": 92151,
+          "end_ms": 96438,
+          "duration_ms": 4287
         }
       ]
     },
     {
       "index": 16,
       "text": "おれいに、りゅうぐうへ案内します」と言って、浦島をうみのしたへ連れて行ってくれました。",
-      "start_ms": 96751,
-      "end_ms": 106166,
-      "duration_ms": 9415,
+      "start_ms": 96938,
+      "end_ms": 106317,
+      "duration_ms": 9379,
       "clauses": [
         {
           "index": 0,
           "text": "おれいに、",
-          "start_ms": 96751,
-          "end_ms": 98113,
-          "duration_ms": 1362
+          "start_ms": 96938,
+          "end_ms": 98334,
+          "duration_ms": 1396
         },
         {
           "index": 1,
           "text": "りゅうぐうへ案内します」と言って、",
-          "start_ms": 98363,
-          "end_ms": 101571,
-          "duration_ms": 3208
+          "start_ms": 98584,
+          "end_ms": 101722,
+          "duration_ms": 3138
         },
         {
           "index": 2,
           "text": "浦島をうみのしたへ連れて行ってくれました。",
-          "start_ms": 101821,
-          "end_ms": 106166,
+          "start_ms": 101972,
+          "end_ms": 106317,
           "duration_ms": 4345
         }
       ]
@@ -398,307 +398,307 @@
     {
       "index": 17,
       "text": "みずのなかを遠くまで行きました。",
-      "start_ms": 106666,
-      "end_ms": 110048,
-      "duration_ms": 3382,
+      "start_ms": 106817,
+      "end_ms": 110210,
+      "duration_ms": 3393,
       "clauses": [
         {
           "index": 0,
           "text": "みずのなかを遠くまで行きました。",
-          "start_ms": 106666,
-          "end_ms": 110048,
-          "duration_ms": 3382
+          "start_ms": 106817,
+          "end_ms": 110210,
+          "duration_ms": 3393
         }
       ]
     },
     {
       "index": 18,
-      "text": "そして、きれいでおおきいいえがありました。",
-      "start_ms": 110548,
-      "end_ms": 115425,
-      "duration_ms": 4877,
+      "text": "そこに、きれいでおおきいいえがありました。",
+      "start_ms": 110710,
+      "end_ms": 115564,
+      "duration_ms": 4854,
       "clauses": [
         {
           "index": 0,
-          "text": "そして、",
-          "start_ms": 110548,
-          "end_ms": 111991,
+          "text": "そこに、",
+          "start_ms": 110710,
+          "end_ms": 112153,
           "duration_ms": 1443
         },
         {
           "index": 1,
           "text": "きれいでおおきいいえがありました。",
-          "start_ms": 112241,
-          "end_ms": 115425,
-          "duration_ms": 3184
+          "start_ms": 112403,
+          "end_ms": 115564,
+          "duration_ms": 3161
         }
       ]
     },
     {
       "index": 19,
       "text": "そこがりゅうぐうでした。",
-      "start_ms": 115925,
-      "end_ms": 118459,
-      "duration_ms": 2534,
+      "start_ms": 116064,
+      "end_ms": 118610,
+      "duration_ms": 2546,
       "clauses": [
         {
           "index": 0,
           "text": "そこがりゅうぐうでした。",
-          "start_ms": 115925,
-          "end_ms": 118459,
-          "duration_ms": 2534
+          "start_ms": 116064,
+          "end_ms": 118610,
+          "duration_ms": 2546
         }
       ]
     },
     {
       "index": 20,
       "text": "いえのなかに、おとひめというきれいなおんなのひとがいました。",
-      "start_ms": 118959,
-      "end_ms": 125415,
+      "start_ms": 119110,
+      "end_ms": 125566,
       "duration_ms": 6456,
       "clauses": [
         {
           "index": 0,
           "text": "いえのなかに、",
-          "start_ms": 118959,
-          "end_ms": 120820,
-          "duration_ms": 1861
+          "start_ms": 119110,
+          "end_ms": 120982,
+          "duration_ms": 1872
         },
         {
           "index": 1,
           "text": "おとひめというきれいなおんなのひとがいました。",
-          "start_ms": 121070,
-          "end_ms": 125415,
-          "duration_ms": 4345
+          "start_ms": 121232,
+          "end_ms": 125566,
+          "duration_ms": 4334
         }
       ]
     },
     {
       "index": 21,
       "text": "おとひめは「かめを助けてくれて、ありがとうございました。",
-      "start_ms": 125915,
-      "end_ms": 132325,
-      "duration_ms": 6410,
+      "start_ms": 126066,
+      "end_ms": 132615,
+      "duration_ms": 6549,
       "clauses": [
         {
           "index": 0,
           "text": "おとひめは「かめを助けてくれて、",
-          "start_ms": 125915,
-          "end_ms": 129436,
-          "duration_ms": 3521
+          "start_ms": 126066,
+          "end_ms": 129703,
+          "duration_ms": 3637
         },
         {
           "index": 1,
           "text": "ありがとうございました。",
-          "start_ms": 129686,
-          "end_ms": 132325,
-          "duration_ms": 2639
+          "start_ms": 129953,
+          "end_ms": 132615,
+          "duration_ms": 2662
         }
       ]
     },
     {
       "index": 22,
       "text": "ここで休んでください」と言いました。",
-      "start_ms": 132825,
-      "end_ms": 136369,
-      "duration_ms": 3544,
+      "start_ms": 133115,
+      "end_ms": 136590,
+      "duration_ms": 3475,
       "clauses": [
         {
           "index": 0,
           "text": "ここで休んでください」と言いました。",
-          "start_ms": 132825,
-          "end_ms": 136369,
-          "duration_ms": 3544
+          "start_ms": 133115,
+          "end_ms": 136590,
+          "duration_ms": 3475
         }
       ]
     },
     {
       "index": 23,
-      "text": "おさけを飲んだり、たべものを食べたりしました。",
-      "start_ms": 136869,
-      "end_ms": 142280,
-      "duration_ms": 5411,
+      "text": "浦島はおさけを飲んだり、さかなを食べたりしました。",
+      "start_ms": 137090,
+      "end_ms": 143349,
+      "duration_ms": 6259,
       "clauses": [
         {
           "index": 0,
-          "text": "おさけを飲んだり、",
-          "start_ms": 136869,
-          "end_ms": 139043,
-          "duration_ms": 2174
+          "text": "浦島はおさけを飲んだり、",
+          "start_ms": 137090,
+          "end_ms": 140170,
+          "duration_ms": 3080
         },
         {
           "index": 1,
-          "text": "たべものを食べたりしました。",
-          "start_ms": 139293,
-          "end_ms": 142280,
-          "duration_ms": 2987
+          "text": "さかなを食べたりしました。",
+          "start_ms": 140420,
+          "end_ms": 143349,
+          "duration_ms": 2929
         }
       ]
     },
     {
       "index": 24,
       "text": "おんなのひとたちがうたって、踊りました。",
-      "start_ms": 142780,
-      "end_ms": 147797,
-      "duration_ms": 5017,
+      "start_ms": 143849,
+      "end_ms": 148877,
+      "duration_ms": 5028,
       "clauses": [
         {
           "index": 0,
           "text": "おんなのひとたちがうたって、",
-          "start_ms": 142780,
-          "end_ms": 145651,
-          "duration_ms": 2871
+          "start_ms": 143849,
+          "end_ms": 146708,
+          "duration_ms": 2859
         },
         {
           "index": 1,
           "text": "踊りました。",
-          "start_ms": 145901,
-          "end_ms": 147797,
-          "duration_ms": 1896
+          "start_ms": 146958,
+          "end_ms": 148877,
+          "duration_ms": 1919
         }
       ]
     },
     {
       "index": 25,
       "text": "それから、おとひめは四つのへやを見せてくれました。",
-      "start_ms": 148297,
-      "end_ms": 154672,
-      "duration_ms": 6375,
+      "start_ms": 149377,
+      "end_ms": 155775,
+      "duration_ms": 6398,
       "clauses": [
         {
           "index": 0,
           "text": "それから、",
-          "start_ms": 148297,
-          "end_ms": 150030,
+          "start_ms": 149377,
+          "end_ms": 151110,
           "duration_ms": 1733
         },
         {
           "index": 1,
           "text": "おとひめは四つのへやを見せてくれました。",
-          "start_ms": 150280,
-          "end_ms": 154672,
-          "duration_ms": 4392
+          "start_ms": 151360,
+          "end_ms": 155775,
+          "duration_ms": 4415
         }
       ]
     },
     {
       "index": 26,
       "text": "はるのへやはさくら、なつのへやはあおいは、あきのへやはこうよう、ふゆのへやはしろいゆきでした。",
-      "start_ms": 155172,
-      "end_ms": 167463,
-      "duration_ms": 12291,
+      "start_ms": 156275,
+      "end_ms": 168486,
+      "duration_ms": 12211,
       "clauses": [
         {
           "index": 0,
           "text": "はるのへやはさくら、",
-          "start_ms": 155172,
-          "end_ms": 157729,
-          "duration_ms": 2557
+          "start_ms": 156275,
+          "end_ms": 158798,
+          "duration_ms": 2523
         },
         {
           "index": 1,
           "text": "なつのへやはあおいは、",
-          "start_ms": 157979,
-          "end_ms": 160699,
-          "duration_ms": 2720
+          "start_ms": 159048,
+          "end_ms": 161733,
+          "duration_ms": 2685
         },
         {
           "index": 2,
           "text": "あきのへやはこうよう、",
-          "start_ms": 160949,
-          "end_ms": 163646,
-          "duration_ms": 2697
+          "start_ms": 161983,
+          "end_ms": 164703,
+          "duration_ms": 2720
         },
         {
           "index": 3,
           "text": "ふゆのへやはしろいゆきでした。",
-          "start_ms": 163896,
-          "end_ms": 167463,
-          "duration_ms": 3567
+          "start_ms": 164953,
+          "end_ms": 168486,
+          "duration_ms": 3533
         }
       ]
     },
     {
       "index": 27,
       "text": "浦島は、じかんを忘れました。",
-      "start_ms": 167963,
-      "end_ms": 172237,
-      "duration_ms": 4274,
+      "start_ms": 168986,
+      "end_ms": 173387,
+      "duration_ms": 4401,
       "clauses": [
         {
           "index": 0,
           "text": "浦島は、",
-          "start_ms": 167963,
-          "end_ms": 169464,
-          "duration_ms": 1501
+          "start_ms": 168986,
+          "end_ms": 170591,
+          "duration_ms": 1605
         },
         {
           "index": 1,
           "text": "じかんを忘れました。",
-          "start_ms": 169714,
-          "end_ms": 172237,
-          "duration_ms": 2523
+          "start_ms": 170841,
+          "end_ms": 173387,
+          "duration_ms": 2546
         }
       ]
     },
     {
       "index": 28,
       "text": "三年がたちました。",
-      "start_ms": 172737,
-      "end_ms": 175306,
-      "duration_ms": 2569,
+      "start_ms": 173887,
+      "end_ms": 176468,
+      "duration_ms": 2581,
       "clauses": [
         {
           "index": 0,
           "text": "三年がたちました。",
-          "start_ms": 172737,
-          "end_ms": 175306,
-          "duration_ms": 2569
+          "start_ms": 173887,
+          "end_ms": 176468,
+          "duration_ms": 2581
         }
       ]
     },
     {
       "index": 29,
       "text": "あるひ、浦島はりょうしんのゆめを見て、会いたくなりました。",
-      "start_ms": 175806,
-      "end_ms": 183676,
-      "duration_ms": 7870,
+      "start_ms": 176968,
+      "end_ms": 185000,
+      "duration_ms": 8032,
       "clauses": [
         {
           "index": 0,
           "text": "あるひ、",
-          "start_ms": 175806,
-          "end_ms": 177214,
-          "duration_ms": 1408
+          "start_ms": 176968,
+          "end_ms": 178434,
+          "duration_ms": 1466
         },
         {
           "index": 1,
           "text": "浦島はりょうしんのゆめを見て、",
-          "start_ms": 177464,
-          "end_ms": 181078,
-          "duration_ms": 3614
+          "start_ms": 178684,
+          "end_ms": 182344,
+          "duration_ms": 3660
         },
         {
           "index": 2,
           "text": "会いたくなりました。",
-          "start_ms": 181328,
-          "end_ms": 183676,
-          "duration_ms": 2348
+          "start_ms": 182594,
+          "end_ms": 185000,
+          "duration_ms": 2406
         }
       ]
     },
     {
       "index": 30,
       "text": "「いえへ帰りたいです。",
-      "start_ms": 184176,
-      "end_ms": 186652,
+      "start_ms": 185500,
+      "end_ms": 187976,
       "duration_ms": 2476,
       "clauses": [
         {
           "index": 0,
           "text": "「いえへ帰りたいです。",
-          "start_ms": 184176,
-          "end_ms": 186652,
+          "start_ms": 185500,
+          "end_ms": 187976,
           "duration_ms": 2476
         }
       ]
@@ -706,228 +706,228 @@
     {
       "index": 31,
       "text": "りょうしんに会いたいです。」",
-      "start_ms": 187152,
-      "end_ms": 189860,
-      "duration_ms": 2708,
+      "start_ms": 188476,
+      "end_ms": 191149,
+      "duration_ms": 2673,
       "clauses": [
         {
           "index": 0,
           "text": "りょうしんに会いたいです。」",
-          "start_ms": 187152,
-          "end_ms": 189860,
-          "duration_ms": 2708
+          "start_ms": 188476,
+          "end_ms": 191149,
+          "duration_ms": 2673
         }
       ]
     },
     {
       "index": 32,
       "text": "おとひめは悲しくなりましたが、「わかりました。",
-      "start_ms": 190360,
-      "end_ms": 196108,
-      "duration_ms": 5748,
+      "start_ms": 191649,
+      "end_ms": 197350,
+      "duration_ms": 5701,
       "clauses": [
         {
           "index": 0,
           "text": "おとひめは悲しくなりましたが、",
-          "start_ms": 190360,
-          "end_ms": 193916,
-          "duration_ms": 3556
+          "start_ms": 191649,
+          "end_ms": 195112,
+          "duration_ms": 3463
         },
         {
           "index": 1,
           "text": "「わかりました。",
-          "start_ms": 194166,
-          "end_ms": 196108,
-          "duration_ms": 1942
+          "start_ms": 195362,
+          "end_ms": 197350,
+          "duration_ms": 1988
         }
       ]
     },
     {
       "index": 33,
       "text": "これを持って帰ってください。",
-      "start_ms": 196608,
-      "end_ms": 199607,
-      "duration_ms": 2999,
+      "start_ms": 197850,
+      "end_ms": 200756,
+      "duration_ms": 2906,
       "clauses": [
         {
           "index": 0,
           "text": "これを持って帰ってください。",
-          "start_ms": 196608,
-          "end_ms": 199607,
-          "duration_ms": 2999
+          "start_ms": 197850,
+          "end_ms": 200756,
+          "duration_ms": 2906
         }
       ]
     },
     {
       "index": 34,
       "text": "これはたいせつなたまてばこです。",
-      "start_ms": 200107,
-      "end_ms": 203802,
-      "duration_ms": 3695,
+      "start_ms": 201256,
+      "end_ms": 204905,
+      "duration_ms": 3649,
       "clauses": [
         {
           "index": 0,
           "text": "これはたいせつなたまてばこです。",
-          "start_ms": 200107,
-          "end_ms": 203802,
-          "duration_ms": 3695
+          "start_ms": 201256,
+          "end_ms": 204905,
+          "duration_ms": 3649
         }
       ]
     },
     {
       "index": 35,
       "text": "開けないでください。",
-      "start_ms": 204302,
-      "end_ms": 206662,
-      "duration_ms": 2360,
+      "start_ms": 205405,
+      "end_ms": 207846,
+      "duration_ms": 2441,
       "clauses": [
         {
           "index": 0,
           "text": "開けないでください。",
-          "start_ms": 204302,
-          "end_ms": 206662,
-          "duration_ms": 2360
+          "start_ms": 205405,
+          "end_ms": 207846,
+          "duration_ms": 2441
         }
       ]
     },
     {
       "index": 36,
       "text": "やくそくを守らなければいけません」と言いました。",
-      "start_ms": 207162,
-      "end_ms": 211867,
+      "start_ms": 208346,
+      "end_ms": 213051,
       "duration_ms": 4705,
       "clauses": [
         {
           "index": 0,
           "text": "やくそくを守らなければいけません」と言いました。",
-          "start_ms": 207162,
-          "end_ms": 211867,
+          "start_ms": 208346,
+          "end_ms": 213051,
           "duration_ms": 4705
         }
       ]
     },
     {
       "index": 37,
-      "text": "浦島はたまてばこをもらって、かめとうみへ帰りました。",
-      "start_ms": 212367,
-      "end_ms": 218777,
-      "duration_ms": 6410,
+      "text": "浦島はたまてばこをもらって、かめとまちへ帰りました。",
+      "start_ms": 213551,
+      "end_ms": 220007,
+      "duration_ms": 6456,
       "clauses": [
         {
           "index": 0,
           "text": "浦島はたまてばこをもらって、",
-          "start_ms": 212367,
-          "end_ms": 215656,
-          "duration_ms": 3289
+          "start_ms": 213551,
+          "end_ms": 216851,
+          "duration_ms": 3300
         },
         {
           "index": 1,
-          "text": "かめとうみへ帰りました。",
-          "start_ms": 215906,
-          "end_ms": 218777,
-          "duration_ms": 2871
+          "text": "かめとまちへ帰りました。",
+          "start_ms": 217101,
+          "end_ms": 220007,
+          "duration_ms": 2906
         }
       ]
     },
     {
       "index": 38,
-      "text": "かめは浦島をうみのちかくまで連れて行きました。",
-      "start_ms": 219277,
-      "end_ms": 224122,
-      "duration_ms": 4845,
+      "text": "かめは浦島をまちのちかくのはままで連れて行きました。",
+      "start_ms": 220507,
+      "end_ms": 225955,
+      "duration_ms": 5448,
       "clauses": [
         {
           "index": 0,
-          "text": "かめは浦島をうみのちかくまで連れて行きました。",
-          "start_ms": 219277,
-          "end_ms": 224122,
-          "duration_ms": 4845
+          "text": "かめは浦島をまちのちかくのはままで連れて行きました。",
+          "start_ms": 220507,
+          "end_ms": 225955,
+          "duration_ms": 5448
         }
       ]
     },
     {
       "index": 39,
       "text": "浦島はまちへ帰りました。",
-      "start_ms": 224622,
-      "end_ms": 227864,
-      "duration_ms": 3242,
+      "start_ms": 226455,
+      "end_ms": 229639,
+      "duration_ms": 3184,
       "clauses": [
         {
           "index": 0,
           "text": "浦島はまちへ帰りました。",
-          "start_ms": 224622,
-          "end_ms": 227864,
-          "duration_ms": 3242
+          "start_ms": 226455,
+          "end_ms": 229639,
+          "duration_ms": 3184
         }
       ]
     },
     {
       "index": 40,
       "text": "でも、まちはまえと違っていました。",
-      "start_ms": 228364,
-      "end_ms": 233021,
-      "duration_ms": 4657,
+      "start_ms": 230139,
+      "end_ms": 234680,
+      "duration_ms": 4541,
       "clauses": [
         {
           "index": 0,
           "text": "でも、",
-          "start_ms": 228364,
-          "end_ms": 229482,
-          "duration_ms": 1118
+          "start_ms": 230139,
+          "end_ms": 231199,
+          "duration_ms": 1060
         },
         {
           "index": 1,
           "text": "まちはまえと違っていました。",
-          "start_ms": 229732,
-          "end_ms": 233021,
-          "duration_ms": 3289
+          "start_ms": 231449,
+          "end_ms": 234680,
+          "duration_ms": 3231
         }
       ]
     },
     {
       "index": 41,
       "text": "だれも浦島を知りませんでした。",
-      "start_ms": 233521,
-      "end_ms": 236972,
-      "duration_ms": 3451,
+      "start_ms": 235180,
+      "end_ms": 238643,
+      "duration_ms": 3463,
       "clauses": [
         {
           "index": 0,
           "text": "だれも浦島を知りませんでした。",
-          "start_ms": 233521,
-          "end_ms": 236972,
-          "duration_ms": 3451
+          "start_ms": 235180,
+          "end_ms": 238643,
+          "duration_ms": 3463
         }
       ]
     },
     {
       "index": 42,
       "text": "浦島のいえはなくなっていました。",
-      "start_ms": 237472,
-      "end_ms": 240947,
-      "duration_ms": 3475,
+      "start_ms": 239143,
+      "end_ms": 242652,
+      "duration_ms": 3509,
       "clauses": [
         {
           "index": 0,
           "text": "浦島のいえはなくなっていました。",
-          "start_ms": 237472,
-          "end_ms": 240947,
-          "duration_ms": 3475
+          "start_ms": 239143,
+          "end_ms": 242652,
+          "duration_ms": 3509
         }
       ]
     },
     {
       "index": 43,
       "text": "おばあさんに聞きました。",
-      "start_ms": 241447,
-      "end_ms": 244120,
+      "start_ms": 243152,
+      "end_ms": 245825,
       "duration_ms": 2673,
       "clauses": [
         {
           "index": 0,
           "text": "おばあさんに聞きました。",
-          "start_ms": 241447,
-          "end_ms": 244120,
+          "start_ms": 243152,
+          "end_ms": 245825,
           "duration_ms": 2673
         }
       ]
@@ -935,47 +935,47 @@
     {
       "index": 44,
       "text": "「うらしまたろうのいえはどこですか。」",
-      "start_ms": 244620,
-      "end_ms": 248129,
-      "duration_ms": 3509,
+      "start_ms": 246325,
+      "end_ms": 249811,
+      "duration_ms": 3486,
       "clauses": [
         {
           "index": 0,
           "text": "「うらしまたろうのいえはどこですか。」",
-          "start_ms": 244620,
-          "end_ms": 248129,
-          "duration_ms": 3509
+          "start_ms": 246325,
+          "end_ms": 249811,
+          "duration_ms": 3486
         }
       ]
     },
     {
       "index": 45,
       "text": "おばあさんは言いました。",
-      "start_ms": 248629,
-      "end_ms": 251256,
-      "duration_ms": 2627,
+      "start_ms": 250311,
+      "end_ms": 252950,
+      "duration_ms": 2639,
       "clauses": [
         {
           "index": 0,
           "text": "おばあさんは言いました。",
-          "start_ms": 248629,
-          "end_ms": 251256,
-          "duration_ms": 2627
+          "start_ms": 250311,
+          "end_ms": 252950,
+          "duration_ms": 2639
         }
       ]
     },
     {
       "index": 46,
       "text": "「うらしまたろう？",
-      "start_ms": 251756,
-      "end_ms": 253849,
+      "start_ms": 253450,
+      "end_ms": 255543,
       "duration_ms": 2093,
       "clauses": [
         {
           "index": 0,
           "text": "「うらしまたろう？",
-          "start_ms": 251756,
-          "end_ms": 253849,
+          "start_ms": 253450,
+          "end_ms": 255543,
           "duration_ms": 2093
         }
       ]
@@ -983,273 +983,273 @@
     {
       "index": 47,
       "text": "三百年まえのはなしです。",
-      "start_ms": 254349,
-      "end_ms": 257487,
-      "duration_ms": 3138,
+      "start_ms": 256043,
+      "end_ms": 259204,
+      "duration_ms": 3161,
       "clauses": [
         {
           "index": 0,
           "text": "三百年まえのはなしです。",
-          "start_ms": 254349,
-          "end_ms": 257487,
-          "duration_ms": 3138
+          "start_ms": 256043,
+          "end_ms": 259204,
+          "duration_ms": 3161
         }
       ]
     },
     {
       "index": 48,
       "text": "うみへさかなを取りに行って、帰りませんでした。」",
-      "start_ms": 257987,
-      "end_ms": 263317,
-      "duration_ms": 5330,
+      "start_ms": 259704,
+      "end_ms": 265138,
+      "duration_ms": 5434,
       "clauses": [
         {
           "index": 0,
           "text": "うみへさかなを取りに行って、",
-          "start_ms": 257987,
-          "end_ms": 260753,
-          "duration_ms": 2766
+          "start_ms": 259704,
+          "end_ms": 262586,
+          "duration_ms": 2882
         },
         {
           "index": 1,
           "text": "帰りませんでした。」",
-          "start_ms": 261003,
-          "end_ms": 263317,
-          "duration_ms": 2314
+          "start_ms": 262836,
+          "end_ms": 265138,
+          "duration_ms": 2302
         }
       ]
     },
     {
       "index": 49,
       "text": "「三百年？」",
-      "start_ms": 263817,
-      "end_ms": 265689,
-      "duration_ms": 1872,
+      "start_ms": 265638,
+      "end_ms": 267638,
+      "duration_ms": 2000,
       "clauses": [
         {
           "index": 0,
           "text": "「三百年？」",
-          "start_ms": 263817,
-          "end_ms": 265689,
-          "duration_ms": 1872
+          "start_ms": 265638,
+          "end_ms": 267638,
+          "duration_ms": 2000
         }
       ]
     },
     {
       "index": 50,
       "text": "と浦島は言いました。",
-      "start_ms": 266189,
-      "end_ms": 268816,
-      "duration_ms": 2627,
+      "start_ms": 268138,
+      "end_ms": 270730,
+      "duration_ms": 2592,
       "clauses": [
         {
           "index": 0,
           "text": "と浦島は言いました。",
-          "start_ms": 266189,
-          "end_ms": 268816,
-          "duration_ms": 2627
+          "start_ms": 268138,
+          "end_ms": 270730,
+          "duration_ms": 2592
         }
       ]
     },
     {
       "index": 51,
       "text": "浦島はりゅうぐうへ帰りたくなりました。",
-      "start_ms": 269316,
-      "end_ms": 273615,
-      "duration_ms": 4299,
+      "start_ms": 271230,
+      "end_ms": 275575,
+      "duration_ms": 4345,
       "clauses": [
         {
           "index": 0,
           "text": "浦島はりゅうぐうへ帰りたくなりました。",
-          "start_ms": 269316,
-          "end_ms": 273615,
-          "duration_ms": 4299
+          "start_ms": 271230,
+          "end_ms": 275575,
+          "duration_ms": 4345
         }
       ]
     },
     {
       "index": 52,
       "text": "やくそくを忘れて、たまてばこを開けました。",
-      "start_ms": 274115,
-      "end_ms": 279572,
-      "duration_ms": 5457,
+      "start_ms": 276075,
+      "end_ms": 281521,
+      "duration_ms": 5446,
       "clauses": [
         {
           "index": 0,
           "text": "やくそくを忘れて、",
-          "start_ms": 274115,
-          "end_ms": 276498,
-          "duration_ms": 2383
+          "start_ms": 276075,
+          "end_ms": 278481,
+          "duration_ms": 2406
         },
         {
           "index": 1,
           "text": "たまてばこを開けました。",
-          "start_ms": 276748,
-          "end_ms": 279572,
-          "duration_ms": 2824
+          "start_ms": 278731,
+          "end_ms": 281521,
+          "duration_ms": 2790
         }
       ]
     },
     {
       "index": 53,
       "text": "たまてばこから、むらさきいろのくもが出ました。",
-      "start_ms": 280072,
-      "end_ms": 285669,
-      "duration_ms": 5597,
+      "start_ms": 282021,
+      "end_ms": 287630,
+      "duration_ms": 5609,
       "clauses": [
         {
           "index": 0,
           "text": "たまてばこから、",
-          "start_ms": 280072,
-          "end_ms": 282235,
-          "duration_ms": 2163
+          "start_ms": 282021,
+          "end_ms": 284172,
+          "duration_ms": 2151
         },
         {
           "index": 1,
           "text": "むらさきいろのくもが出ました。",
-          "start_ms": 282485,
-          "end_ms": 285669,
-          "duration_ms": 3184
+          "start_ms": 284422,
+          "end_ms": 287630,
+          "duration_ms": 3208
         }
       ]
     },
     {
       "index": 54,
       "text": "くもは浦島のかおを包みました。",
-      "start_ms": 286169,
-      "end_ms": 289853,
-      "duration_ms": 3684,
+      "start_ms": 288130,
+      "end_ms": 291779,
+      "duration_ms": 3649,
       "clauses": [
         {
           "index": 0,
           "text": "くもは浦島のかおを包みました。",
-          "start_ms": 286169,
-          "end_ms": 289853,
-          "duration_ms": 3684
+          "start_ms": 288130,
+          "end_ms": 291779,
+          "duration_ms": 3649
         }
       ]
     },
     {
       "index": 55,
       "text": "そして、いなくなりました。",
-      "start_ms": 290353,
-      "end_ms": 294290,
-      "duration_ms": 3937,
+      "start_ms": 292279,
+      "end_ms": 296157,
+      "duration_ms": 3878,
       "clauses": [
         {
           "index": 0,
           "text": "そして、",
-          "start_ms": 290353,
-          "end_ms": 291819,
-          "duration_ms": 1466
+          "start_ms": 292279,
+          "end_ms": 293733,
+          "duration_ms": 1454
         },
         {
           "index": 1,
           "text": "いなくなりました。",
-          "start_ms": 292069,
-          "end_ms": 294290,
-          "duration_ms": 2221
+          "start_ms": 293983,
+          "end_ms": 296157,
+          "duration_ms": 2174
         }
       ]
     },
     {
       "index": 56,
       "text": "浦島は、しろいかみとしろいひげのおじいさんになりました。",
-      "start_ms": 294790,
-      "end_ms": 301490,
-      "duration_ms": 6700,
+      "start_ms": 296657,
+      "end_ms": 303380,
+      "duration_ms": 6723,
       "clauses": [
         {
           "index": 0,
           "text": "浦島は、",
-          "start_ms": 294790,
-          "end_ms": 296291,
-          "duration_ms": 1501
+          "start_ms": 296657,
+          "end_ms": 298216,
+          "duration_ms": 1559
         },
         {
           "index": 1,
           "text": "しろいかみとしろいひげのおじいさんになりました。",
-          "start_ms": 296541,
-          "end_ms": 301490,
-          "duration_ms": 4949
+          "start_ms": 298466,
+          "end_ms": 303380,
+          "duration_ms": 4914
         }
       ]
     },
     {
       "index": 57,
       "text": "「あのたまてばこには、私のじかんが入っていたんですね。」",
-      "start_ms": 301990,
-      "end_ms": 308295,
-      "duration_ms": 6305,
+      "start_ms": 303880,
+      "end_ms": 310243,
+      "duration_ms": 6363,
       "clauses": [
         {
           "index": 0,
           "text": "「あのたまてばこには、",
-          "start_ms": 301990,
-          "end_ms": 304454,
-          "duration_ms": 2464
+          "start_ms": 303880,
+          "end_ms": 306391,
+          "duration_ms": 2511
         },
         {
           "index": 1,
           "text": "私のじかんが入っていたんですね。」",
-          "start_ms": 304704,
-          "end_ms": 308295,
-          "duration_ms": 3591
+          "start_ms": 306641,
+          "end_ms": 310243,
+          "duration_ms": 3602
         }
       ]
     },
     {
       "index": 58,
       "text": "うみはしずかでした。",
-      "start_ms": 308795,
-      "end_ms": 311329,
-      "duration_ms": 2534,
+      "start_ms": 310743,
+      "end_ms": 313266,
+      "duration_ms": 2523,
       "clauses": [
         {
           "index": 0,
           "text": "うみはしずかでした。",
-          "start_ms": 308795,
-          "end_ms": 311329,
-          "duration_ms": 2534
+          "start_ms": 310743,
+          "end_ms": 313266,
+          "duration_ms": 2523
         }
       ]
     },
     {
       "index": 59,
       "text": "遠くでうたが聞こえました。",
-      "start_ms": 311829,
-      "end_ms": 314804,
-      "duration_ms": 2975,
+      "start_ms": 313766,
+      "end_ms": 316788,
+      "duration_ms": 3022,
       "clauses": [
         {
           "index": 0,
           "text": "遠くでうたが聞こえました。",
-          "start_ms": 311829,
-          "end_ms": 314804,
-          "duration_ms": 2975
+          "start_ms": 313766,
+          "end_ms": 316788,
+          "duration_ms": 3022
         }
       ]
     },
     {
       "index": 60,
-      "text": "浦島は、りゅうぐうのことを思い出しました。",
-      "start_ms": 315304,
-      "end_ms": 320565,
-      "duration_ms": 5261,
+      "text": "浦島は、りゅうぐうでしたことを思い出しました。",
+      "start_ms": 317288,
+      "end_ms": 322815,
+      "duration_ms": 5527,
       "clauses": [
         {
           "index": 0,
           "text": "浦島は、",
-          "start_ms": 315304,
-          "end_ms": 316898,
-          "duration_ms": 1594
+          "start_ms": 317288,
+          "end_ms": 318847,
+          "duration_ms": 1559
         },
         {
           "index": 1,
-          "text": "りゅうぐうのことを思い出しました。",
-          "start_ms": 317148,
-          "end_ms": 320565,
-          "duration_ms": 3417
+          "text": "りゅうぐうでしたことを思い出しました。",
+          "start_ms": 319097,
+          "end_ms": 322815,
+          "duration_ms": 3718
         }
       ]
     }

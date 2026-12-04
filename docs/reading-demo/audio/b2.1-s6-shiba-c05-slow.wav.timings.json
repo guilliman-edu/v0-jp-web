@@ -2,67 +2,67 @@
   "audio_file": "b2.1-s6-shiba-c05-slow.wav",
   "sample_rate": 44100,
   "pause_ms": 500,
-  "total_duration_ms": 19063,
+  "total_duration_ms": 17240,
   "sentences": [
     {
       "index": 0,
       "text": "五、記念館に残る仕事",
       "start_ms": 0,
-      "end_ms": 2714,
-      "duration_ms": 2714,
+      "end_ms": 2737,
+      "duration_ms": 2737,
       "clauses": [
         {
           "index": 0,
           "text": "五、記念館に残る仕事",
           "start_ms": 0,
-          "end_ms": 2714,
-          "duration_ms": 2714
+          "end_ms": 2737,
+          "duration_ms": 2737
         }
       ]
     },
     {
       "index": 1,
       "text": "にせんいち年、ひがしおおさかの家の隣にしばりょうたろう記念館が開きました。",
-      "start_ms": 3214,
-      "end_ms": 11713,
-      "duration_ms": 8499,
+      "start_ms": 3237,
+      "end_ms": 11690,
+      "duration_ms": 8453,
       "clauses": [
         {
           "index": 0,
           "text": "にせんいち年、",
-          "start_ms": 3214,
-          "end_ms": 5289,
-          "duration_ms": 2075
+          "start_ms": 3237,
+          "end_ms": 5301,
+          "duration_ms": 2064
         },
         {
           "index": 1,
           "text": "ひがしおおさかの家の隣にしばりょうたろう記念館が開きました。",
-          "start_ms": 5539,
-          "end_ms": 11713,
-          "duration_ms": 6174
+          "start_ms": 5551,
+          "end_ms": 11690,
+          "duration_ms": 6139
         }
       ]
     },
     {
       "index": 2,
-      "text": "いまもひがしおおさかの記念館で、その仕事にふれることができます。",
-      "start_ms": 12213,
-      "end_ms": 19063,
-      "duration_ms": 6850,
+      "text": "いまもそこで、司馬の仕事にふれることができます。",
+      "start_ms": 12190,
+      "end_ms": 17240,
+      "duration_ms": 5050,
       "clauses": [
         {
           "index": 0,
-          "text": "いまもひがしおおさかの記念館で、",
-          "start_ms": 12213,
-          "end_ms": 15577,
-          "duration_ms": 3364
+          "text": "いまもそこで、",
+          "start_ms": 12190,
+          "end_ms": 13661,
+          "duration_ms": 1471
         },
         {
           "index": 1,
-          "text": "その仕事にふれることができます。",
-          "start_ms": 15827,
-          "end_ms": 19063,
-          "duration_ms": 3236
+          "text": "司馬の仕事にふれることができます。",
+          "start_ms": 13911,
+          "end_ms": 17240,
+          "duration_ms": 3329
         }
       ]
     }

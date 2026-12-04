@@ -2,120 +2,120 @@
   "audio_file": "a2.2-s11-oshougatsu-c05-slow.wav",
   "sample_rate": 44100,
   "pause_ms": 500,
-  "total_duration_ms": 28069,
+  "total_duration_ms": 28036,
   "sentences": [
     {
       "index": 0,
       "text": "かぞくと遊ぶ",
       "start_ms": 0,
-      "end_ms": 2116,
-      "duration_ms": 2116,
+      "end_ms": 2151,
+      "duration_ms": 2151,
       "clauses": [
         {
           "index": 0,
           "text": "かぞくと遊ぶ",
           "start_ms": 0,
-          "end_ms": 2116,
-          "duration_ms": 2116
+          "end_ms": 2151,
+          "duration_ms": 2151
         }
       ]
     },
     {
       "index": 1,
       "text": "おしょうがつは、かぞくといることもたいせつです。",
-      "start_ms": 2616,
-      "end_ms": 8213,
-      "duration_ms": 5597,
+      "start_ms": 2651,
+      "end_ms": 8202,
+      "duration_ms": 5551,
       "clauses": [
         {
           "index": 0,
           "text": "おしょうがつは、",
-          "start_ms": 2616,
+          "start_ms": 2651,
           "end_ms": 4570,
-          "duration_ms": 1954
+          "duration_ms": 1919
         },
         {
           "index": 1,
           "text": "かぞくといることもたいせつです。",
           "start_ms": 4820,
-          "end_ms": 8213,
-          "duration_ms": 3393
+          "end_ms": 8202,
+          "duration_ms": 3382
         }
       ]
     },
     {
       "index": 2,
       "text": "むかしのひとは、かるたをしたり、たこをあげたりしました。",
-      "start_ms": 8713,
-      "end_ms": 16049,
-      "duration_ms": 7336,
+      "start_ms": 8702,
+      "end_ms": 16015,
+      "duration_ms": 7313,
       "clauses": [
         {
           "index": 0,
           "text": "むかしのひとは、",
-          "start_ms": 8713,
-          "end_ms": 10806,
-          "duration_ms": 2093
+          "start_ms": 8702,
+          "end_ms": 10818,
+          "duration_ms": 2116
         },
         {
           "index": 1,
           "text": "かるたをしたり、",
-          "start_ms": 11056,
-          "end_ms": 13091,
-          "duration_ms": 2035
+          "start_ms": 11068,
+          "end_ms": 13080,
+          "duration_ms": 2012
         },
         {
           "index": 2,
           "text": "たこをあげたりしました。",
-          "start_ms": 13341,
-          "end_ms": 16049,
-          "duration_ms": 2708
+          "start_ms": 13330,
+          "end_ms": 16015,
+          "duration_ms": 2685
         }
       ]
     },
     {
       "index": 3,
       "text": "いまも、かぞくみんなで楽しく過ごします。",
-      "start_ms": 16549,
-      "end_ms": 21391,
-      "duration_ms": 4842,
+      "start_ms": 16515,
+      "end_ms": 21358,
+      "duration_ms": 4843,
       "clauses": [
         {
           "index": 0,
           "text": "いまも、",
-          "start_ms": 16549,
-          "end_ms": 17574,
-          "duration_ms": 1025
+          "start_ms": 16515,
+          "end_ms": 17575,
+          "duration_ms": 1060
         },
         {
           "index": 1,
           "text": "かぞくみんなで楽しく過ごします。",
-          "start_ms": 17824,
-          "end_ms": 21391,
-          "duration_ms": 3567
+          "start_ms": 17825,
+          "end_ms": 21358,
+          "duration_ms": 3533
         }
       ]
     },
     {
       "index": 4,
       "text": "あたらしいいちねんも、かぞくと楽しく過ごしましょう。",
-      "start_ms": 21891,
-      "end_ms": 28069,
+      "start_ms": 21858,
+      "end_ms": 28036,
       "duration_ms": 6178,
       "clauses": [
         {
           "index": 0,
           "text": "あたらしいいちねんも、",
-          "start_ms": 21891,
-          "end_ms": 24402,
-          "duration_ms": 2511
+          "start_ms": 21858,
+          "end_ms": 24311,
+          "duration_ms": 2453
         },
         {
           "index": 1,
           "text": "かぞくと楽しく過ごしましょう。",
-          "start_ms": 24652,
-          "end_ms": 28069,
-          "duration_ms": 3417
+          "start_ms": 24561,
+          "end_ms": 28036,
+          "duration_ms": 3475
         }
       ]
     }

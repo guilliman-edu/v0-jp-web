@@ -740,7 +740,7 @@
           "vocabulario": [
             {
               "literal": "クーポン",
-              "lectura": "くーぽん",
+              "lectura": "クーポン",
               "significado": "cupón"
             }
           ]
@@ -759,7 +759,7 @@
           "vocabulario": [
             {
               "literal": "グラタン",
-              "lectura": "ぐらたん",
+              "lectura": "グラタン",
               "significado": "gratinado"
             }
           ]
@@ -778,18 +778,18 @@
           "vocabulario": [
             {
               "literal": "サイト",
-              "lectura": "さいと",
+              "lectura": "サイト",
               "significado": "sitio web"
             }
           ]
         },
         {
-          "source": "Los gustos cambian según la persona.",
-          "en": "Tastes change depending on the person.",
+          "source": "Los gustos varían según la persona.",
+          "en": "Tastes vary from person to person.",
           "references": [
             "好みは人によって違います。",
             "人によって好みが違います。",
-            "好みが人によって変わります。"
+            "好みは人によってさまざまです。"
           ],
           "gramatica": [
             "ni-yotte"
@@ -803,12 +803,12 @@
           ]
         },
         {
-          "source": "El menú cambia según el cocinero.",
-          "en": "The menu changes depending on the chef.",
+          "source": "El menú depende del cocinero.",
+          "en": "The menu depends on the chef.",
           "references": [
-            "メニューはシェフによって変わります。",
-            "シェフによってメニューが変わります。",
-            "メニューがシェフによって違います。"
+            "メニューはシェフによって違います。",
+            "シェフによってメニューが違います。",
+            "メニューはシェフによってさまざまです。"
           ],
           "gramatica": [
             "ni-yotte"
@@ -816,18 +816,18 @@
           "vocabulario": [
             {
               "literal": "シェフ",
-              "lectura": "しぇふ",
+              "lectura": "シェフ",
               "significado": "cocinero, chef"
             }
           ]
         },
         {
-          "source": "El precio cambia según la marca.",
-          "en": "The price changes depending on the brand.",
+          "source": "El precio varía según la marca.",
+          "en": "The price varies depending on the brand.",
           "references": [
-            "値段はブランドによって変わります。",
-            "ブランドによって値段が変わります。",
-            "値段がブランドによって違います。"
+            "値段はブランドによって違います。",
+            "ブランドによって値段が違います。",
+            "値段はブランドによってさまざまです。"
           ],
           "gramatica": [
             "ni-yotte"
@@ -835,18 +835,18 @@
           "vocabulario": [
             {
               "literal": "ブランド",
-              "lectura": "ぶらんど",
+              "lectura": "ブランド",
               "significado": "marca"
             }
           ]
         },
         {
-          "source": "Usa el cupón mientras aún esté.",
-          "en": "Use the coupon while it is still there.",
+          "source": "Usa el cupón mientras siga vigente.",
+          "en": "Use the coupon while it is still valid.",
           "references": [
-            "クーポンがあるうちに使ってください。",
-            "まだクーポンがあるうちに使ってください。",
-            "クーポンがあるうちに使っておいてください。"
+            "クーポンが使えるうちに使ってください。",
+            "まだクーポンが使えるうちに使ってください。",
+            "クーポンが使えるうちに使っておいてください。"
           ],
           "gramatica": [
             "uchi-ni"
@@ -854,7 +854,7 @@
           "vocabulario": [
             {
               "literal": "クーポン",
-              "lectura": "くーぽん",
+              "lectura": "クーポン",
               "significado": "cupón"
             }
           ]
@@ -873,18 +873,18 @@
           "vocabulario": [
             {
               "literal": "サイト",
-              "lectura": "さいと",
+              "lectura": "サイト",
               "significado": "sitio web"
             }
           ]
         },
         {
-          "source": "Para ser un almuerzo, tiene mucha comida.",
-          "en": "For a lunch, it has a lot of food.",
+          "source": "Este almuerzo trae mucha comida para lo que cuesta.",
+          "en": "This lunch has a lot of food for what it costs.",
           "references": [
-            "このランチのわりに料理が多いです。",
-            "ランチのわりに料理が多いです。",
-            "このランチのわりに料理がたくさんあります。"
+            "このランチは値段のわりに量が多いです。",
+            "ランチは値段のわりに量が多いです。",
+            "このランチは値段のわりに料理が多いです。"
           ],
           "gramatica": [
             "wari-ni"
@@ -892,18 +892,18 @@
           "vocabulario": [
             {
               "literal": "ランチ",
-              "lectura": "らんち",
+              "lectura": "ランチ",
               "significado": "almuerzo"
             }
           ]
         },
         {
-          "source": "Para ser un gratinado, es caro.",
-          "en": "For a gratin, it is expensive.",
+          "source": "Este gratinado es caro para lo poco que trae.",
+          "en": "This gratin is expensive for how little it comes with.",
           "references": [
-            "このグラタンのわりに値段が高いです。",
-            "グラタンのわりに値段が高いです。",
-            "このグラタンのわりに値段がかなり高いです。"
+            "このグラタンは量のわりに値段が高いです。",
+            "グラタンは量のわりに値段が高いです。",
+            "このグラタンは量のわりに値段がかなり高いです。"
           ],
           "gramatica": [
             "wari-ni"
@@ -911,7 +911,7 @@
           "vocabulario": [
             {
               "literal": "グラタン",
-              "lectura": "ぐらたん",
+              "lectura": "グラタン",
               "significado": "gratinado"
             }
           ]

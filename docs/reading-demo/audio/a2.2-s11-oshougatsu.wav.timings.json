@@ -2,60 +2,60 @@
   "audio_file": "a2.2-s11-oshougatsu.wav",
   "sample_rate": 44100,
   "pause_ms": 500,
-  "total_duration_ms": 260086,
+  "total_duration_ms": 263499,
   "sentences": [
     {
       "index": 0,
       "text": "おしょうがつの話",
       "start_ms": 0,
-      "end_ms": 2238,
-      "duration_ms": 2238,
+      "end_ms": 2215,
+      "duration_ms": 2215,
       "clauses": [
         {
           "index": 0,
           "text": "おしょうがつの話",
           "start_ms": 0,
-          "end_ms": 2238,
-          "duration_ms": 2238
+          "end_ms": 2215,
+          "duration_ms": 2215
         }
       ]
     },
     {
       "index": 1,
       "text": "もうすぐおしょうがつです。",
-      "start_ms": 2738,
-      "end_ms": 5196,
-      "duration_ms": 2458,
+      "start_ms": 2715,
+      "end_ms": 5185,
+      "duration_ms": 2470,
       "clauses": [
         {
           "index": 0,
           "text": "もうすぐおしょうがつです。",
-          "start_ms": 2738,
-          "end_ms": 5196,
-          "duration_ms": 2458
+          "start_ms": 2715,
+          "end_ms": 5185,
+          "duration_ms": 2470
         }
       ]
     },
     {
       "index": 2,
       "text": "おしょうがつは、あたらしいいちねんのはじまりのたいせつなときです。",
-      "start_ms": 5696,
+      "start_ms": 5685,
       "end_ms": 11978,
-      "duration_ms": 6282,
+      "duration_ms": 6293,
       "clauses": [
         {
           "index": 0,
           "text": "おしょうがつは、",
-          "start_ms": 5696,
-          "end_ms": 7493,
+          "start_ms": 5685,
+          "end_ms": 7482,
           "duration_ms": 1797
         },
         {
           "index": 1,
           "text": "あたらしいいちねんのはじまりのたいせつなときです。",
-          "start_ms": 7743,
+          "start_ms": 7732,
           "end_ms": 11978,
-          "duration_ms": 4235
+          "duration_ms": 4246
         }
       ]
     },
@@ -63,621 +63,621 @@
       "index": 3,
       "text": "おしょうがつには、としがみさまというかみさまがいえにくるそうです。",
       "start_ms": 12478,
-      "end_ms": 18898,
-      "duration_ms": 6420,
+      "end_ms": 18899,
+      "duration_ms": 6421,
       "clauses": [
         {
           "index": 0,
           "text": "おしょうがつには、",
           "start_ms": 12478,
-          "end_ms": 14367,
-          "duration_ms": 1889
+          "end_ms": 14414,
+          "duration_ms": 1936
         },
         {
           "index": 1,
           "text": "としがみさまというかみさまがいえにくるそうです。",
-          "start_ms": 14617,
-          "end_ms": 18898,
-          "duration_ms": 4281
+          "start_ms": 14664,
+          "end_ms": 18899,
+          "duration_ms": 4235
         }
       ]
     },
     {
       "index": 4,
       "text": "としがみさまは、かぞくによいことをしてくれます。",
-      "start_ms": 19398,
-      "end_ms": 24588,
-      "duration_ms": 5190,
+      "start_ms": 19399,
+      "end_ms": 24600,
+      "duration_ms": 5201,
       "clauses": [
         {
           "index": 0,
           "text": "としがみさまは、",
-          "start_ms": 19398,
-          "end_ms": 21357,
-          "duration_ms": 1959
+          "start_ms": 19399,
+          "end_ms": 21346,
+          "duration_ms": 1947
         },
         {
           "index": 1,
           "text": "かぞくによいことをしてくれます。",
-          "start_ms": 21607,
-          "end_ms": 24588,
-          "duration_ms": 2981
+          "start_ms": 21596,
+          "end_ms": 24600,
+          "duration_ms": 3004
         }
       ]
     },
     {
       "index": 5,
       "text": "としがみさまはたいせつなおきゃくさんです。",
-      "start_ms": 25088,
-      "end_ms": 29056,
-      "duration_ms": 3968,
+      "start_ms": 25100,
+      "end_ms": 29126,
+      "duration_ms": 4026,
       "clauses": [
         {
           "index": 0,
           "text": "としがみさまはたいせつなおきゃくさんです。",
-          "start_ms": 25088,
-          "end_ms": 29056,
-          "duration_ms": 3968
+          "start_ms": 25100,
+          "end_ms": 29126,
+          "duration_ms": 4026
         }
       ]
     },
     {
       "index": 6,
       "text": "だから、おしょうがつのまえに、かぞくでいえを掃除します。",
-      "start_ms": 29556,
-      "end_ms": 35992,
-      "duration_ms": 6436,
+      "start_ms": 29626,
+      "end_ms": 36259,
+      "duration_ms": 6633,
       "clauses": [
         {
           "index": 0,
           "text": "だから、",
-          "start_ms": 29556,
-          "end_ms": 30621,
-          "duration_ms": 1065
+          "start_ms": 29626,
+          "end_ms": 30830,
+          "duration_ms": 1204
         },
         {
           "index": 1,
           "text": "おしょうがつのまえに、",
-          "start_ms": 30871,
-          "end_ms": 32993,
+          "start_ms": 31080,
+          "end_ms": 33202,
           "duration_ms": 2122
         },
         {
           "index": 2,
           "text": "かぞくでいえを掃除します。",
-          "start_ms": 33243,
-          "end_ms": 35992,
-          "duration_ms": 2749
+          "start_ms": 33452,
+          "end_ms": 36259,
+          "duration_ms": 2807
         }
       ]
     },
     {
       "index": 7,
       "text": "これをおおそうじといいます。",
-      "start_ms": 36492,
-      "end_ms": 39090,
-      "duration_ms": 2598,
+      "start_ms": 36759,
+      "end_ms": 39438,
+      "duration_ms": 2679,
       "clauses": [
         {
           "index": 0,
           "text": "これをおおそうじといいます。",
-          "start_ms": 36492,
-          "end_ms": 39090,
-          "duration_ms": 2598
+          "start_ms": 36759,
+          "end_ms": 39438,
+          "duration_ms": 2679
         }
       ]
     },
     {
       "index": 8,
-      "text": "いえのまえに、かどまつやしめかざりを置いて、としがみさまをむかえるいえもあります。",
-      "start_ms": 39590,
-      "end_ms": 48035,
-      "duration_ms": 8445,
+      "text": "いえのまえにかどまつを置いたり、しめかざりを飾ったりして、としがみさまをむかえるいえもあります。",
+      "start_ms": 39938,
+      "end_ms": 49567,
+      "duration_ms": 9629,
       "clauses": [
         {
           "index": 0,
-          "text": "いえのまえに、",
-          "start_ms": 39590,
-          "end_ms": 41259,
-          "duration_ms": 1669
+          "text": "いえのまえにかどまつを置いたり、",
+          "start_ms": 39938,
+          "end_ms": 42977,
+          "duration_ms": 3039
         },
         {
           "index": 1,
-          "text": "かどまつやしめかざりを置いて、",
-          "start_ms": 41509,
-          "end_ms": 44409,
-          "duration_ms": 2900
+          "text": "しめかざりを飾ったりして、",
+          "start_ms": 43227,
+          "end_ms": 45976,
+          "duration_ms": 2749
         },
         {
           "index": 2,
           "text": "としがみさまをむかえるいえもあります。",
-          "start_ms": 44659,
-          "end_ms": 48035,
-          "duration_ms": 3376
+          "start_ms": 46226,
+          "end_ms": 49567,
+          "duration_ms": 3341
         }
       ]
     },
     {
       "index": 9,
       "text": "としがみさまは、かがみもちというおもちにいるそうです。",
-      "start_ms": 48535,
-      "end_ms": 54073,
-      "duration_ms": 5538,
+      "start_ms": 50067,
+      "end_ms": 55594,
+      "duration_ms": 5527,
       "clauses": [
         {
           "index": 0,
           "text": "としがみさまは、",
-          "start_ms": 48535,
-          "end_ms": 50529,
-          "duration_ms": 1994
+          "start_ms": 50067,
+          "end_ms": 52073,
+          "duration_ms": 2006
         },
         {
           "index": 1,
           "text": "かがみもちというおもちにいるそうです。",
-          "start_ms": 50779,
-          "end_ms": 54073,
-          "duration_ms": 3294
+          "start_ms": 52323,
+          "end_ms": 55594,
+          "duration_ms": 3271
         }
       ]
     },
     {
       "index": 10,
       "text": "だから、おしょうがつのまえに、おこめでまるいおもちを作ります。",
-      "start_ms": 54573,
-      "end_ms": 61449,
-      "duration_ms": 6876,
+      "start_ms": 56094,
+      "end_ms": 63040,
+      "duration_ms": 6946,
       "clauses": [
         {
           "index": 0,
           "text": "だから、",
-          "start_ms": 54573,
-          "end_ms": 55743,
-          "duration_ms": 1170
+          "start_ms": 56094,
+          "end_ms": 57275,
+          "duration_ms": 1181
         },
         {
           "index": 1,
           "text": "おしょうがつのまえに、",
-          "start_ms": 55993,
-          "end_ms": 58091,
-          "duration_ms": 2098
+          "start_ms": 57525,
+          "end_ms": 59635,
+          "duration_ms": 2110
         },
         {
           "index": 2,
           "text": "おこめでまるいおもちを作ります。",
-          "start_ms": 58341,
-          "end_ms": 61449,
-          "duration_ms": 3108
+          "start_ms": 59885,
+          "end_ms": 63040,
+          "duration_ms": 3155
         }
       ]
     },
     {
       "index": 11,
       "text": "それがとしがみさまのいえになります。",
-      "start_ms": 61949,
-      "end_ms": 65452,
-      "duration_ms": 3503,
+      "start_ms": 63540,
+      "end_ms": 66997,
+      "duration_ms": 3457,
       "clauses": [
         {
           "index": 0,
           "text": "それがとしがみさまのいえになります。",
-          "start_ms": 61949,
-          "end_ms": 65452,
-          "duration_ms": 3503
+          "start_ms": 63540,
+          "end_ms": 66997,
+          "duration_ms": 3457
         }
       ]
     },
     {
       "index": 12,
       "text": "いまは、おみせでもかがみもちを売っていますが、いえでつくるひともいます。",
-      "start_ms": 65952,
-      "end_ms": 73316,
-      "duration_ms": 7364,
+      "start_ms": 67497,
+      "end_ms": 74896,
+      "duration_ms": 7399,
       "clauses": [
         {
           "index": 0,
           "text": "いまは、",
-          "start_ms": 65952,
-          "end_ms": 66936,
-          "duration_ms": 984
+          "start_ms": 67497,
+          "end_ms": 68469,
+          "duration_ms": 972
         },
         {
           "index": 1,
           "text": "おみせでもかがみもちを売っていますが、",
-          "start_ms": 67186,
-          "end_ms": 70643,
-          "duration_ms": 3457
+          "start_ms": 68719,
+          "end_ms": 72153,
+          "duration_ms": 3434
         },
         {
           "index": 2,
           "text": "いえでつくるひともいます。",
-          "start_ms": 70893,
-          "end_ms": 73316,
-          "duration_ms": 2423
+          "start_ms": 72403,
+          "end_ms": 74896,
+          "duration_ms": 2493
         }
       ]
     },
     {
       "index": 13,
       "text": "いちねんがおわる日は、十二月さんじゅういちにちです。",
-      "start_ms": 73816,
-      "end_ms": 79424,
-      "duration_ms": 5608,
+      "start_ms": 75396,
+      "end_ms": 81074,
+      "duration_ms": 5678,
       "clauses": [
         {
           "index": 0,
           "text": "いちねんがおわる日は、",
-          "start_ms": 73816,
-          "end_ms": 76147,
-          "duration_ms": 2331
+          "start_ms": 75396,
+          "end_ms": 77808,
+          "duration_ms": 2412
         },
         {
           "index": 1,
           "text": "十二月さんじゅういちにちです。",
-          "start_ms": 76397,
-          "end_ms": 79424,
-          "duration_ms": 3027
+          "start_ms": 78058,
+          "end_ms": 81074,
+          "duration_ms": 3016
         }
       ]
     },
     {
       "index": 14,
       "text": "この日をおおみそかといいます。",
-      "start_ms": 79924,
-      "end_ms": 82928,
-      "duration_ms": 3004,
+      "start_ms": 81574,
+      "end_ms": 84555,
+      "duration_ms": 2981,
       "clauses": [
         {
           "index": 0,
           "text": "この日をおおみそかといいます。",
-          "start_ms": 79924,
-          "end_ms": 82928,
-          "duration_ms": 3004
+          "start_ms": 81574,
+          "end_ms": 84555,
+          "duration_ms": 2981
         }
       ]
     },
     {
       "index": 15,
       "text": "かぞくといちねんのことを話して、「いちねん、ありがとうございました」とおれいを言います。",
-      "start_ms": 83428,
-      "end_ms": 92616,
-      "duration_ms": 9188,
+      "start_ms": 85055,
+      "end_ms": 94206,
+      "duration_ms": 9151,
       "clauses": [
         {
           "index": 0,
           "text": "かぞくといちねんのことを話して、",
-          "start_ms": 83428,
-          "end_ms": 86676,
-          "duration_ms": 3248
+          "start_ms": 85055,
+          "end_ms": 88372,
+          "duration_ms": 3317
         },
         {
           "index": 1,
           "text": "「いちねん、",
-          "start_ms": 86926,
-          "end_ms": 88514,
-          "duration_ms": 1588
+          "start_ms": 88622,
+          "end_ms": 90186,
+          "duration_ms": 1564
         },
         {
           "index": 2,
           "text": "ありがとうございました」とおれいを言います。",
-          "start_ms": 88764,
-          "end_ms": 92616,
-          "duration_ms": 3852
+          "start_ms": 90436,
+          "end_ms": 94206,
+          "duration_ms": 3770
         }
       ]
     },
     {
       "index": 16,
       "text": "よるには、ちかくのてらから大きなおとが聞こえます。",
-      "start_ms": 93116,
-      "end_ms": 98932,
-      "duration_ms": 5816,
+      "start_ms": 94706,
+      "end_ms": 100592,
+      "duration_ms": 5886,
       "clauses": [
         {
           "index": 0,
           "text": "よるには、",
-          "start_ms": 93116,
-          "end_ms": 94622,
+          "start_ms": 94706,
+          "end_ms": 96212,
           "duration_ms": 1506
         },
         {
           "index": 1,
           "text": "ちかくのてらから大きなおとが聞こえます。",
-          "start_ms": 94872,
-          "end_ms": 98932,
-          "duration_ms": 4060
+          "start_ms": 96462,
+          "end_ms": 100592,
+          "duration_ms": 4130
         }
       ]
     },
     {
       "index": 17,
       "text": "これをじょやのかねといいます。",
-      "start_ms": 99432,
-      "end_ms": 102250,
-      "duration_ms": 2818,
+      "start_ms": 101092,
+      "end_ms": 103875,
+      "duration_ms": 2783,
       "clauses": [
         {
           "index": 0,
           "text": "これをじょやのかねといいます。",
-          "start_ms": 99432,
-          "end_ms": 102250,
-          "duration_ms": 2818
+          "start_ms": 101092,
+          "end_ms": 103875,
+          "duration_ms": 2783
         }
       ]
     },
     {
       "index": 18,
       "text": "ひとにはわるいこころが百八あるそうです。",
-      "start_ms": 102750,
-      "end_ms": 106729,
-      "duration_ms": 3979,
+      "start_ms": 104375,
+      "end_ms": 108401,
+      "duration_ms": 4026,
       "clauses": [
         {
           "index": 0,
           "text": "ひとにはわるいこころが百八あるそうです。",
-          "start_ms": 102750,
-          "end_ms": 106729,
-          "duration_ms": 3979
+          "start_ms": 104375,
+          "end_ms": 108401,
+          "duration_ms": 4026
         }
       ]
     },
     {
       "index": 19,
       "text": "だから、てらではじょやのかねを百八かいつきます。",
-      "start_ms": 107229,
-      "end_ms": 112930,
-      "duration_ms": 5701,
+      "start_ms": 108901,
+      "end_ms": 114613,
+      "duration_ms": 5712,
       "clauses": [
         {
           "index": 0,
           "text": "だから、",
-          "start_ms": 107229,
-          "end_ms": 108399,
-          "duration_ms": 1170
+          "start_ms": 108901,
+          "end_ms": 110082,
+          "duration_ms": 1181
         },
         {
           "index": 1,
           "text": "てらではじょやのかねを百八かいつきます。",
-          "start_ms": 108649,
-          "end_ms": 112930,
+          "start_ms": 110332,
+          "end_ms": 114613,
           "duration_ms": 4281
         }
       ]
     },
     {
       "index": 20,
-      "text": "そのあとで、わるいこころが終わって、あたらしいいちねんになります。",
-      "start_ms": 113430,
-      "end_ms": 120643,
-      "duration_ms": 7213,
+      "text": "そのあとで、わるいこころがなくなって、あたらしいいちねんになります。",
+      "start_ms": 115113,
+      "end_ms": 122547,
+      "duration_ms": 7434,
       "clauses": [
         {
           "index": 0,
           "text": "そのあとで、",
-          "start_ms": 113430,
-          "end_ms": 115029,
-          "duration_ms": 1599
+          "start_ms": 115113,
+          "end_ms": 116724,
+          "duration_ms": 1611
         },
         {
           "index": 1,
-          "text": "わるいこころが終わって、",
-          "start_ms": 115279,
-          "end_ms": 117633,
-          "duration_ms": 2354
+          "text": "わるいこころがなくなって、",
+          "start_ms": 116974,
+          "end_ms": 119525,
+          "duration_ms": 2551
         },
         {
           "index": 2,
           "text": "あたらしいいちねんになります。",
-          "start_ms": 117883,
-          "end_ms": 120643,
-          "duration_ms": 2760
+          "start_ms": 119775,
+          "end_ms": 122547,
+          "duration_ms": 2772
         }
       ]
     },
     {
       "index": 21,
-      "text": "それから、としこしそばを食べます。",
-      "start_ms": 121143,
-      "end_ms": 125590,
-      "duration_ms": 4447,
+      "text": "おおみそかには、としこしそばも食べます。",
+      "start_ms": 123047,
+      "end_ms": 127749,
+      "duration_ms": 4702,
       "clauses": [
         {
           "index": 0,
-          "text": "それから、",
-          "start_ms": 121143,
-          "end_ms": 122696,
-          "duration_ms": 1553
+          "text": "おおみそかには、",
+          "start_ms": 123047,
+          "end_ms": 124971,
+          "duration_ms": 1924
         },
         {
           "index": 1,
-          "text": "としこしそばを食べます。",
-          "start_ms": 122946,
-          "end_ms": 125590,
-          "duration_ms": 2644
+          "text": "としこしそばも食べます。",
+          "start_ms": 125221,
+          "end_ms": 127749,
+          "duration_ms": 2528
         }
       ]
     },
     {
       "index": 22,
       "text": "そばはながいですから、長く生きられるそうです。",
-      "start_ms": 126090,
-      "end_ms": 131279,
-      "duration_ms": 5189,
+      "start_ms": 128249,
+      "end_ms": 133473,
+      "duration_ms": 5224,
       "clauses": [
         {
           "index": 0,
           "text": "そばはながいですから、",
-          "start_ms": 126090,
-          "end_ms": 128513,
-          "duration_ms": 2423
+          "start_ms": 128249,
+          "end_ms": 130649,
+          "duration_ms": 2400
         },
         {
           "index": 1,
           "text": "長く生きられるそうです。",
-          "start_ms": 128763,
-          "end_ms": 131279,
-          "duration_ms": 2516
+          "start_ms": 130899,
+          "end_ms": 133473,
+          "duration_ms": 2574
         }
       ]
     },
     {
       "index": 23,
       "text": "いちがつついたちは、あたらしいいちねんのはじまりです。",
-      "start_ms": 131779,
-      "end_ms": 137340,
-      "duration_ms": 5561,
+      "start_ms": 133973,
+      "end_ms": 139511,
+      "duration_ms": 5538,
       "clauses": [
         {
           "index": 0,
           "text": "いちがつついたちは、",
-          "start_ms": 131779,
-          "end_ms": 134028,
-          "duration_ms": 2249
+          "start_ms": 133973,
+          "end_ms": 136211,
+          "duration_ms": 2238
         },
         {
           "index": 1,
           "text": "あたらしいいちねんのはじまりです。",
-          "start_ms": 134278,
-          "end_ms": 137340,
-          "duration_ms": 3062
+          "start_ms": 136461,
+          "end_ms": 139511,
+          "duration_ms": 3050
         }
       ]
     },
     {
       "index": 24,
       "text": "「あけましておめでとうございます。",
-      "start_ms": 137840,
-      "end_ms": 141262,
-      "duration_ms": 3422,
+      "start_ms": 140011,
+      "end_ms": 143352,
+      "duration_ms": 3341,
       "clauses": [
         {
           "index": 0,
           "text": "「あけましておめでとうございます。",
-          "start_ms": 137840,
-          "end_ms": 141262,
-          "duration_ms": 3422
+          "start_ms": 140011,
+          "end_ms": 143352,
+          "duration_ms": 3341
         }
       ]
     },
     {
       "index": 25,
       "text": "ことしもよろしくお願いします」と、かぞくやともだちに言います。",
-      "start_ms": 141762,
-      "end_ms": 147800,
-      "duration_ms": 6038,
+      "start_ms": 143852,
+      "end_ms": 149878,
+      "duration_ms": 6026,
       "clauses": [
         {
           "index": 0,
           "text": "ことしもよろしくお願いします」と、",
-          "start_ms": 141762,
-          "end_ms": 144801,
-          "duration_ms": 3039
+          "start_ms": 143852,
+          "end_ms": 146914,
+          "duration_ms": 3062
         },
         {
           "index": 1,
           "text": "かぞくやともだちに言います。",
-          "start_ms": 145051,
-          "end_ms": 147800,
-          "duration_ms": 2749
+          "start_ms": 147164,
+          "end_ms": 149878,
+          "duration_ms": 2714
         }
       ]
     },
     {
       "index": 26,
       "text": "ともだちやしんせきにねんがじょうというてがみをだすひともおおいです。",
-      "start_ms": 148300,
-      "end_ms": 153672,
-      "duration_ms": 5372,
+      "start_ms": 150378,
+      "end_ms": 155762,
+      "duration_ms": 5384,
       "clauses": [
         {
           "index": 0,
           "text": "ともだちやしんせきにねんがじょうというてがみをだすひともおおいです。",
-          "start_ms": 148300,
-          "end_ms": 153672,
-          "duration_ms": 5372
+          "start_ms": 150378,
+          "end_ms": 155762,
+          "duration_ms": 5384
         }
       ]
     },
     {
       "index": 27,
       "text": "おしょうがつに、じんじゃやてらへいくひともおおいです。",
-      "start_ms": 154172,
-      "end_ms": 159873,
-      "duration_ms": 5701,
+      "start_ms": 156262,
+      "end_ms": 161881,
+      "duration_ms": 5619,
       "clauses": [
         {
           "index": 0,
           "text": "おしょうがつに、",
-          "start_ms": 154172,
-          "end_ms": 155969,
-          "duration_ms": 1797
+          "start_ms": 156262,
+          "end_ms": 158035,
+          "duration_ms": 1773
         },
         {
           "index": 1,
           "text": "じんじゃやてらへいくひともおおいです。",
-          "start_ms": 156219,
-          "end_ms": 159873,
-          "duration_ms": 3654
+          "start_ms": 158285,
+          "end_ms": 161881,
+          "duration_ms": 3596
         }
       ]
     },
     {
       "index": 28,
       "text": "これをはつもうでといいます。",
-      "start_ms": 160373,
-      "end_ms": 163017,
-      "duration_ms": 2644,
+      "start_ms": 162381,
+      "end_ms": 164955,
+      "duration_ms": 2574,
       "clauses": [
         {
           "index": 0,
           "text": "これをはつもうでといいます。",
-          "start_ms": 160373,
-          "end_ms": 163017,
-          "duration_ms": 2644
+          "start_ms": 162381,
+          "end_ms": 164955,
+          "duration_ms": 2574
         }
       ]
     },
     {
       "index": 29,
       "text": "いちがつついたちのあさ、はつひのでを見にいくひともいます。",
-      "start_ms": 163517,
-      "end_ms": 169799,
-      "duration_ms": 6282,
+      "start_ms": 165455,
+      "end_ms": 171713,
+      "duration_ms": 6258,
       "clauses": [
         {
           "index": 0,
           "text": "いちがつついたちのあさ、",
-          "start_ms": 163517,
-          "end_ms": 166115,
-          "duration_ms": 2598
+          "start_ms": 165455,
+          "end_ms": 168018,
+          "duration_ms": 2563
         },
         {
           "index": 1,
           "text": "はつひのでを見にいくひともいます。",
-          "start_ms": 166365,
-          "end_ms": 169799,
-          "duration_ms": 3434
+          "start_ms": 168268,
+          "end_ms": 171713,
+          "duration_ms": 3445
         }
       ]
     },
     {
       "index": 30,
       "text": "おしょうがつには、おいしいたべものをたくさん食べます。",
-      "start_ms": 170299,
-      "end_ms": 175686,
+      "start_ms": 172213,
+      "end_ms": 177600,
       "duration_ms": 5387,
       "clauses": [
         {
           "index": 0,
           "text": "おしょうがつには、",
-          "start_ms": 170299,
-          "end_ms": 172188,
+          "start_ms": 172213,
+          "end_ms": 174102,
           "duration_ms": 1889
         },
         {
           "index": 1,
           "text": "おいしいたべものをたくさん食べます。",
-          "start_ms": 172438,
-          "end_ms": 175686,
+          "start_ms": 174352,
+          "end_ms": 177600,
           "duration_ms": 3248
         }
       ]
@@ -685,100 +685,100 @@
     {
       "index": 31,
       "text": "おせちりょうりには、よいいみがあります。",
-      "start_ms": 176186,
-      "end_ms": 180587,
-      "duration_ms": 4401,
+      "start_ms": 178100,
+      "end_ms": 182547,
+      "duration_ms": 4447,
       "clauses": [
         {
           "index": 0,
           "text": "おせちりょうりには、",
-          "start_ms": 176186,
-          "end_ms": 178273,
-          "duration_ms": 2087
+          "start_ms": 178100,
+          "end_ms": 180210,
+          "duration_ms": 2110
         },
         {
           "index": 1,
           "text": "よいいみがあります。",
-          "start_ms": 178523,
-          "end_ms": 180587,
-          "duration_ms": 2064
+          "start_ms": 180460,
+          "end_ms": 182547,
+          "duration_ms": 2087
         }
       ]
     },
     {
       "index": 32,
       "text": "たとえば、えびは長くいきるといういみです。",
-      "start_ms": 181087,
-      "end_ms": 186242,
-      "duration_ms": 5155,
+      "start_ms": 183047,
+      "end_ms": 188086,
+      "duration_ms": 5039,
       "clauses": [
         {
           "index": 0,
           "text": "たとえば、",
-          "start_ms": 181087,
-          "end_ms": 182628,
-          "duration_ms": 1541
+          "start_ms": 183047,
+          "end_ms": 184542,
+          "duration_ms": 1495
         },
         {
           "index": 1,
           "text": "えびは長くいきるといういみです。",
-          "start_ms": 182878,
-          "end_ms": 186242,
-          "duration_ms": 3364
+          "start_ms": 184792,
+          "end_ms": 188086,
+          "duration_ms": 3294
         }
       ]
     },
     {
       "index": 33,
       "text": "いちがつじゅういちにちはかがみびらきです。",
-      "start_ms": 186742,
-      "end_ms": 190779,
-      "duration_ms": 4037,
+      "start_ms": 188586,
+      "end_ms": 192646,
+      "duration_ms": 4060,
       "clauses": [
         {
           "index": 0,
           "text": "いちがつじゅういちにちはかがみびらきです。",
-          "start_ms": 186742,
-          "end_ms": 190779,
-          "duration_ms": 4037
+          "start_ms": 188586,
+          "end_ms": 192646,
+          "duration_ms": 4060
         }
       ]
     },
     {
       "index": 34,
       "text": "この日に、かがみもちをてで開いて食べます。",
-      "start_ms": 191279,
-      "end_ms": 196446,
-      "duration_ms": 5167,
+      "start_ms": 193146,
+      "end_ms": 198266,
+      "duration_ms": 5120,
       "clauses": [
         {
           "index": 0,
           "text": "この日に、",
-          "start_ms": 191279,
-          "end_ms": 192983,
-          "duration_ms": 1704
+          "start_ms": 193146,
+          "end_ms": 194815,
+          "duration_ms": 1669
         },
         {
           "index": 1,
           "text": "かがみもちをてで開いて食べます。",
-          "start_ms": 193233,
-          "end_ms": 196446,
-          "duration_ms": 3213
+          "start_ms": 195065,
+          "end_ms": 198266,
+          "duration_ms": 3201
         }
       ]
     },
     {
       "index": 35,
       "text": "ほうちょうで切りません。",
-      "start_ms": 196946,
-      "end_ms": 199161,
+      "start_ms": 198766,
+      "end_ms": 200981,
       "duration_ms": 2215,
       "clauses": [
         {
           "index": 0,
           "text": "ほうちょうで切りません。",
-          "start_ms": 196946,
-          "end_ms": 199161,
+          "start_ms": 198766,
+          "end_ms": 200981,
           "duration_ms": 2215
         }
       ]
@@ -786,153 +786,153 @@
     {
       "index": 36,
       "text": "としがみさまのちからが入っているおもちを食べて、げんきになります。",
-      "start_ms": 199661,
-      "end_ms": 206209,
-      "duration_ms": 6548,
+      "start_ms": 201481,
+      "end_ms": 207971,
+      "duration_ms": 6490,
       "clauses": [
         {
           "index": 0,
           "text": "としがみさまのちからが入っているおもちを食べて、",
-          "start_ms": 199661,
-          "end_ms": 203942,
-          "duration_ms": 4281
+          "start_ms": 201481,
+          "end_ms": 205646,
+          "duration_ms": 4165
         },
         {
           "index": 1,
           "text": "げんきになります。",
-          "start_ms": 204192,
-          "end_ms": 206209,
-          "duration_ms": 2017
+          "start_ms": 205896,
+          "end_ms": 207971,
+          "duration_ms": 2075
         }
       ]
     },
     {
       "index": 37,
-      "text": "かたいですから、よくかんで食べましょう。",
-      "start_ms": 206709,
-      "end_ms": 211133,
-      "duration_ms": 4424,
+      "text": "かたいですから、よくかまなければいけません。",
+      "start_ms": 208471,
+      "end_ms": 213197,
+      "duration_ms": 4726,
       "clauses": [
         {
           "index": 0,
           "text": "かたいですから、",
-          "start_ms": 206709,
-          "end_ms": 208564,
-          "duration_ms": 1855
+          "start_ms": 208471,
+          "end_ms": 210268,
+          "duration_ms": 1797
         },
         {
           "index": 1,
-          "text": "よくかんで食べましょう。",
-          "start_ms": 208814,
-          "end_ms": 211133,
-          "duration_ms": 2319
+          "text": "よくかまなければいけません。",
+          "start_ms": 210518,
+          "end_ms": 213197,
+          "duration_ms": 2679
         }
       ]
     },
     {
       "index": 38,
-      "text": "むかしは、いえのいちばんうえのひとが、そのおもちをかぞくにあげました。",
-      "start_ms": 211633,
-      "end_ms": 219379,
-      "duration_ms": 7746,
+      "text": "むかしは、いえのいちばんうえのひとが、そのおもちをかぞくに分けてあげました。",
+      "start_ms": 213697,
+      "end_ms": 221978,
+      "duration_ms": 8281,
       "clauses": [
         {
           "index": 0,
           "text": "むかしは、",
-          "start_ms": 211633,
-          "end_ms": 213104,
-          "duration_ms": 1471
+          "start_ms": 213697,
+          "end_ms": 215145,
+          "duration_ms": 1448
         },
         {
           "index": 1,
           "text": "いえのいちばんうえのひとが、",
-          "start_ms": 213354,
-          "end_ms": 215870,
-          "duration_ms": 2516
+          "start_ms": 215395,
+          "end_ms": 217923,
+          "duration_ms": 2528
         },
         {
           "index": 2,
-          "text": "そのおもちをかぞくにあげました。",
-          "start_ms": 216120,
-          "end_ms": 219379,
-          "duration_ms": 3259
+          "text": "そのおもちをかぞくに分けてあげました。",
+          "start_ms": 218173,
+          "end_ms": 221978,
+          "duration_ms": 3805
         }
       ]
     },
     {
       "index": 39,
       "text": "それがおとしだまのはじまりです。",
-      "start_ms": 219879,
-      "end_ms": 222987,
-      "duration_ms": 3108,
+      "start_ms": 222478,
+      "end_ms": 225761,
+      "duration_ms": 3283,
       "clauses": [
         {
           "index": 0,
           "text": "それがおとしだまのはじまりです。",
-          "start_ms": 219879,
-          "end_ms": 222987,
-          "duration_ms": 3108
+          "start_ms": 222478,
+          "end_ms": 225761,
+          "duration_ms": 3283
         }
       ]
     },
     {
       "index": 40,
       "text": "いまは、おとなからこどもへおかねをあげます。",
-      "start_ms": 223487,
-      "end_ms": 228084,
-      "duration_ms": 4597,
+      "start_ms": 226261,
+      "end_ms": 230847,
+      "duration_ms": 4586,
       "clauses": [
         {
           "index": 0,
           "text": "いまは、",
-          "start_ms": 223487,
-          "end_ms": 224482,
-          "duration_ms": 995
+          "start_ms": 226261,
+          "end_ms": 227198,
+          "duration_ms": 937
         },
         {
           "index": 1,
           "text": "おとなからこどもへおかねをあげます。",
-          "start_ms": 224732,
-          "end_ms": 228084,
-          "duration_ms": 3352
+          "start_ms": 227448,
+          "end_ms": 230847,
+          "duration_ms": 3399
         }
       ]
     },
     {
       "index": 41,
-      "text": "おとしだまをもらいます。",
-      "start_ms": 228584,
-      "end_ms": 231007,
-      "duration_ms": 2423,
+      "text": "こどもはおとしだまをもらいます。",
+      "start_ms": 231347,
+      "end_ms": 234467,
+      "duration_ms": 3120,
       "clauses": [
         {
           "index": 0,
-          "text": "おとしだまをもらいます。",
-          "start_ms": 228584,
-          "end_ms": 231007,
-          "duration_ms": 2423
+          "text": "こどもはおとしだまをもらいます。",
+          "start_ms": 231347,
+          "end_ms": 234467,
+          "duration_ms": 3120
         }
       ]
     },
     {
       "index": 42,
       "text": "そのとき、「ありがとうございます」と言います。",
-      "start_ms": 231507,
-      "end_ms": 236244,
-      "duration_ms": 4737,
+      "start_ms": 234967,
+      "end_ms": 239727,
+      "duration_ms": 4760,
       "clauses": [
         {
           "index": 0,
           "text": "そのとき、",
-          "start_ms": 231507,
-          "end_ms": 233141,
-          "duration_ms": 1634
+          "start_ms": 234967,
+          "end_ms": 236624,
+          "duration_ms": 1657
         },
         {
           "index": 1,
           "text": "「ありがとうございます」と言います。",
-          "start_ms": 233391,
-          "end_ms": 236244,
+          "start_ms": 236874,
+          "end_ms": 239727,
           "duration_ms": 2853
         }
       ]
@@ -940,99 +940,99 @@
     {
       "index": 43,
       "text": "おしょうがつは、かぞくといることもたいせつです。",
-      "start_ms": 236744,
-      "end_ms": 241864,
+      "start_ms": 240227,
+      "end_ms": 245347,
       "duration_ms": 5120,
       "clauses": [
         {
           "index": 0,
           "text": "おしょうがつは、",
-          "start_ms": 236744,
-          "end_ms": 238517,
-          "duration_ms": 1773
+          "start_ms": 240227,
+          "end_ms": 242035,
+          "duration_ms": 1808
         },
         {
           "index": 1,
           "text": "かぞくといることもたいせつです。",
-          "start_ms": 238767,
-          "end_ms": 241864,
-          "duration_ms": 3097
+          "start_ms": 242285,
+          "end_ms": 245347,
+          "duration_ms": 3062
         }
       ]
     },
     {
       "index": 44,
       "text": "むかしのひとは、かるたをしたり、たこをあげたりしました。",
-      "start_ms": 242364,
-      "end_ms": 249031,
-      "duration_ms": 6667,
+      "start_ms": 245847,
+      "end_ms": 252491,
+      "duration_ms": 6644,
       "clauses": [
         {
           "index": 0,
           "text": "むかしのひとは、",
-          "start_ms": 242364,
-          "end_ms": 244288,
-          "duration_ms": 1924
+          "start_ms": 245847,
+          "end_ms": 247760,
+          "duration_ms": 1913
         },
         {
           "index": 1,
           "text": "かるたをしたり、",
-          "start_ms": 244538,
-          "end_ms": 246346,
+          "start_ms": 248010,
+          "end_ms": 249818,
           "duration_ms": 1808
         },
         {
           "index": 2,
           "text": "たこをあげたりしました。",
-          "start_ms": 246596,
-          "end_ms": 249031,
-          "duration_ms": 2435
+          "start_ms": 250068,
+          "end_ms": 252491,
+          "duration_ms": 2423
         }
       ]
     },
     {
       "index": 45,
       "text": "いまも、かぞくみんなで楽しく過ごします。",
-      "start_ms": 249531,
-      "end_ms": 253908,
-      "duration_ms": 4377,
+      "start_ms": 252991,
+      "end_ms": 257345,
+      "duration_ms": 4354,
       "clauses": [
         {
           "index": 0,
           "text": "いまも、",
-          "start_ms": 249531,
-          "end_ms": 250457,
-          "duration_ms": 926
+          "start_ms": 252991,
+          "end_ms": 253928,
+          "duration_ms": 937
         },
         {
           "index": 1,
           "text": "かぞくみんなで楽しく過ごします。",
-          "start_ms": 250707,
-          "end_ms": 253908,
-          "duration_ms": 3201
+          "start_ms": 254178,
+          "end_ms": 257345,
+          "duration_ms": 3167
         }
       ]
     },
     {
       "index": 46,
       "text": "あたらしいいちねんも、かぞくと楽しく過ごしましょう。",
-      "start_ms": 254408,
-      "end_ms": 260086,
-      "duration_ms": 5678,
+      "start_ms": 257845,
+      "end_ms": 263499,
+      "duration_ms": 5654,
       "clauses": [
         {
           "index": 0,
           "text": "あたらしいいちねんも、",
-          "start_ms": 254408,
-          "end_ms": 256669,
+          "start_ms": 257845,
+          "end_ms": 260106,
           "duration_ms": 2261
         },
         {
           "index": 1,
           "text": "かぞくと楽しく過ごしましょう。",
-          "start_ms": 256919,
-          "end_ms": 260086,
-          "duration_ms": 3167
+          "start_ms": 260356,
+          "end_ms": 263499,
+          "duration_ms": 3143
         }
       ]
     }

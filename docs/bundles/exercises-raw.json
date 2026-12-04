@@ -611,10 +611,10 @@
     {
       "id": "b2.1-s2-comer-fuera-ej004",
       "type": "translation",
-      "source": "Los gustos cambian según la persona.",
+      "source": "Los gustos varían según la persona.",
       "sourceLang": "es",
       "targetLevel": "B2.1",
-      "en": "Tastes change depending on the person.",
+      "en": "Tastes vary from person to person.",
       "references": [
         {
           "text": "好みは人によって違います。"
@@ -623,64 +623,64 @@
           "text": "人によって好みが違います。"
         },
         {
-          "text": "好みが人によって変わります。"
+          "text": "好みは人によってさまざまです。"
         }
       ]
     },
     {
       "id": "b2.1-s2-comer-fuera-ej005",
       "type": "translation",
-      "source": "El menú cambia según el cocinero.",
+      "source": "El menú depende del cocinero.",
       "sourceLang": "es",
       "targetLevel": "B2.1",
-      "en": "The menu changes depending on the chef.",
+      "en": "The menu depends on the chef.",
       "references": [
         {
-          "text": "メニューはシェフによって変わります。"
+          "text": "メニューはシェフによって違います。"
         },
         {
-          "text": "シェフによってメニューが変わります。"
+          "text": "シェフによってメニューが違います。"
         },
         {
-          "text": "メニューがシェフによって違います。"
+          "text": "メニューはシェフによってさまざまです。"
         }
       ]
     },
     {
       "id": "b2.1-s2-comer-fuera-ej006",
       "type": "translation",
-      "source": "El precio cambia según la marca.",
+      "source": "El precio varía según la marca.",
       "sourceLang": "es",
       "targetLevel": "B2.1",
-      "en": "The price changes depending on the brand.",
+      "en": "The price varies depending on the brand.",
       "references": [
         {
-          "text": "値段はブランドによって変わります。"
+          "text": "値段はブランドによって違います。"
         },
         {
-          "text": "ブランドによって値段が変わります。"
+          "text": "ブランドによって値段が違います。"
         },
         {
-          "text": "値段がブランドによって違います。"
+          "text": "値段はブランドによってさまざまです。"
         }
       ]
     },
     {
       "id": "b2.1-s2-comer-fuera-ej007",
       "type": "translation",
-      "source": "Usa el cupón mientras aún esté.",
+      "source": "Usa el cupón mientras siga vigente.",
       "sourceLang": "es",
       "targetLevel": "B2.1",
-      "en": "Use the coupon while it is still there.",
+      "en": "Use the coupon while it is still valid.",
       "references": [
         {
-          "text": "クーポンがあるうちに使ってください。"
+          "text": "クーポンが使えるうちに使ってください。"
         },
         {
-          "text": "まだクーポンがあるうちに使ってください。"
+          "text": "まだクーポンが使えるうちに使ってください。"
         },
         {
-          "text": "クーポンがあるうちに使っておいてください。"
+          "text": "クーポンが使えるうちに使っておいてください。"
         }
       ]
     },
@@ -706,38 +706,38 @@
     {
       "id": "b2.1-s2-comer-fuera-ej009",
       "type": "translation",
-      "source": "Para ser un almuerzo, tiene mucha comida.",
+      "source": "Este almuerzo trae mucha comida para lo que cuesta.",
       "sourceLang": "es",
       "targetLevel": "B2.1",
-      "en": "For a lunch, it has a lot of food.",
+      "en": "This lunch has a lot of food for what it costs.",
       "references": [
         {
-          "text": "このランチのわりに料理が多いです。"
+          "text": "このランチは値段のわりに量が多いです。"
         },
         {
-          "text": "ランチのわりに料理が多いです。"
+          "text": "ランチは値段のわりに量が多いです。"
         },
         {
-          "text": "このランチのわりに料理がたくさんあります。"
+          "text": "このランチは値段のわりに料理が多いです。"
         }
       ]
     },
     {
       "id": "b2.1-s2-comer-fuera-ej010",
       "type": "translation",
-      "source": "Para ser un gratinado, es caro.",
+      "source": "Este gratinado es caro para lo poco que trae.",
       "sourceLang": "es",
       "targetLevel": "B2.1",
-      "en": "For a gratin, it is expensive.",
+      "en": "This gratin is expensive for how little it comes with.",
       "references": [
         {
-          "text": "このグラタンのわりに値段が高いです。"
+          "text": "このグラタンは量のわりに値段が高いです。"
         },
         {
-          "text": "グラタンのわりに値段が高いです。"
+          "text": "グラタンは量のわりに値段が高いです。"
         },
         {
-          "text": "このグラタンのわりに値段がかなり高いです。"
+          "text": "このグラタンは量のわりに値段がかなり高いです。"
         }
       ]
     }

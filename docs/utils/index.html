@@ -1,5 +1,78 @@
-<!DOCTYPE html><html lang="es"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Utils — muestra de vocabulario</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&display=swap" rel="stylesheet"><style>.utils{max-width:48rem;margin:0 auto;padding:1rem}.utils h1{font-size:1.2rem;font-weight:700}.utils-ayuda{font-size:.85rem;color:#475569}.utils-url{font-family:monospace;font-size:.8rem;color:#64748b;word-break:break-all}.utils-salida{background:#0f172a;color:#e2e8f0;padding:1rem;border-radius:.75rem;overflow:auto;font-size:.8rem;white-space:pre-wrap}
-</style></head> <body class="bg-[var(--color-surface)] text-[var(--color-text)] font-sans"> <header class="sticky top-0 z-10 bg-white border-b border-[var(--color-border)] px-4 py-3 flex items-center justify-between"> <div class="flex items-center gap-3"> <a href="/v0-jp-web/" class="text-[var(--color-text-muted)] hover:text-[var(--color-text)] transition-colors"> <i data-lucide="arrow-left" class="w-5 h-5"></i> </a> <h1 class="text-lg font-semibold">Utils — muestra de vocabulario</h1> </div>  </header> <main class="max-w-4xl mx-auto px-4 py-6">  <div class="utils" data-utils data-base="/v0-jp-web/" data-niveles="a2.2"> <h1>Muestra aleatoria de vocabulario</h1> <p class="utils-ayuda">
+<!DOCTYPE html><html lang="es" data-tema="auto" data-astro-cid-37fxchfa> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="color-scheme" content="light dark"><title>Utils — muestra de vocabulario</title><script>
+  (function () {
+    var CLAVE = "v0jp:tema";
+    var raiz = document.documentElement;
+    var t = "auto";
+    try {
+      var guardado = localStorage.getItem(CLAVE);
+      if (guardado === "claro" || guardado === "oscuro") t = guardado;
+    } catch (_) {}
+    var oscuro = t === "oscuro" ||
+      (t === "auto" && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches);
+    raiz.setAttribute("data-tema", t);
+    raiz.setAttribute("data-tema-efectivo", oscuro ? "oscuro" : "claro");
+    raiz.style.colorScheme = oscuro ? "dark" : "light";
+  })();
+</script><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&display=swap" rel="stylesheet"><link rel="stylesheet" href="/v0-jp-web/_astro/asistente-escritura-demo.DY94KwkC.css">
+<style>.utils{max-width:48rem;margin:0 auto;padding:1rem}.utils h1{font-size:1.2rem;font-weight:700}.utils-ayuda{font-size:.85rem;color:var(--color-texto-secundario)}.utils-url{font-family:monospace;font-size:.8rem;color:var(--color-texto-suave);word-break:break-all}.utils-salida{background:var(--color-texto-fuerte);color:var(--color-borde);padding:1rem;border-radius:.75rem;overflow:auto;font-size:.8rem;white-space:pre-wrap}
+.tema-toggle[data-astro-cid-bxva2wwx]{display:inline-flex;align-items:center;justify-content:center;width:2.25rem;height:2.25rem;padding:0;border:1px solid var(--color-borde-control, #cbd5e1);border-radius:9999px;background:var(--color-superficie, #ffffff);color:var(--color-texto-secundario, #475569);cursor:pointer;transition:background-color .15s ease,border-color .15s ease,color .15s ease}.tema-toggle[data-astro-cid-bxva2wwx]:hover{border-color:var(--color-acento, #3b82f6);color:var(--color-acento-texto, #1d4ed8);background:var(--color-superficie-alta, #f1f5f9)}.tema-toggle[data-astro-cid-bxva2wwx]:focus-visible{outline:2px solid var(--color-acento, #3b82f6);outline-offset:2px}.tema-icono[data-astro-cid-bxva2wwx]{width:1.1rem;height:1.1rem;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.tema-icono-luna[data-astro-cid-bxva2wwx],html[data-tema-efectivo=oscuro] .tema-icono-sol[data-astro-cid-bxva2wwx]{display:none}html[data-tema-efectivo=oscuro] .tema-icono-luna[data-astro-cid-bxva2wwx]{display:block}
+[data-astro-cid-37fxchfa],[data-astro-cid-37fxchfa]:before,[data-astro-cid-37fxchfa]:after{box-sizing:border-box}html,body{margin:0;padding:0}body{background:var(--color-fondo);color:var(--color-texto);font-family:Noto Sans JP,ui-sans-serif,system-ui,sans-serif;min-height:100vh;transition:background-color .15s ease,color .15s ease}.layout-header[data-astro-cid-37fxchfa]{position:sticky;top:0;z-index:10;display:flex;align-items:center;justify-content:space-between;gap:.75rem;padding:.75rem 1rem;background:var(--color-superficie);border-bottom:1px solid var(--color-borde)}.layout-header-left[data-astro-cid-37fxchfa],.layout-header-right[data-astro-cid-37fxchfa]{display:flex;align-items:center;gap:.65rem;min-width:0}.layout-back[data-astro-cid-37fxchfa]{display:inline-flex;align-items:center;justify-content:center;color:var(--color-texto-suave);padding:.15rem;border-radius:.4rem;transition:color .15s ease,background-color .15s ease}.layout-back[data-astro-cid-37fxchfa]:hover{color:var(--color-texto);background:var(--color-superficie-alta)}.layout-back-icon[data-astro-cid-37fxchfa]{width:1.15rem;height:1.15rem}.layout-title[data-astro-cid-37fxchfa]{margin:0;font-size:1.05rem;font-weight:600;line-height:1.3;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.layout-level[data-astro-cid-37fxchfa]{font-size:.72rem;font-weight:600;padding:.15rem .5rem;border-radius:9999px;background:var(--color-karaoke);color:var(--color-acento-texto);white-space:nowrap}.layout-main[data-astro-cid-37fxchfa]{max-width:56rem;margin:0 auto;padding:1.5rem 1rem}@media print{.layout-header[data-astro-cid-37fxchfa]{display:none!important}body{background:#fff!important;color:#1e293b!important}.layout-main[data-astro-cid-37fxchfa]{max-width:none;padding:0}}
+</style></head> <body data-astro-cid-37fxchfa> <header class="layout-header" data-astro-cid-37fxchfa> <div class="layout-header-left" data-astro-cid-37fxchfa> <a href="/v0-jp-web/" class="layout-back" title="Volver" aria-label="Volver" data-astro-cid-37fxchfa> <i data-lucide="arrow-left" class="layout-back-icon" data-astro-cid-37fxchfa></i> </a> <h1 class="layout-title" data-astro-cid-37fxchfa>Utils — muestra de vocabulario</h1> </div> <div class="layout-header-right" data-astro-cid-37fxchfa>  <button type="button" class="tema-toggle" data-tema-toggle title="Cambiar tema" aria-label="Cambiar tema" data-astro-cid-bxva2wwx> <svg class="tema-icono tema-icono-sol" viewBox="0 0 24 24" aria-hidden="true" data-astro-cid-bxva2wwx> <circle cx="12" cy="12" r="4" data-astro-cid-bxva2wwx></circle> <path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.66 6.34l1.41-1.41" data-astro-cid-bxva2wwx></path> </svg> <svg class="tema-icono tema-icono-luna" viewBox="0 0 24 24" aria-hidden="true" data-astro-cid-bxva2wwx> <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" data-astro-cid-bxva2wwx></path> </svg> </button>  <script>
+  (function () {
+    var CLAVE = "v0jp:tema";
+    var raiz = document.documentElement;
+    var boton = document.querySelector("[data-tema-toggle]");
+    if (!boton) return;
+
+    function leer() {
+      try {
+        var t = localStorage.getItem(CLAVE);
+        return t === "claro" || t === "oscuro" ? t : "auto";
+      } catch (_) {
+        return "auto";
+      }
+    }
+
+    function prefiereOscuro() {
+      return !!(window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches);
+    }
+
+    function efectivo(t) {
+      return t === "oscuro" || (t === "auto" && prefiereOscuro());
+    }
+
+    function pintar(t) {
+      var oscuro = efectivo(t);
+      raiz.setAttribute("data-tema", t);
+      raiz.setAttribute("data-tema-efectivo", oscuro ? "oscuro" : "claro");
+      raiz.style.colorScheme = oscuro ? "dark" : "light";
+      var etiqueta = oscuro ? "Activar modo claro" : "Activar modo oscuro";
+      boton.setAttribute("aria-label", etiqueta);
+      boton.setAttribute("title", etiqueta);
+    }
+
+    boton.addEventListener("click", function () {
+      var nuevo = efectivo(leer()) ? "claro" : "oscuro";
+      try { localStorage.setItem(CLAVE, nuevo); } catch (_) {}
+      pintar(nuevo);
+    });
+
+    // Sincroniza otras pestañas del mismo origen.
+    window.addEventListener("storage", function (e) {
+      if (e.key === CLAVE) pintar(leer());
+    });
+
+    // En `auto`, el sistema puede cambiar mientras la página está abierta.
+    if (window.matchMedia) {
+      var mq = window.matchMedia("(prefers-color-scheme: dark)");
+      var alCambiar = function () { if (leer() === "auto") pintar("auto"); };
+      if (mq.addEventListener) mq.addEventListener("change", alCambiar);
+      else if (mq.addListener) mq.addListener(alCambiar);
+    }
+
+    pintar(leer());
+  })();
+</script> </div> </header> <main class="layout-main" data-astro-cid-37fxchfa>  <div class="utils" data-utils data-base="/v0-jp-web/" data-niveles="a2.2"> <h1>Muestra aleatoria de vocabulario</h1> <p class="utils-ayuda">
 Parámetros: <code>nivel</code> (obligatorio), <code>max</code> (1–100, obligatorio),
 <code>soloIlustradas</code> (opcional, <code>1</code> para solo palabras con ilustración).
-</p> <p class="utils-url" id="utilsUrl"></p> <pre id="utilsSalida" class="utils-salida" aria-live="polite"></pre> </div>  </main> <script type="module">function e(){window.lucide&&window.lucide.createIcons()}document.readyState==="complete"?e():window.addEventListener("load",e);</script> <script type="module" src="/v0-jp-web/_astro/BaseLayout.astro_astro_type_script_index_1_lang.CN6pKSHs.js"></script> </body> </html> <script type="module">const m=/^[\u3041-\u3096\u3099-\u309f\u30a0-\u30ff]+$/;class i extends Error{}function f(t,n,s){const o=(t??"").toLowerCase();if(!s.includes(o))throw new i(`Nivel no habilitado: «${t??""}»`);if(n===null||!/^\d+$/.test(n))throw new i("«max» debe ser un entero entre 1 y 100");const e=Number(n);if(e<1||e>100)throw new i("«max» debe ser un entero entre 1 y 100");return{nivel:o,max:e}}function h(t,n,s=Math.random){const o=t.entradas.filter(a=>m.test(a.lectura)&&(!n.soloIlustradas||a.imagen)),e=[...o],r=Math.min(n.max,e.length);for(let a=0;a<r;a++){const l=a+Math.floor(s()*(e.length-a));[e[a],e[l]]=[e[l],e[a]]}return{nivel:t.nivel,disponibles:o.length,entradas:e.slice(0,r).map(a=>g(a,n.base))}}function g(t,n){return{castellano:t.significado,kana:t.lectura,ilustracion:t.imagen?n+t.imagen:null,lecciones:t.lecciones}}const d=document.querySelector("[data-utils]"),c=d.dataset.base??"/",w=(d.dataset.niveles??"").split(",").filter(Boolean),u=document.getElementById("utilsSalida"),b=document.getElementById("utilsUrl");async function y(){const t=new URLSearchParams(location.search);b.textContent=`${location.pathname}${location.search}`;try{const{nivel:n,max:s}=f(t.get("nivel"),t.get("max"),w),o=t.get("soloIlustradas")==="1",e=await fetch(`${c}vocabulario/matome/${n}.json`);if(!e.ok)throw new i(`No hay datos para «${n}»`);const r=await e.json(),a=h(r,{max:s,soloIlustradas:o,base:c});u.textContent=JSON.stringify(a.entradas,null,2)}catch(n){u.textContent=JSON.stringify({error:n instanceof Error?n.message:String(n)},null,2)}}y();</script> 
+</p> <p class="utils-url" id="utilsUrl"></p> <pre id="utilsSalida" class="utils-salida" aria-live="polite"></pre> </div>  </main> <script type="module">function e(){window.lucide&&window.lucide.createIcons()}document.readyState==="complete"?e():window.addEventListener("load",e);</script> <script type="module" src="/v0-jp-web/_astro/BaseLayout.astro_astro_type_script_index_1_lang.CN6pKSHs.js"></script> </body> </html>  <script type="module">const m=/^[\u3041-\u3096\u3099-\u309f\u30a0-\u30ff]+$/;class i extends Error{}function f(t,n,s){const o=(t??"").toLowerCase();if(!s.includes(o))throw new i(`Nivel no habilitado: «${t??""}»`);if(n===null||!/^\d+$/.test(n))throw new i("«max» debe ser un entero entre 1 y 100");const e=Number(n);if(e<1||e>100)throw new i("«max» debe ser un entero entre 1 y 100");return{nivel:o,max:e}}function h(t,n,s=Math.random){const o=t.entradas.filter(a=>m.test(a.lectura)&&(!n.soloIlustradas||a.imagen)),e=[...o],r=Math.min(n.max,e.length);for(let a=0;a<r;a++){const l=a+Math.floor(s()*(e.length-a));[e[a],e[l]]=[e[l],e[a]]}return{nivel:t.nivel,disponibles:o.length,entradas:e.slice(0,r).map(a=>g(a,n.base))}}function g(t,n){return{castellano:t.significado,kana:t.lectura,ilustracion:t.imagen?n+t.imagen:null,lecciones:t.lecciones}}const d=document.querySelector("[data-utils]"),c=d.dataset.base??"/",w=(d.dataset.niveles??"").split(",").filter(Boolean),u=document.getElementById("utilsSalida"),b=document.getElementById("utilsUrl");async function y(){const t=new URLSearchParams(location.search);b.textContent=`${location.pathname}${location.search}`;try{const{nivel:n,max:s}=f(t.get("nivel"),t.get("max"),w),o=t.get("soloIlustradas")==="1",e=await fetch(`${c}vocabulario/matome/${n}.json`);if(!e.ok)throw new i(`No hay datos para «${n}»`);const r=await e.json(),a=h(r,{max:s,soloIlustradas:o,base:c});u.textContent=JSON.stringify(a.entradas,null,2)}catch(n){u.textContent=JSON.stringify({error:n instanceof Error?n.message:String(n)},null,2)}}y();</script> 

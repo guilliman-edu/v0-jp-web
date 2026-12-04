@@ -2,36 +2,36 @@
   "audio_file": "b2.1-s6-shiba-c04.wav",
   "sample_rate": 44100,
   "pause_ms": 500,
-  "total_duration_ms": 93311,
+  "total_duration_ms": 95324,
   "sentences": [
     {
       "index": 0,
       "text": "四、「しばしかん」とそのえいきょう",
       "start_ms": 0,
-      "end_ms": 2755,
-      "duration_ms": 2755,
+      "end_ms": 2813,
+      "duration_ms": 2813,
       "clauses": [
         {
           "index": 0,
           "text": "四、「しばしかん」とそのえいきょう",
           "start_ms": 0,
-          "end_ms": 2755,
-          "duration_ms": 2755
+          "end_ms": 2813,
+          "duration_ms": 2813
         }
       ]
     },
     {
       "index": 1,
       "text": "司馬のさくひんは今も読まれています。",
-      "start_ms": 3255,
-      "end_ms": 6834,
+      "start_ms": 3313,
+      "end_ms": 6892,
       "duration_ms": 3579,
       "clauses": [
         {
           "index": 0,
           "text": "司馬のさくひんは今も読まれています。",
-          "start_ms": 3255,
-          "end_ms": 6834,
+          "start_ms": 3313,
+          "end_ms": 6892,
           "duration_ms": 3579
         }
       ]
@@ -39,47 +39,47 @@
     {
       "index": 2,
       "text": "さくひんを通してれきしを知る人もいます。",
-      "start_ms": 7334,
-      "end_ms": 11087,
-      "duration_ms": 3753,
+      "start_ms": 7392,
+      "end_ms": 11180,
+      "duration_ms": 3788,
       "clauses": [
         {
           "index": 0,
           "text": "さくひんを通してれきしを知る人もいます。",
-          "start_ms": 7334,
-          "end_ms": 11087,
-          "duration_ms": 3753
+          "start_ms": 7392,
+          "end_ms": 11180,
+          "duration_ms": 3788
         }
       ]
     },
     {
       "index": 3,
       "text": "「国民的さっか」と呼ばれるようになったのはせんきゅうひゃくななじゅう年代からです。",
-      "start_ms": 11587,
-      "end_ms": 17639,
-      "duration_ms": 6052,
+      "start_ms": 11680,
+      "end_ms": 17743,
+      "duration_ms": 6063,
       "clauses": [
         {
           "index": 0,
           "text": "「国民的さっか」と呼ばれるようになったのはせんきゅうひゃくななじゅう年代からです。",
-          "start_ms": 11587,
-          "end_ms": 17639,
-          "duration_ms": 6052
+          "start_ms": 11680,
+          "end_ms": 17743,
+          "duration_ms": 6063
         }
       ]
     },
     {
       "index": 4,
       "text": "せんきゅうひゃくきゅうじゅうさん年にはぶんかくんしょうを受けました。",
-      "start_ms": 18139,
-      "end_ms": 22972,
+      "start_ms": 18243,
+      "end_ms": 23076,
       "duration_ms": 4833,
       "clauses": [
         {
           "index": 0,
           "text": "せんきゅうひゃくきゅうじゅうさん年にはぶんかくんしょうを受けました。",
-          "start_ms": 18139,
-          "end_ms": 22972,
+          "start_ms": 18243,
+          "end_ms": 23076,
           "duration_ms": 4833
         }
       ]
@@ -87,228 +87,244 @@
     {
       "index": 5,
       "text": "彼はれきしを一つの長い話として見ました。",
-      "start_ms": 23472,
-      "end_ms": 27643,
-      "duration_ms": 4171,
+      "start_ms": 23576,
+      "end_ms": 27689,
+      "duration_ms": 4113,
       "clauses": [
         {
           "index": 0,
           "text": "彼はれきしを一つの長い話として見ました。",
-          "start_ms": 23472,
-          "end_ms": 27643,
-          "duration_ms": 4171
+          "start_ms": 23576,
+          "end_ms": 27689,
+          "duration_ms": 4113
         }
       ]
     },
     {
       "index": 6,
       "text": "これは「しばしかん」と言われ、日本に強いえいきょうを与えました。",
-      "start_ms": 28143,
-      "end_ms": 33879,
-      "duration_ms": 5736,
+      "start_ms": 28189,
+      "end_ms": 33798,
+      "duration_ms": 5609,
       "clauses": [
         {
           "index": 0,
           "text": "これは「しばしかん」と言われ、",
-          "start_ms": 28143,
-          "end_ms": 30654,
-          "duration_ms": 2511
+          "start_ms": 28189,
+          "end_ms": 30584,
+          "duration_ms": 2395
         },
         {
           "index": 1,
           "text": "日本に強いえいきょうを与えました。",
-          "start_ms": 30904,
-          "end_ms": 33879,
-          "duration_ms": 2975
+          "start_ms": 30834,
+          "end_ms": 33798,
+          "duration_ms": 2964
         }
       ]
     },
     {
       "index": 7,
       "text": "しばしかんとは、にっしん・にちろ戦争のころの日本をりそうとし、たいへいようせんそうのころを暗いじだいと見るたちばです。",
-      "start_ms": 34379,
-      "end_ms": 44930,
-      "duration_ms": 10551,
+      "start_ms": 34298,
+      "end_ms": 44838,
+      "duration_ms": 10540,
       "clauses": [
         {
           "index": 0,
           "text": "しばしかんとは、",
-          "start_ms": 34379,
-          "end_ms": 36193,
-          "duration_ms": 1814
+          "start_ms": 34298,
+          "end_ms": 36147,
+          "duration_ms": 1849
         },
         {
           "index": 1,
           "text": "にっしん・にちろ戦争のころの日本をりそうとし、",
-          "start_ms": 36443,
-          "end_ms": 40428,
-          "duration_ms": 3985
+          "start_ms": 36397,
+          "end_ms": 40371,
+          "duration_ms": 3974
         },
         {
           "index": 2,
           "text": "たいへいようせんそうのころを暗いじだいと見るたちばです。",
-          "start_ms": 40678,
-          "end_ms": 44930,
-          "duration_ms": 4252
+          "start_ms": 40621,
+          "end_ms": 44838,
+          "duration_ms": 4217
         }
       ]
     },
     {
       "index": 8,
       "text": "おだのぶなが、さいごうたかもり、さかもとりょうま、おおくぼとしみちなどを高く評価しました。",
-      "start_ms": 45430,
-      "end_ms": 55052,
-      "duration_ms": 9622,
+      "start_ms": 45338,
+      "end_ms": 54924,
+      "duration_ms": 9586,
       "clauses": [
         {
           "index": 0,
           "text": "おだのぶなが、",
-          "start_ms": 45430,
-          "end_ms": 47082,
-          "duration_ms": 1652
+          "start_ms": 45338,
+          "end_ms": 46955,
+          "duration_ms": 1617
         },
         {
           "index": 1,
           "text": "さいごうたかもり、",
-          "start_ms": 47332,
-          "end_ms": 49193,
-          "duration_ms": 1861
+          "start_ms": 47205,
+          "end_ms": 49008,
+          "duration_ms": 1803
         },
         {
           "index": 2,
           "text": "さかもとりょうま、",
-          "start_ms": 49443,
-          "end_ms": 51246,
-          "duration_ms": 1803
+          "start_ms": 49258,
+          "end_ms": 51072,
+          "duration_ms": 1814
         },
         {
           "index": 3,
           "text": "おおくぼとしみちなどを高く評価しました。",
-          "start_ms": 51496,
-          "end_ms": 55052,
-          "duration_ms": 3556
+          "start_ms": 51322,
+          "end_ms": 54924,
+          "duration_ms": 3602
         }
       ]
     },
     {
       "index": 9,
       "text": "ただ、都合がよすぎるというひはんもあります。",
-      "start_ms": 55552,
-      "end_ms": 60115,
-      "duration_ms": 4563,
+      "start_ms": 55424,
+      "end_ms": 60011,
+      "duration_ms": 4587,
       "clauses": [
         {
           "index": 0,
           "text": "ただ、",
-          "start_ms": 55552,
-          "end_ms": 56623,
-          "duration_ms": 1071
+          "start_ms": 55424,
+          "end_ms": 56542,
+          "duration_ms": 1118
         },
         {
           "index": 1,
           "text": "都合がよすぎるというひはんもあります。",
-          "start_ms": 56873,
-          "end_ms": 60115,
-          "duration_ms": 3242
+          "start_ms": 56792,
+          "end_ms": 60011,
+          "duration_ms": 3219
         }
       ]
     },
     {
       "index": 10,
-      "text": "特徴としては、しゅじんこうや自分が好意を持つじんぶつを中心に、好意的に描くことが多いです。",
-      "start_ms": 60615,
-      "end_ms": 70307,
-      "duration_ms": 9692,
+      "text": "特徴としては、しゅじんこうや自分が好きなじんぶつを中心に、好意的に描くことが多いです。",
+      "start_ms": 60511,
+      "end_ms": 69786,
+      "duration_ms": 9275,
       "clauses": [
         {
           "index": 0,
           "text": "特徴としては、",
-          "start_ms": 60615,
-          "end_ms": 62487,
-          "duration_ms": 1872
+          "start_ms": 60511,
+          "end_ms": 62395,
+          "duration_ms": 1884
         },
         {
           "index": 1,
-          "text": "しゅじんこうや自分が好意を持つじんぶつを中心に、",
-          "start_ms": 62737,
-          "end_ms": 67024,
-          "duration_ms": 4287
+          "text": "しゅじんこうや自分が好きなじんぶつを中心に、",
+          "start_ms": 62645,
+          "end_ms": 66491,
+          "duration_ms": 3846
         },
         {
           "index": 2,
           "text": "好意的に描くことが多いです。",
-          "start_ms": 67274,
-          "end_ms": 70307,
-          "duration_ms": 3033
+          "start_ms": 66741,
+          "end_ms": 69786,
+          "duration_ms": 3045
         }
       ]
     },
     {
       "index": 11,
       "text": "また、自分の体験談や土地の話をさくひんに入れることも多く、そこがひとびとににんきがあります。",
-      "start_ms": 70807,
-      "end_ms": 80093,
-      "duration_ms": 9286,
+      "start_ms": 70286,
+      "end_ms": 79595,
+      "duration_ms": 9309,
       "clauses": [
         {
           "index": 0,
           "text": "また、",
-          "start_ms": 70807,
-          "end_ms": 71843,
+          "start_ms": 70286,
+          "end_ms": 71322,
           "duration_ms": 1036
         },
         {
           "index": 1,
           "text": "自分の体験談や土地の話をさくひんに入れることも多く、",
-          "start_ms": 72093,
-          "end_ms": 77054,
-          "duration_ms": 4961
+          "start_ms": 71572,
+          "end_ms": 76521,
+          "duration_ms": 4949
         },
         {
           "index": 2,
           "text": "そこがひとびとににんきがあります。",
-          "start_ms": 77304,
-          "end_ms": 80093,
-          "duration_ms": 2789
+          "start_ms": 76771,
+          "end_ms": 79595,
+          "duration_ms": 2824
         }
       ]
     },
     {
       "index": 12,
       "text": "多くのさくひんは映像化されました。",
-      "start_ms": 80593,
-      "end_ms": 84021,
-      "duration_ms": 3428,
+      "start_ms": 80095,
+      "end_ms": 83535,
+      "duration_ms": 3440,
       "clauses": [
         {
           "index": 0,
           "text": "多くのさくひんは映像化されました。",
-          "start_ms": 80593,
-          "end_ms": 84021,
-          "duration_ms": 3428
+          "start_ms": 80095,
+          "end_ms": 83535,
+          "duration_ms": 3440
         }
       ]
     },
     {
       "index": 13,
-      "text": "とくにNHKの大河ドラマの原作になったさくひんが最も多く、『さかのうえのくも』を含めると七つあります。",
-      "start_ms": 84521,
-      "end_ms": 93311,
-      "duration_ms": 8790,
+      "text": "NHKの大河ドラマの原作になったさくひんは六つあり、さっかの中で最も多いです。",
+      "start_ms": 84035,
+      "end_ms": 91141,
+      "duration_ms": 7106,
       "clauses": [
         {
           "index": 0,
-          "text": "とくにNHKの大河ドラマの原作になったさくひんが最も多く、",
-          "start_ms": 84521,
-          "end_ms": 89447,
-          "duration_ms": 4926
+          "text": "NHKの大河ドラマの原作になったさくひんは六つあり、",
+          "start_ms": 84035,
+          "end_ms": 87951,
+          "duration_ms": 3916
         },
         {
           "index": 1,
-          "text": "『さかのうえのくも』を含めると七つあります。",
-          "start_ms": 89697,
-          "end_ms": 93311,
-          "duration_ms": 3614
+          "text": "さっかの中で最も多いです。",
+          "start_ms": 88201,
+          "end_ms": 91141,
+          "duration_ms": 2940
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "text": "『さかのうえのくも』もNHKでドラマになりました。",
+      "start_ms": 91641,
+      "end_ms": 95324,
+      "duration_ms": 3683,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "『さかのうえのくも』もNHKでドラマになりました。",
+          "start_ms": 91641,
+          "end_ms": 95324,
+          "duration_ms": 3683
         }
       ]
     }

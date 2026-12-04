@@ -2,244 +2,244 @@
   "audio_file": "a2.2-s11-oshougatsu-c02-slow.wav",
   "sample_rate": 44100,
   "pause_ms": 500,
-  "total_duration_ms": 64642,
+  "total_duration_ms": 65073,
   "sentences": [
     {
       "index": 0,
       "text": "おおみそか",
       "start_ms": 0,
-      "end_ms": 1536,
-      "duration_ms": 1536,
+      "end_ms": 1489,
+      "duration_ms": 1489,
       "clauses": [
         {
           "index": 0,
           "text": "おおみそか",
           "start_ms": 0,
-          "end_ms": 1536,
-          "duration_ms": 1536
+          "end_ms": 1489,
+          "duration_ms": 1489
         }
       ]
     },
     {
       "index": 1,
       "text": "いちねんがおわる日は、十二月さんじゅういちにちです。",
-      "start_ms": 2036,
-      "end_ms": 8225,
-      "duration_ms": 6189,
+      "start_ms": 1989,
+      "end_ms": 8155,
+      "duration_ms": 6166,
       "clauses": [
         {
           "index": 0,
           "text": "いちねんがおわる日は、",
-          "start_ms": 2036,
-          "end_ms": 4640,
+          "start_ms": 1989,
+          "end_ms": 4593,
           "duration_ms": 2604
         },
         {
           "index": 1,
           "text": "十二月さんじゅういちにちです。",
-          "start_ms": 4890,
-          "end_ms": 8225,
-          "duration_ms": 3335
+          "start_ms": 4843,
+          "end_ms": 8155,
+          "duration_ms": 3312
         }
       ]
     },
     {
       "index": 2,
       "text": "この日をおおみそかといいます。",
-      "start_ms": 8725,
-      "end_ms": 12014,
-      "duration_ms": 3289,
+      "start_ms": 8655,
+      "end_ms": 11921,
+      "duration_ms": 3266,
       "clauses": [
         {
           "index": 0,
           "text": "この日をおおみそかといいます。",
-          "start_ms": 8725,
-          "end_ms": 12014,
-          "duration_ms": 3289
+          "start_ms": 8655,
+          "end_ms": 11921,
+          "duration_ms": 3266
         }
       ]
     },
     {
       "index": 3,
       "text": "かぞくといちねんのことを話して、「いちねん、ありがとうございました」とおれいを言います。",
-      "start_ms": 12514,
-      "end_ms": 22520,
-      "duration_ms": 10006,
+      "start_ms": 12421,
+      "end_ms": 22370,
+      "duration_ms": 9949,
       "clauses": [
         {
           "index": 0,
           "text": "かぞくといちねんのことを話して、",
-          "start_ms": 12514,
-          "end_ms": 16139,
-          "duration_ms": 3625
+          "start_ms": 12421,
+          "end_ms": 16070,
+          "duration_ms": 3649
         },
         {
           "index": 1,
           "text": "「いちねん、",
-          "start_ms": 16389,
-          "end_ms": 18110,
-          "duration_ms": 1721
+          "start_ms": 16320,
+          "end_ms": 18030,
+          "duration_ms": 1710
         },
         {
           "index": 2,
           "text": "ありがとうございました」とおれいを言います。",
-          "start_ms": 18360,
-          "end_ms": 22520,
-          "duration_ms": 4160
+          "start_ms": 18280,
+          "end_ms": 22370,
+          "duration_ms": 4090
         }
       ]
     },
     {
       "index": 4,
       "text": "よるには、ちかくのてらから大きなおとが聞こえます。",
-      "start_ms": 23020,
-      "end_ms": 29429,
-      "duration_ms": 6409,
+      "start_ms": 22870,
+      "end_ms": 29349,
+      "duration_ms": 6479,
       "clauses": [
         {
           "index": 0,
           "text": "よるには、",
-          "start_ms": 23020,
-          "end_ms": 24718,
-          "duration_ms": 1698
+          "start_ms": 22870,
+          "end_ms": 24545,
+          "duration_ms": 1675
         },
         {
           "index": 1,
           "text": "ちかくのてらから大きなおとが聞こえます。",
-          "start_ms": 24968,
-          "end_ms": 29429,
-          "duration_ms": 4461
+          "start_ms": 24795,
+          "end_ms": 29349,
+          "duration_ms": 4554
         }
       ]
     },
     {
       "index": 5,
       "text": "これをじょやのかねといいます。",
-      "start_ms": 29929,
-      "end_ms": 33009,
-      "duration_ms": 3080,
+      "start_ms": 29849,
+      "end_ms": 32917,
+      "duration_ms": 3068,
       "clauses": [
         {
           "index": 0,
           "text": "これをじょやのかねといいます。",
-          "start_ms": 29929,
-          "end_ms": 33009,
-          "duration_ms": 3080
+          "start_ms": 29849,
+          "end_ms": 32917,
+          "duration_ms": 3068
         }
       ]
     },
     {
       "index": 6,
       "text": "ひとにはわるいこころが百八あるそうです。",
-      "start_ms": 33509,
-      "end_ms": 37959,
-      "duration_ms": 4450,
+      "start_ms": 33417,
+      "end_ms": 37913,
+      "duration_ms": 4496,
       "clauses": [
         {
           "index": 0,
           "text": "ひとにはわるいこころが百八あるそうです。",
-          "start_ms": 33509,
-          "end_ms": 37959,
-          "duration_ms": 4450
+          "start_ms": 33417,
+          "end_ms": 37913,
+          "duration_ms": 4496
         }
       ]
     },
     {
       "index": 7,
       "text": "だから、てらではじょやのかねを百八かいつきます。",
-      "start_ms": 38459,
-      "end_ms": 44775,
-      "duration_ms": 6316,
+      "start_ms": 38413,
+      "end_ms": 44671,
+      "duration_ms": 6258,
       "clauses": [
         {
           "index": 0,
           "text": "だから、",
-          "start_ms": 38459,
-          "end_ms": 39739,
+          "start_ms": 38413,
+          "end_ms": 39693,
           "duration_ms": 1280
         },
         {
           "index": 1,
           "text": "てらではじょやのかねを百八かいつきます。",
-          "start_ms": 39989,
-          "end_ms": 44775,
-          "duration_ms": 4786
+          "start_ms": 39943,
+          "end_ms": 44671,
+          "duration_ms": 4728
         }
       ]
     },
     {
       "index": 8,
-      "text": "そのあとで、わるいこころが終わって、あたらしいいちねんになります。",
-      "start_ms": 45275,
-      "end_ms": 53122,
-      "duration_ms": 7847,
+      "text": "そのあとで、わるいこころがなくなって、あたらしいいちねんになります。",
+      "start_ms": 45171,
+      "end_ms": 53134,
+      "duration_ms": 7963,
       "clauses": [
         {
           "index": 0,
           "text": "そのあとで、",
-          "start_ms": 45275,
-          "end_ms": 47031,
-          "duration_ms": 1756
+          "start_ms": 45171,
+          "end_ms": 46904,
+          "duration_ms": 1733
         },
         {
           "index": 1,
-          "text": "わるいこころが終わって、",
-          "start_ms": 47281,
-          "end_ms": 49827,
-          "duration_ms": 2546
+          "text": "わるいこころがなくなって、",
+          "start_ms": 47154,
+          "end_ms": 49897,
+          "duration_ms": 2743
         },
         {
           "index": 2,
           "text": "あたらしいいちねんになります。",
-          "start_ms": 50077,
-          "end_ms": 53122,
-          "duration_ms": 3045
+          "start_ms": 50147,
+          "end_ms": 53134,
+          "duration_ms": 2987
         }
       ]
     },
     {
       "index": 9,
-      "text": "それから、としこしそばを食べます。",
-      "start_ms": 53622,
-      "end_ms": 58464,
-      "duration_ms": 4842,
+      "text": "おおみそかには、としこしそばも食べます。",
+      "start_ms": 53634,
+      "end_ms": 58918,
+      "duration_ms": 5284,
       "clauses": [
         {
           "index": 0,
-          "text": "それから、",
-          "start_ms": 53622,
-          "end_ms": 55355,
-          "duration_ms": 1733
+          "text": "おおみそかには、",
+          "start_ms": 53634,
+          "end_ms": 55762,
+          "duration_ms": 2128
         },
         {
           "index": 1,
-          "text": "としこしそばを食べます。",
-          "start_ms": 55605,
-          "end_ms": 58464,
-          "duration_ms": 2859
+          "text": "としこしそばも食べます。",
+          "start_ms": 56012,
+          "end_ms": 58918,
+          "duration_ms": 2906
         }
       ]
     },
     {
       "index": 10,
       "text": "そばはながいですから、長く生きられるそうです。",
-      "start_ms": 58964,
-      "end_ms": 64642,
-      "duration_ms": 5678,
+      "start_ms": 59418,
+      "end_ms": 65073,
+      "duration_ms": 5655,
       "clauses": [
         {
           "index": 0,
           "text": "そばはながいですから、",
-          "start_ms": 58964,
-          "end_ms": 61591,
-          "duration_ms": 2627
+          "start_ms": 59418,
+          "end_ms": 62033,
+          "duration_ms": 2615
         },
         {
           "index": 1,
           "text": "長く生きられるそうです。",
-          "start_ms": 61841,
-          "end_ms": 64642,
-          "duration_ms": 2801
+          "start_ms": 62283,
+          "end_ms": 65073,
+          "duration_ms": 2790
         }
       ]
     }
