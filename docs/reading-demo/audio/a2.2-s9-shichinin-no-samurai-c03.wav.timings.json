@@ -2,120 +2,120 @@
   "audio_file": "a2.2-s9-shichinin-no-samurai-c03.wav",
   "sample_rate": 44100,
   "pause_ms": 500,
-  "total_duration_ms": 28484,
+  "total_duration_ms": 28518,
   "sentences": [
     {
       "index": 0,
       "text": "撮影",
       "start_ms": 0,
-      "end_ms": 1483,
-      "duration_ms": 1483,
+      "end_ms": 1448,
+      "duration_ms": 1448,
       "clauses": [
         {
           "index": 0,
           "text": "撮影",
           "start_ms": 0,
-          "end_ms": 1483,
-          "duration_ms": 1483
+          "end_ms": 1448,
+          "duration_ms": 1448
         }
       ]
     },
     {
       "index": 1,
       "text": "このえいがを作るとき、たくさんのじかんとお金がかかりました。",
-      "start_ms": 1983,
-      "end_ms": 8264,
-      "duration_ms": 6281,
+      "start_ms": 1948,
+      "end_ms": 8171,
+      "duration_ms": 6223,
       "clauses": [
         {
           "index": 0,
           "text": "このえいがを作るとき、",
-          "start_ms": 1983,
-          "end_ms": 4476,
+          "start_ms": 1948,
+          "end_ms": 4441,
           "duration_ms": 2493
         },
         {
           "index": 1,
           "text": "たくさんのじかんとお金がかかりました。",
-          "start_ms": 4726,
-          "end_ms": 8264,
-          "duration_ms": 3538
+          "start_ms": 4691,
+          "end_ms": 8171,
+          "duration_ms": 3480
         }
       ]
     },
     {
       "index": 2,
       "text": "お金は、ふつうのえいがのななばいでした。",
-      "start_ms": 8764,
-      "end_ms": 13118,
-      "duration_ms": 4354,
+      "start_ms": 8671,
+      "end_ms": 13142,
+      "duration_ms": 4471,
       "clauses": [
         {
           "index": 0,
           "text": "お金は、",
-          "start_ms": 8764,
-          "end_ms": 10085,
+          "start_ms": 8671,
+          "end_ms": 9992,
           "duration_ms": 1321
         },
         {
           "index": 1,
           "text": "ふつうのえいがのななばいでした。",
-          "start_ms": 10335,
-          "end_ms": 13118,
-          "duration_ms": 2783
+          "start_ms": 10242,
+          "end_ms": 13142,
+          "duration_ms": 2900
         }
       ]
     },
     {
       "index": 3,
-      "text": "天気がわるい日が多くて、九十日で撮るよていでしたが、いちねんぐらいかかりました。",
-      "start_ms": 13618,
-      "end_ms": 22399,
-      "duration_ms": 8781,
+      "text": "九十日で撮るよていでしたが、天気がわるい日が多くて、いちねんぐらいかかりました。",
+      "start_ms": 13642,
+      "end_ms": 22503,
+      "duration_ms": 8861,
       "clauses": [
         {
           "index": 0,
-          "text": "天気がわるい日が多くて、",
-          "start_ms": 13618,
-          "end_ms": 16274,
-          "duration_ms": 2656
+          "text": "九十日で撮るよていでしたが、",
+          "start_ms": 13642,
+          "end_ms": 16692,
+          "duration_ms": 3050
         },
         {
           "index": 1,
-          "text": "九十日で撮るよていでしたが、",
-          "start_ms": 16524,
-          "end_ms": 19505,
-          "duration_ms": 2981
+          "text": "天気がわるい日が多くて、",
+          "start_ms": 16942,
+          "end_ms": 19586,
+          "duration_ms": 2644
         },
         {
           "index": 2,
           "text": "いちねんぐらいかかりました。",
-          "start_ms": 19755,
-          "end_ms": 22399,
-          "duration_ms": 2644
+          "start_ms": 19836,
+          "end_ms": 22503,
+          "duration_ms": 2667
         }
       ]
     },
     {
       "index": 4,
       "text": "雨の中の戦いは、寒い二月に撮りました。",
-      "start_ms": 22899,
-      "end_ms": 28484,
-      "duration_ms": 5585,
+      "start_ms": 23003,
+      "end_ms": 28518,
+      "duration_ms": 5515,
       "clauses": [
         {
           "index": 0,
           "text": "雨の中の戦いは、",
-          "start_ms": 22899,
-          "end_ms": 25369,
-          "duration_ms": 2470
+          "start_ms": 23003,
+          "end_ms": 25496,
+          "duration_ms": 2493
         },
         {
           "index": 1,
           "text": "寒い二月に撮りました。",
-          "start_ms": 25619,
-          "end_ms": 28484,
-          "duration_ms": 2865
+          "start_ms": 25746,
+          "end_ms": 28518,
+          "duration_ms": 2772
         }
       ]
     }

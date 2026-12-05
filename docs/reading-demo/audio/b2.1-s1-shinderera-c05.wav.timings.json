@@ -2,7 +2,7 @@
   "audio_file": "b2.1-s1-shinderera-c05.wav",
   "sample_rate": 44100,
   "pause_ms": 500,
-  "total_duration_ms": 374225,
+  "total_duration_ms": 374147,
   "sentences": [
     {
       "index": 0,
@@ -22,10 +22,10 @@
     },
     {
       "index": 1,
-      "text": "翌朝、おうじは父親の處にいて、「この金のうわぐつに合う足の人以外は、妻にはしません。」",
+      "text": "翌朝、おうじは父親の所で、「この金のうわぐつに合う足の人以外は、妻にはしません。」",
       "start_ms": 2233,
-      "end_ms": 12700,
-      "duration_ms": 10467,
+      "end_ms": 12503,
+      "duration_ms": 10270,
       "clauses": [
         {
           "index": 0,
@@ -36,55 +36,55 @@
         },
         {
           "index": 1,
-          "text": "おうじは父親の處にいて、",
+          "text": "おうじは父親の所で、",
           "start_ms": 3902,
-          "end_ms": 6819,
-          "duration_ms": 2917
+          "end_ms": 6703,
+          "duration_ms": 2801
         },
         {
           "index": 2,
           "text": "「この金のうわぐつに合う足の人以外は、",
-          "start_ms": 7069,
-          "end_ms": 10543,
-          "duration_ms": 3474
+          "start_ms": 6953,
+          "end_ms": 10381,
+          "duration_ms": 3428
         },
         {
           "index": 3,
           "text": "妻にはしません。」",
-          "start_ms": 10793,
-          "end_ms": 12700,
-          "duration_ms": 1907
+          "start_ms": 10631,
+          "end_ms": 12503,
+          "duration_ms": 1872
         }
       ]
     },
     {
       "index": 2,
       "text": "と言いました。",
-      "start_ms": 13200,
-      "end_ms": 14747,
-      "duration_ms": 1547,
+      "start_ms": 13003,
+      "end_ms": 14422,
+      "duration_ms": 1419,
       "clauses": [
         {
           "index": 0,
           "text": "と言いました。",
-          "start_ms": 13200,
-          "end_ms": 14747,
-          "duration_ms": 1547
+          "start_ms": 13003,
+          "end_ms": 14422,
+          "duration_ms": 1419
         }
       ]
     },
     {
       "index": 3,
       "text": "二人のままむすめは喜びました。",
-      "start_ms": 15247,
-      "end_ms": 18466,
+      "start_ms": 14922,
+      "end_ms": 18141,
       "duration_ms": 3219,
       "clauses": [
         {
           "index": 0,
           "text": "二人のままむすめは喜びました。",
-          "start_ms": 15247,
-          "end_ms": 18466,
+          "start_ms": 14922,
+          "end_ms": 18141,
           "duration_ms": 3219
         }
       ]
@@ -92,100 +92,100 @@
     {
       "index": 4,
       "text": "可愛い足をしていたからです。",
-      "start_ms": 18966,
-      "end_ms": 21512,
-      "duration_ms": 2546,
+      "start_ms": 18641,
+      "end_ms": 21198,
+      "duration_ms": 2557,
       "clauses": [
         {
           "index": 0,
           "text": "可愛い足をしていたからです。",
-          "start_ms": 18966,
-          "end_ms": 21512,
-          "duration_ms": 2546
+          "start_ms": 18641,
+          "end_ms": 21198,
+          "duration_ms": 2557
         }
       ]
     },
     {
       "index": 5,
       "text": "上の娘が靴を持って部屋に入り、履いてみようとしました。",
-      "start_ms": 22012,
-      "end_ms": 27597,
-      "duration_ms": 5585,
+      "start_ms": 21698,
+      "end_ms": 27342,
+      "duration_ms": 5644,
       "clauses": [
         {
           "index": 0,
           "text": "上の娘が靴を持って部屋に入り、",
-          "start_ms": 22012,
-          "end_ms": 25103,
-          "duration_ms": 3091
+          "start_ms": 21698,
+          "end_ms": 24871,
+          "duration_ms": 3173
         },
         {
           "index": 1,
           "text": "履いてみようとしました。",
-          "start_ms": 25353,
-          "end_ms": 27597,
-          "duration_ms": 2244
+          "start_ms": 25121,
+          "end_ms": 27342,
+          "duration_ms": 2221
         }
       ]
     },
     {
       "index": 6,
       "text": "でも、親指を入れることができませんでした。",
-      "start_ms": 28097,
-      "end_ms": 32463,
-      "duration_ms": 4366,
+      "start_ms": 27842,
+      "end_ms": 32220,
+      "duration_ms": 4378,
       "clauses": [
         {
           "index": 0,
           "text": "でも、",
-          "start_ms": 28097,
-          "end_ms": 28994,
+          "start_ms": 27842,
+          "end_ms": 28739,
           "duration_ms": 897
         },
         {
           "index": 1,
           "text": "親指を入れることができませんでした。",
-          "start_ms": 29244,
-          "end_ms": 32463,
-          "duration_ms": 3219
+          "start_ms": 28989,
+          "end_ms": 32220,
+          "duration_ms": 3231
         }
       ]
     },
     {
       "index": 7,
       "text": "靴が小さすぎたからです。",
-      "start_ms": 32963,
-      "end_ms": 35485,
-      "duration_ms": 2522,
+      "start_ms": 32720,
+      "end_ms": 35254,
+      "duration_ms": 2534,
       "clauses": [
         {
           "index": 0,
           "text": "靴が小さすぎたからです。",
-          "start_ms": 32963,
-          "end_ms": 35485,
-          "duration_ms": 2522
+          "start_ms": 32720,
+          "end_ms": 35254,
+          "duration_ms": 2534
         }
       ]
     },
     {
       "index": 8,
       "text": "母親は小刀を渡して、「親指を切りなさい。",
-      "start_ms": 35985,
-      "end_ms": 41175,
-      "duration_ms": 5190,
+      "start_ms": 35754,
+      "end_ms": 40933,
+      "duration_ms": 5179,
       "clauses": [
         {
           "index": 0,
           "text": "母親は小刀を渡して、",
-          "start_ms": 35985,
-          "end_ms": 38716,
-          "duration_ms": 2731
+          "start_ms": 35754,
+          "end_ms": 38474,
+          "duration_ms": 2720
         },
         {
           "index": 1,
           "text": "「親指を切りなさい。",
-          "start_ms": 38966,
-          "end_ms": 41175,
+          "start_ms": 38724,
+          "end_ms": 40933,
           "duration_ms": 2209
         }
       ]
@@ -193,690 +193,690 @@
     {
       "index": 9,
       "text": "お后になったら、もう歩かなくてもいいんだから。」",
-      "start_ms": 41675,
-      "end_ms": 46459,
-      "duration_ms": 4784,
+      "start_ms": 41433,
+      "end_ms": 46322,
+      "duration_ms": 4889,
       "clauses": [
         {
           "index": 0,
           "text": "お后になったら、",
-          "start_ms": 41675,
-          "end_ms": 43652,
-          "duration_ms": 1977
+          "start_ms": 41433,
+          "end_ms": 43468,
+          "duration_ms": 2035
         },
         {
           "index": 1,
           "text": "もう歩かなくてもいいんだから。」",
-          "start_ms": 43902,
-          "end_ms": 46459,
-          "duration_ms": 2557
+          "start_ms": 43718,
+          "end_ms": 46322,
+          "duration_ms": 2604
         }
       ]
     },
     {
       "index": 10,
       "text": "と言いました。",
-      "start_ms": 46959,
-      "end_ms": 48483,
-      "duration_ms": 1524,
+      "start_ms": 46822,
+      "end_ms": 48311,
+      "duration_ms": 1489,
       "clauses": [
         {
           "index": 0,
           "text": "と言いました。",
-          "start_ms": 46959,
-          "end_ms": 48483,
-          "duration_ms": 1524
+          "start_ms": 46822,
+          "end_ms": 48311,
+          "duration_ms": 1489
         }
       ]
     },
     {
       "index": 11,
       "text": "娘は親指を切り落として、足を無理に靴に入れました。",
-      "start_ms": 48983,
-      "end_ms": 54882,
+      "start_ms": 48811,
+      "end_ms": 54710,
       "duration_ms": 5899,
       "clauses": [
         {
           "index": 0,
           "text": "娘は親指を切り落として、",
-          "start_ms": 48983,
-          "end_ms": 52063,
+          "start_ms": 48811,
+          "end_ms": 51891,
           "duration_ms": 3080
         },
         {
           "index": 1,
           "text": "足を無理に靴に入れました。",
-          "start_ms": 52313,
-          "end_ms": 54882,
+          "start_ms": 52141,
+          "end_ms": 54710,
           "duration_ms": 2569
         }
       ]
     },
     {
       "index": 12,
-      "text": "痛いのをこらえて、おうじの處にいて見せました。",
-      "start_ms": 55382,
-      "end_ms": 60258,
-      "duration_ms": 4876,
+      "text": "痛いのをこらえて、おうじの所に行って見せました。",
+      "start_ms": 55210,
+      "end_ms": 60157,
+      "duration_ms": 4947,
       "clauses": [
         {
           "index": 0,
           "text": "痛いのをこらえて、",
-          "start_ms": 55382,
-          "end_ms": 57277,
-          "duration_ms": 1895
+          "start_ms": 55210,
+          "end_ms": 57094,
+          "duration_ms": 1884
         },
         {
           "index": 1,
-          "text": "おうじの處にいて見せました。",
-          "start_ms": 57527,
-          "end_ms": 60258,
-          "duration_ms": 2731
+          "text": "おうじの所に行って見せました。",
+          "start_ms": 57344,
+          "end_ms": 60157,
+          "duration_ms": 2813
         }
       ]
     },
     {
       "index": 13,
       "text": "おうじは娘をはなよめにして、馬に乗せて一緒に走りました。",
-      "start_ms": 60758,
-      "end_ms": 67191,
-      "duration_ms": 6433,
+      "start_ms": 60657,
+      "end_ms": 67102,
+      "duration_ms": 6445,
       "clauses": [
         {
           "index": 0,
           "text": "おうじは娘をはなよめにして、",
-          "start_ms": 60758,
-          "end_ms": 63664,
-          "duration_ms": 2906
+          "start_ms": 60657,
+          "end_ms": 63528,
+          "duration_ms": 2871
         },
         {
           "index": 1,
           "text": "馬に乗せて一緒に走りました。",
-          "start_ms": 63914,
-          "end_ms": 67191,
-          "duration_ms": 3277
+          "start_ms": 63778,
+          "end_ms": 67102,
+          "duration_ms": 3324
         }
       ]
     },
     {
       "index": 14,
-      "text": "でも、墓の處を通ると、はしばみの木の上に二羽のはとが止まって叫びました。",
-      "start_ms": 67691,
-      "end_ms": 75759,
-      "duration_ms": 8068,
+      "text": "でも、墓の所を通ると、はしばみの木の上に二羽のはとが止まって叫びました。",
+      "start_ms": 67602,
+      "end_ms": 75809,
+      "duration_ms": 8207,
       "clauses": [
         {
           "index": 0,
           "text": "でも、",
-          "start_ms": 67691,
-          "end_ms": 68600,
-          "duration_ms": 909
+          "start_ms": 67602,
+          "end_ms": 68499,
+          "duration_ms": 897
         },
         {
           "index": 1,
-          "text": "墓の處を通ると、",
-          "start_ms": 68850,
-          "end_ms": 71152,
-          "duration_ms": 2302
+          "text": "墓の所を通ると、",
+          "start_ms": 68749,
+          "end_ms": 70970,
+          "duration_ms": 2221
         },
         {
           "index": 2,
           "text": "はしばみの木の上に二羽のはとが止まって叫びました。",
-          "start_ms": 71402,
-          "end_ms": 75759,
-          "duration_ms": 4357
+          "start_ms": 71220,
+          "end_ms": 75809,
+          "duration_ms": 4589
         }
       ]
     },
     {
       "index": 15,
       "text": "「振り向いて覗いてごらん。",
-      "start_ms": 76259,
-      "end_ms": 78572,
-      "duration_ms": 2313,
+      "start_ms": 76309,
+      "end_ms": 78599,
+      "duration_ms": 2290,
       "clauses": [
         {
           "index": 0,
           "text": "「振り向いて覗いてごらん。",
-          "start_ms": 76259,
-          "end_ms": 78572,
-          "duration_ms": 2313
+          "start_ms": 76309,
+          "end_ms": 78599,
+          "duration_ms": 2290
         }
       ]
     },
     {
       "index": 16,
       "text": "靴の中に血があるよ。",
-      "start_ms": 79072,
-      "end_ms": 81246,
-      "duration_ms": 2174,
+      "start_ms": 79099,
+      "end_ms": 81296,
+      "duration_ms": 2197,
       "clauses": [
         {
           "index": 0,
           "text": "靴の中に血があるよ。",
-          "start_ms": 79072,
-          "end_ms": 81246,
-          "duration_ms": 2174
+          "start_ms": 79099,
+          "end_ms": 81296,
+          "duration_ms": 2197
         }
       ]
     },
     {
       "index": 17,
       "text": "その娘には靴が小さすぎる。",
-      "start_ms": 81746,
-      "end_ms": 84895,
-      "duration_ms": 3149,
+      "start_ms": 81796,
+      "end_ms": 84864,
+      "duration_ms": 3068,
       "clauses": [
         {
           "index": 0,
           "text": "その娘には靴が小さすぎる。",
-          "start_ms": 81746,
-          "end_ms": 84895,
-          "duration_ms": 3149
+          "start_ms": 81796,
+          "end_ms": 84864,
+          "duration_ms": 3068
         }
       ]
     },
     {
       "index": 18,
       "text": "本当のはなよめはあなたを待っているよ。」",
-      "start_ms": 85395,
-      "end_ms": 88951,
-      "duration_ms": 3556,
+      "start_ms": 85364,
+      "end_ms": 88931,
+      "duration_ms": 3567,
       "clauses": [
         {
           "index": 0,
           "text": "本当のはなよめはあなたを待っているよ。」",
-          "start_ms": 85395,
-          "end_ms": 88951,
-          "duration_ms": 3556
+          "start_ms": 85364,
+          "end_ms": 88931,
+          "duration_ms": 3567
         }
       ]
     },
     {
       "index": 19,
       "text": "おうじは娘の足を見ると、血が滴り落ちているのが分かりました。",
-      "start_ms": 89451,
-      "end_ms": 95559,
-      "duration_ms": 6108,
+      "start_ms": 89431,
+      "end_ms": 95678,
+      "duration_ms": 6247,
       "clauses": [
         {
           "index": 0,
           "text": "おうじは娘の足を見ると、",
-          "start_ms": 89451,
-          "end_ms": 92136,
-          "duration_ms": 2685
+          "start_ms": 89431,
+          "end_ms": 92186,
+          "duration_ms": 2755
         },
         {
           "index": 1,
           "text": "血が滴り落ちているのが分かりました。",
-          "start_ms": 92386,
-          "end_ms": 95559,
-          "duration_ms": 3173
+          "start_ms": 92436,
+          "end_ms": 95678,
+          "duration_ms": 3242
         }
       ]
     },
     {
       "index": 20,
       "text": "おうじは馬を回して、にせのはなよめを家に連れ戻しました。",
-      "start_ms": 96059,
-      "end_ms": 102178,
-      "duration_ms": 6119,
+      "start_ms": 96178,
+      "end_ms": 102332,
+      "duration_ms": 6154,
       "clauses": [
         {
           "index": 0,
           "text": "おうじは馬を回して、",
-          "start_ms": 96059,
-          "end_ms": 98477,
-          "duration_ms": 2418
+          "start_ms": 96178,
+          "end_ms": 98654,
+          "duration_ms": 2476
         },
         {
           "index": 1,
           "text": "にせのはなよめを家に連れ戻しました。",
-          "start_ms": 98727,
-          "end_ms": 102178,
-          "duration_ms": 3451
+          "start_ms": 98904,
+          "end_ms": 102332,
+          "duration_ms": 3428
         }
       ]
     },
     {
       "index": 21,
       "text": "「この人は当人じゃありません。",
-      "start_ms": 102678,
-      "end_ms": 105479,
-      "duration_ms": 2801,
+      "start_ms": 102832,
+      "end_ms": 105621,
+      "duration_ms": 2789,
       "clauses": [
         {
           "index": 0,
           "text": "「この人は当人じゃありません。",
-          "start_ms": 102678,
-          "end_ms": 105479,
-          "duration_ms": 2801
+          "start_ms": 102832,
+          "end_ms": 105621,
+          "duration_ms": 2789
         }
       ]
     },
     {
       "index": 22,
       "text": "もう一人の妹に靴を履かせてください。」",
-      "start_ms": 105979,
-      "end_ms": 109639,
-      "duration_ms": 3660,
+      "start_ms": 106121,
+      "end_ms": 109712,
+      "duration_ms": 3591,
       "clauses": [
         {
           "index": 0,
           "text": "もう一人の妹に靴を履かせてください。」",
-          "start_ms": 105979,
-          "end_ms": 109639,
-          "duration_ms": 3660
+          "start_ms": 106121,
+          "end_ms": 109712,
+          "duration_ms": 3591
         }
       ]
     },
     {
       "index": 23,
       "text": "と言いました。",
-      "start_ms": 110139,
-      "end_ms": 111686,
-      "duration_ms": 1547,
+      "start_ms": 110212,
+      "end_ms": 111782,
+      "duration_ms": 1570,
       "clauses": [
         {
           "index": 0,
           "text": "と言いました。",
-          "start_ms": 110139,
-          "end_ms": 111686,
-          "duration_ms": 1547
+          "start_ms": 110212,
+          "end_ms": 111782,
+          "duration_ms": 1570
         }
       ]
     },
     {
       "index": 24,
       "text": "妹が部屋に入り、靴に無事に親指を入れました。",
-      "start_ms": 112186,
-      "end_ms": 117353,
+      "start_ms": 112282,
+      "end_ms": 117449,
       "duration_ms": 5167,
       "clauses": [
         {
           "index": 0,
           "text": "妹が部屋に入り、",
-          "start_ms": 112186,
-          "end_ms": 114244,
-          "duration_ms": 2058
+          "start_ms": 112282,
+          "end_ms": 114305,
+          "duration_ms": 2023
         },
         {
           "index": 1,
           "text": "靴に無事に親指を入れました。",
-          "start_ms": 114494,
-          "end_ms": 117353,
-          "duration_ms": 2859
+          "start_ms": 114555,
+          "end_ms": 117449,
+          "duration_ms": 2894
         }
       ]
     },
     {
       "index": 25,
       "text": "でも、かかとが大きすぎました。",
-      "start_ms": 117853,
-      "end_ms": 121371,
-      "duration_ms": 3518,
+      "start_ms": 117949,
+      "end_ms": 121409,
+      "duration_ms": 3460,
       "clauses": [
         {
           "index": 0,
           "text": "でも、",
-          "start_ms": 117853,
-          "end_ms": 118773,
-          "duration_ms": 920
+          "start_ms": 117949,
+          "end_ms": 118834,
+          "duration_ms": 885
         },
         {
           "index": 1,
           "text": "かかとが大きすぎました。",
-          "start_ms": 119023,
-          "end_ms": 121371,
-          "duration_ms": 2348
+          "start_ms": 119084,
+          "end_ms": 121409,
+          "duration_ms": 2325
         }
       ]
     },
     {
       "index": 26,
       "text": "母親は小刀を渡して、「かかとを少し切りなさい。",
-      "start_ms": 121871,
-      "end_ms": 127328,
-      "duration_ms": 5457,
+      "start_ms": 121909,
+      "end_ms": 127320,
+      "duration_ms": 5411,
       "clauses": [
         {
           "index": 0,
           "text": "母親は小刀を渡して、",
-          "start_ms": 121871,
-          "end_ms": 124579,
-          "duration_ms": 2708
+          "start_ms": 121909,
+          "end_ms": 124629,
+          "duration_ms": 2720
         },
         {
           "index": 1,
           "text": "「かかとを少し切りなさい。",
-          "start_ms": 124829,
-          "end_ms": 127328,
-          "duration_ms": 2499
+          "start_ms": 124879,
+          "end_ms": 127320,
+          "duration_ms": 2441
         }
       ]
     },
     {
       "index": 27,
-      "text": "お后になったら、もう歩かなくてもいいんだだから。」",
-      "start_ms": 127828,
-      "end_ms": 132798,
-      "duration_ms": 4970,
+      "text": "お后になったら、もう歩かなくてもいいんだから。」",
+      "start_ms": 127820,
+      "end_ms": 132685,
+      "duration_ms": 4865,
       "clauses": [
         {
           "index": 0,
           "text": "お后になったら、",
-          "start_ms": 127828,
-          "end_ms": 129793,
-          "duration_ms": 1965
+          "start_ms": 127820,
+          "end_ms": 129808,
+          "duration_ms": 1988
         },
         {
           "index": 1,
-          "text": "もう歩かなくてもいいんだだから。」",
-          "start_ms": 130043,
-          "end_ms": 132798,
-          "duration_ms": 2755
+          "text": "もう歩かなくてもいいんだから。」",
+          "start_ms": 130058,
+          "end_ms": 132685,
+          "duration_ms": 2627
         }
       ]
     },
     {
       "index": 28,
       "text": "と言いました。",
-      "start_ms": 133298,
-      "end_ms": 134845,
-      "duration_ms": 1547,
+      "start_ms": 133185,
+      "end_ms": 134709,
+      "duration_ms": 1524,
       "clauses": [
         {
           "index": 0,
           "text": "と言いました。",
-          "start_ms": 133298,
-          "end_ms": 134845,
-          "duration_ms": 1547
+          "start_ms": 133185,
+          "end_ms": 134709,
+          "duration_ms": 1524
         }
       ]
     },
     {
       "index": 29,
       "text": "娘はかかとを少し切り落として、足を無理に靴に入れました。",
-      "start_ms": 135345,
-      "end_ms": 141558,
-      "duration_ms": 6213,
+      "start_ms": 135209,
+      "end_ms": 141456,
+      "duration_ms": 6247,
       "clauses": [
         {
           "index": 0,
           "text": "娘はかかとを少し切り落として、",
-          "start_ms": 135345,
-          "end_ms": 138669,
-          "duration_ms": 3324
+          "start_ms": 135209,
+          "end_ms": 138556,
+          "duration_ms": 3347
         },
         {
           "index": 1,
           "text": "足を無理に靴に入れました。",
-          "start_ms": 138919,
-          "end_ms": 141558,
-          "duration_ms": 2639
+          "start_ms": 138806,
+          "end_ms": 141456,
+          "duration_ms": 2650
         }
       ]
     },
     {
       "index": 30,
-      "text": "痛いのをこらえて、おうじの處にいて見せました。",
-      "start_ms": 142058,
-      "end_ms": 146900,
-      "duration_ms": 4842,
+      "text": "痛いのをこらえて、おうじの所に行って見せました。",
+      "start_ms": 141956,
+      "end_ms": 146833,
+      "duration_ms": 4877,
       "clauses": [
         {
           "index": 0,
           "text": "痛いのをこらえて、",
-          "start_ms": 142058,
-          "end_ms": 143930,
+          "start_ms": 141956,
+          "end_ms": 143828,
           "duration_ms": 1872
         },
         {
           "index": 1,
-          "text": "おうじの處にいて見せました。",
-          "start_ms": 144180,
-          "end_ms": 146900,
-          "duration_ms": 2720
+          "text": "おうじの所に行って見せました。",
+          "start_ms": 144078,
+          "end_ms": 146833,
+          "duration_ms": 2755
         }
       ]
     },
     {
       "index": 31,
       "text": "おうじは娘をはなよめにして、馬に乗せて一緒に走りました。",
-      "start_ms": 147400,
-      "end_ms": 153821,
-      "duration_ms": 6421,
+      "start_ms": 147333,
+      "end_ms": 153684,
+      "duration_ms": 6351,
       "clauses": [
         {
           "index": 0,
           "text": "おうじは娘をはなよめにして、",
-          "start_ms": 147400,
-          "end_ms": 150306,
-          "duration_ms": 2906
+          "start_ms": 147333,
+          "end_ms": 150134,
+          "duration_ms": 2801
         },
         {
           "index": 1,
           "text": "馬に乗せて一緒に走りました。",
-          "start_ms": 150556,
-          "end_ms": 153821,
-          "duration_ms": 3265
+          "start_ms": 150384,
+          "end_ms": 153684,
+          "duration_ms": 3300
         }
       ]
     },
     {
       "index": 32,
       "text": "でも、はしばみの木のそばを通ると、木の上に二羽のはとが止まって叫びました。",
-      "start_ms": 154321,
-      "end_ms": 162272,
-      "duration_ms": 7951,
+      "start_ms": 154184,
+      "end_ms": 162193,
+      "duration_ms": 8009,
       "clauses": [
         {
           "index": 0,
           "text": "でも、",
-          "start_ms": 154321,
-          "end_ms": 155230,
-          "duration_ms": 909
+          "start_ms": 154184,
+          "end_ms": 155081,
+          "duration_ms": 897
         },
         {
           "index": 1,
           "text": "はしばみの木のそばを通ると、",
-          "start_ms": 155480,
-          "end_ms": 158304,
-          "duration_ms": 2824
+          "start_ms": 155331,
+          "end_ms": 158132,
+          "duration_ms": 2801
         },
         {
           "index": 2,
           "text": "木の上に二羽のはとが止まって叫びました。",
-          "start_ms": 158554,
-          "end_ms": 162272,
-          "duration_ms": 3718
+          "start_ms": 158382,
+          "end_ms": 162193,
+          "duration_ms": 3811
         }
       ]
     },
     {
       "index": 33,
       "text": "「振り向いて覗いてごらん。",
-      "start_ms": 162772,
-      "end_ms": 165132,
-      "duration_ms": 2360,
+      "start_ms": 162693,
+      "end_ms": 164937,
+      "duration_ms": 2244,
       "clauses": [
         {
           "index": 0,
           "text": "「振り向いて覗いてごらん。",
-          "start_ms": 162772,
-          "end_ms": 165132,
-          "duration_ms": 2360
+          "start_ms": 162693,
+          "end_ms": 164937,
+          "duration_ms": 2244
         }
       ]
     },
     {
       "index": 34,
       "text": "靴の中に血があるよ。",
-      "start_ms": 165632,
-      "end_ms": 167829,
-      "duration_ms": 2197,
+      "start_ms": 165437,
+      "end_ms": 167658,
+      "duration_ms": 2221,
       "clauses": [
         {
           "index": 0,
           "text": "靴の中に血があるよ。",
-          "start_ms": 165632,
-          "end_ms": 167829,
-          "duration_ms": 2197
+          "start_ms": 165437,
+          "end_ms": 167658,
+          "duration_ms": 2221
         }
       ]
     },
     {
       "index": 35,
       "text": "その娘には靴が小さすぎる。",
-      "start_ms": 168329,
-      "end_ms": 171467,
-      "duration_ms": 3138,
+      "start_ms": 168158,
+      "end_ms": 171273,
+      "duration_ms": 3115,
       "clauses": [
         {
           "index": 0,
           "text": "その娘には靴が小さすぎる。",
-          "start_ms": 168329,
-          "end_ms": 171467,
-          "duration_ms": 3138
+          "start_ms": 168158,
+          "end_ms": 171273,
+          "duration_ms": 3115
         }
       ]
     },
     {
       "index": 36,
       "text": "本当のはなよめはあなたを待っているよ。」",
-      "start_ms": 171967,
-      "end_ms": 175604,
-      "duration_ms": 3637,
+      "start_ms": 171773,
+      "end_ms": 175364,
+      "duration_ms": 3591,
       "clauses": [
         {
           "index": 0,
           "text": "本当のはなよめはあなたを待っているよ。」",
-          "start_ms": 171967,
-          "end_ms": 175604,
-          "duration_ms": 3637
+          "start_ms": 171773,
+          "end_ms": 175364,
+          "duration_ms": 3591
         }
       ]
     },
     {
       "index": 37,
       "text": "おうじが娘の足を見下ろすと、血が靴から流れていて、白い靴下が真っ赤に染まっているのが分かりました。",
-      "start_ms": 176104,
-      "end_ms": 186157,
-      "duration_ms": 10053,
+      "start_ms": 175864,
+      "end_ms": 186056,
+      "duration_ms": 10192,
       "clauses": [
         {
           "index": 0,
           "text": "おうじが娘の足を見下ろすと、",
-          "start_ms": 176104,
-          "end_ms": 178975,
-          "duration_ms": 2871
+          "start_ms": 175864,
+          "end_ms": 178770,
+          "duration_ms": 2906
         },
         {
           "index": 1,
           "text": "血が靴から流れていて、",
-          "start_ms": 179225,
-          "end_ms": 181585,
-          "duration_ms": 2360
+          "start_ms": 179020,
+          "end_ms": 181391,
+          "duration_ms": 2371
         },
         {
           "index": 2,
           "text": "白い靴下が真っ赤に染まっているのが分かりました。",
-          "start_ms": 181835,
-          "end_ms": 186157,
-          "duration_ms": 4322
+          "start_ms": 181641,
+          "end_ms": 186056,
+          "duration_ms": 4415
         }
       ]
     },
     {
       "index": 38,
       "text": "おうじは馬を回して、にせのはなよめを家に連れ戻しました。",
-      "start_ms": 186657,
-      "end_ms": 192764,
-      "duration_ms": 6107,
+      "start_ms": 186556,
+      "end_ms": 192629,
+      "duration_ms": 6073,
       "clauses": [
         {
           "index": 0,
           "text": "おうじは馬を回して、",
-          "start_ms": 186657,
-          "end_ms": 189098,
-          "duration_ms": 2441
+          "start_ms": 186556,
+          "end_ms": 188974,
+          "duration_ms": 2418
         },
         {
           "index": 1,
           "text": "にせのはなよめを家に連れ戻しました。",
-          "start_ms": 189348,
-          "end_ms": 192764,
-          "duration_ms": 3416
+          "start_ms": 189224,
+          "end_ms": 192629,
+          "duration_ms": 3405
         }
       ]
     },
     {
       "index": 39,
       "text": "「この人も当人じゃありません。",
-      "start_ms": 193264,
-      "end_ms": 195937,
-      "duration_ms": 2673,
+      "start_ms": 193129,
+      "end_ms": 195837,
+      "duration_ms": 2708,
       "clauses": [
         {
           "index": 0,
           "text": "「この人も当人じゃありません。",
-          "start_ms": 193264,
-          "end_ms": 195937,
-          "duration_ms": 2673
+          "start_ms": 193129,
+          "end_ms": 195837,
+          "duration_ms": 2708
         }
       ]
     },
     {
       "index": 40,
       "text": "もう他に娘はいないのですか？」",
-      "start_ms": 196437,
-      "end_ms": 199285,
-      "duration_ms": 2848,
+      "start_ms": 196337,
+      "end_ms": 199208,
+      "duration_ms": 2871,
       "clauses": [
         {
           "index": 0,
           "text": "もう他に娘はいないのですか？」",
-          "start_ms": 196437,
-          "end_ms": 199285,
-          "duration_ms": 2848
+          "start_ms": 196337,
+          "end_ms": 199208,
+          "duration_ms": 2871
         }
       ]
     },
     {
       "index": 41,
       "text": "と言いました。",
-      "start_ms": 199785,
-      "end_ms": 201332,
-      "duration_ms": 1547,
+      "start_ms": 199708,
+      "end_ms": 201267,
+      "duration_ms": 1559,
       "clauses": [
         {
           "index": 0,
           "text": "と言いました。",
-          "start_ms": 199785,
-          "end_ms": 201332,
-          "duration_ms": 1547
+          "start_ms": 199708,
+          "end_ms": 201267,
+          "duration_ms": 1559
         }
       ]
     },
     {
       "index": 42,
       "text": "「はい、いません。",
-      "start_ms": 201832,
-      "end_ms": 204318,
+      "start_ms": 201767,
+      "end_ms": 204253,
       "duration_ms": 2486,
       "clauses": [
         {
           "index": 0,
           "text": "「はい、",
-          "start_ms": 201832,
-          "end_ms": 202416,
+          "start_ms": 201767,
+          "end_ms": 202351,
           "duration_ms": 584
         },
         {
           "index": 1,
           "text": "いません。",
-          "start_ms": 202666,
-          "end_ms": 204318,
+          "start_ms": 202601,
+          "end_ms": 204253,
           "duration_ms": 1652
         }
       ]
@@ -884,662 +884,662 @@
     {
       "index": 43,
       "text": "まだ亡くなった妻が残していった、少し風変わりな台所女中はいますが、はなよめとはとんでもございません。」",
-      "start_ms": 204818,
-      "end_ms": 215231,
-      "duration_ms": 10413,
+      "start_ms": 204753,
+      "end_ms": 215200,
+      "duration_ms": 10447,
       "clauses": [
         {
           "index": 0,
           "text": "まだ亡くなった妻が残していった、",
-          "start_ms": 204818,
-          "end_ms": 207816,
-          "duration_ms": 2998
+          "start_ms": 204753,
+          "end_ms": 207786,
+          "duration_ms": 3033
         },
         {
           "index": 1,
           "text": "少し風変わりな台所女中はいますが、",
-          "start_ms": 208066,
-          "end_ms": 211866,
-          "duration_ms": 3800
+          "start_ms": 208036,
+          "end_ms": 211847,
+          "duration_ms": 3811
         },
         {
           "index": 2,
           "text": "はなよめとはとんでもございません。」",
-          "start_ms": 212116,
-          "end_ms": 215231,
-          "duration_ms": 3115
+          "start_ms": 212097,
+          "end_ms": 215200,
+          "duration_ms": 3103
         }
       ]
     },
     {
       "index": 44,
       "text": "父親はそう言いました。",
-      "start_ms": 215731,
-      "end_ms": 218300,
-      "duration_ms": 2569,
+      "start_ms": 215700,
+      "end_ms": 218234,
+      "duration_ms": 2534,
       "clauses": [
         {
           "index": 0,
           "text": "父親はそう言いました。",
-          "start_ms": 215731,
-          "end_ms": 218300,
-          "duration_ms": 2569
+          "start_ms": 215700,
+          "end_ms": 218234,
+          "duration_ms": 2534
         }
       ]
     },
     {
       "index": 45,
       "text": "おうじは、その娘を連れてくるように言いました。",
-      "start_ms": 218800,
-      "end_ms": 223421,
-      "duration_ms": 4621,
+      "start_ms": 218734,
+      "end_ms": 223379,
+      "duration_ms": 4645,
       "clauses": [
         {
           "index": 0,
           "text": "おうじは、",
-          "start_ms": 218800,
-          "end_ms": 219964,
+          "start_ms": 218734,
+          "end_ms": 219898,
           "duration_ms": 1164
         },
         {
           "index": 1,
           "text": "その娘を連れてくるように言いました。",
-          "start_ms": 220214,
-          "end_ms": 223421,
-          "duration_ms": 3207
+          "start_ms": 220148,
+          "end_ms": 223379,
+          "duration_ms": 3231
         }
       ]
     },
     {
       "index": 46,
       "text": "母親は「とんでもございません。",
-      "start_ms": 223921,
-      "end_ms": 226722,
-      "duration_ms": 2801,
+      "start_ms": 223879,
+      "end_ms": 226703,
+      "duration_ms": 2824,
       "clauses": [
         {
           "index": 0,
           "text": "母親は「とんでもございません。",
-          "start_ms": 223921,
-          "end_ms": 226722,
-          "duration_ms": 2801
+          "start_ms": 223879,
+          "end_ms": 226703,
+          "duration_ms": 2824
         }
       ]
     },
     {
       "index": 47,
-      "text": "あまりにも汚くて、お目にかかりませんよ。」",
-      "start_ms": 227222,
-      "end_ms": 231704,
-      "duration_ms": 4482,
+      "text": "あまりにも汚くて、お目にかけられませんよ。」",
+      "start_ms": 227203,
+      "end_ms": 231801,
+      "duration_ms": 4598,
       "clauses": [
         {
           "index": 0,
           "text": "あまりにも汚くて、",
-          "start_ms": 227222,
-          "end_ms": 229326,
-          "duration_ms": 2104
+          "start_ms": 227203,
+          "end_ms": 229261,
+          "duration_ms": 2058
         },
         {
           "index": 1,
-          "text": "お目にかかりませんよ。」",
-          "start_ms": 229576,
-          "end_ms": 231704,
-          "duration_ms": 2128
+          "text": "お目にかけられませんよ。」",
+          "start_ms": 229511,
+          "end_ms": 231801,
+          "duration_ms": 2290
         }
       ]
     },
     {
       "index": 48,
       "text": "と答えました。",
-      "start_ms": 232204,
-      "end_ms": 233914,
-      "duration_ms": 1710,
+      "start_ms": 232301,
+      "end_ms": 234057,
+      "duration_ms": 1756,
       "clauses": [
         {
           "index": 0,
           "text": "と答えました。",
-          "start_ms": 232204,
-          "end_ms": 233914,
-          "duration_ms": 1710
+          "start_ms": 232301,
+          "end_ms": 234057,
+          "duration_ms": 1756
         }
       ]
     },
     {
       "index": 49,
-      "text": "でも、おうじあくまで言い張ったので、シンデレラを呼ばなければなりませんでした。",
-      "start_ms": 234414,
-      "end_ms": 241692,
-      "duration_ms": 7278,
+      "text": "でも、おうじがあくまで言い張ったので、シンデレラを呼ばなければなりませんでした。",
+      "start_ms": 234557,
+      "end_ms": 241962,
+      "duration_ms": 7405,
       "clauses": [
         {
           "index": 0,
           "text": "でも、",
-          "start_ms": 234414,
-          "end_ms": 235299,
+          "start_ms": 234557,
+          "end_ms": 235442,
           "duration_ms": 885
         },
         {
           "index": 1,
-          "text": "おうじあくまで言い張ったので、",
-          "start_ms": 235549,
-          "end_ms": 238037,
-          "duration_ms": 2488
+          "text": "おうじがあくまで言い張ったので、",
+          "start_ms": 235692,
+          "end_ms": 238272,
+          "duration_ms": 2580
         },
         {
           "index": 2,
           "text": "シンデレラを呼ばなければなりませんでした。",
-          "start_ms": 238287,
-          "end_ms": 241692,
-          "duration_ms": 3405
+          "start_ms": 238522,
+          "end_ms": 241962,
+          "duration_ms": 3440
         }
       ]
     },
     {
       "index": 50,
       "text": "娘はまず両手と顔を洗ってきれいにし、おうじの前に行ってお辞儀をしました。",
-      "start_ms": 242192,
-      "end_ms": 249460,
-      "duration_ms": 7268,
+      "start_ms": 242462,
+      "end_ms": 249615,
+      "duration_ms": 7153,
       "clauses": [
         {
           "index": 0,
           "text": "娘はまず両手と顔を洗ってきれいにし、",
-          "start_ms": 242192,
-          "end_ms": 246177,
-          "duration_ms": 3985
+          "start_ms": 242462,
+          "end_ms": 246343,
+          "duration_ms": 3881
         },
         {
           "index": 1,
           "text": "おうじの前に行ってお辞儀をしました。",
-          "start_ms": 246427,
-          "end_ms": 249460,
-          "duration_ms": 3033
+          "start_ms": 246593,
+          "end_ms": 249615,
+          "duration_ms": 3022
         }
       ]
     },
     {
       "index": 51,
       "text": "おうじは娘に金の靴を渡しました。",
-      "start_ms": 249960,
-      "end_ms": 253504,
-      "duration_ms": 3544,
+      "start_ms": 250115,
+      "end_ms": 253613,
+      "duration_ms": 3498,
       "clauses": [
         {
           "index": 0,
           "text": "おうじは娘に金の靴を渡しました。",
-          "start_ms": 249960,
-          "end_ms": 253504,
-          "duration_ms": 3544
+          "start_ms": 250115,
+          "end_ms": 253613,
+          "duration_ms": 3498
         }
       ]
     },
     {
       "index": 52,
       "text": "娘は足載せ台に座って、重い木の靴から足を出して、うわぐつを履きました。",
-      "start_ms": 254004,
-      "end_ms": 262605,
-      "duration_ms": 8601,
+      "start_ms": 254113,
+      "end_ms": 262726,
+      "duration_ms": 8613,
       "clauses": [
         {
           "index": 0,
           "text": "娘は足載せ台に座って、",
-          "start_ms": 254004,
-          "end_ms": 257060,
-          "duration_ms": 3056
+          "start_ms": 254113,
+          "end_ms": 257135,
+          "duration_ms": 3022
         },
         {
           "index": 1,
           "text": "重い木の靴から足を出して、",
-          "start_ms": 257310,
-          "end_ms": 260216,
-          "duration_ms": 2906
+          "start_ms": 257385,
+          "end_ms": 260302,
+          "duration_ms": 2917
         },
         {
           "index": 2,
           "text": "うわぐつを履きました。",
-          "start_ms": 260466,
-          "end_ms": 262605,
-          "duration_ms": 2139
+          "start_ms": 260552,
+          "end_ms": 262726,
+          "duration_ms": 2174
         }
       ]
     },
     {
       "index": 53,
       "text": "ぴったり合いました。",
-      "start_ms": 263105,
-      "end_ms": 265035,
-      "duration_ms": 1930,
+      "start_ms": 263226,
+      "end_ms": 265168,
+      "duration_ms": 1942,
       "clauses": [
         {
           "index": 0,
           "text": "ぴったり合いました。",
-          "start_ms": 263105,
-          "end_ms": 265035,
-          "duration_ms": 1930
+          "start_ms": 263226,
+          "end_ms": 265168,
+          "duration_ms": 1942
         }
       ]
     },
     {
       "index": 54,
       "text": "娘が立ち上がると、おうじはその顔を見て、自分が踊ったうつくしい娘だと分かりました。",
-      "start_ms": 265535,
-      "end_ms": 274520,
-      "duration_ms": 8985,
+      "start_ms": 265668,
+      "end_ms": 274641,
+      "duration_ms": 8973,
       "clauses": [
         {
           "index": 0,
           "text": "娘が立ち上がると、",
-          "start_ms": 265535,
-          "end_ms": 267686,
-          "duration_ms": 2151
+          "start_ms": 265668,
+          "end_ms": 267831,
+          "duration_ms": 2163
         },
         {
           "index": 1,
           "text": "おうじはその顔を見て、",
-          "start_ms": 267936,
-          "end_ms": 270296,
-          "duration_ms": 2360
+          "start_ms": 268081,
+          "end_ms": 270429,
+          "duration_ms": 2348
         },
         {
           "index": 2,
           "text": "自分が踊ったうつくしい娘だと分かりました。",
-          "start_ms": 270546,
-          "end_ms": 274520,
-          "duration_ms": 3974
+          "start_ms": 270679,
+          "end_ms": 274641,
+          "duration_ms": 3962
         }
       ]
     },
     {
       "index": 55,
       "text": "「この人が本当のはなよめだ！」",
-      "start_ms": 275020,
-      "end_ms": 277751,
-      "duration_ms": 2731,
+      "start_ms": 275141,
+      "end_ms": 277849,
+      "duration_ms": 2708,
       "clauses": [
         {
           "index": 0,
           "text": "「この人が本当のはなよめだ！」",
-          "start_ms": 275020,
-          "end_ms": 277751,
-          "duration_ms": 2731
+          "start_ms": 275141,
+          "end_ms": 277849,
+          "duration_ms": 2708
         }
       ]
     },
     {
       "index": 56,
       "text": "と叫びました。",
-      "start_ms": 278251,
-      "end_ms": 280065,
-      "duration_ms": 1814,
+      "start_ms": 278349,
+      "end_ms": 280175,
+      "duration_ms": 1826,
       "clauses": [
         {
           "index": 0,
           "text": "と叫びました。",
-          "start_ms": 278251,
-          "end_ms": 280065,
-          "duration_ms": 1814
+          "start_ms": 278349,
+          "end_ms": 280175,
+          "duration_ms": 1826
         }
       ]
     },
     {
       "index": 57,
       "text": "ままははと二人の姉たちは恐ろしくなって、怒りで青ざめました。",
-      "start_ms": 280565,
-      "end_ms": 286893,
-      "duration_ms": 6328,
+      "start_ms": 280675,
+      "end_ms": 287061,
+      "duration_ms": 6386,
       "clauses": [
         {
           "index": 0,
           "text": "ままははと二人の姉たちは恐ろしくなって、",
-          "start_ms": 280565,
-          "end_ms": 284457,
-          "duration_ms": 3892
+          "start_ms": 280675,
+          "end_ms": 284579,
+          "duration_ms": 3904
         },
         {
           "index": 1,
           "text": "怒りで青ざめました。",
-          "start_ms": 284707,
-          "end_ms": 286893,
-          "duration_ms": 2186
+          "start_ms": 284829,
+          "end_ms": 287061,
+          "duration_ms": 2232
         }
       ]
     },
     {
       "index": 58,
       "text": "おうじはシンデレラを馬に乗せて、一緒に去りました。",
-      "start_ms": 287393,
-      "end_ms": 292607,
-      "duration_ms": 5214,
+      "start_ms": 287561,
+      "end_ms": 292751,
+      "duration_ms": 5190,
       "clauses": [
         {
           "index": 0,
           "text": "おうじはシンデレラを馬に乗せて、",
-          "start_ms": 287393,
-          "end_ms": 290357,
-          "duration_ms": 2964
+          "start_ms": 287561,
+          "end_ms": 290536,
+          "duration_ms": 2975
         },
         {
           "index": 1,
           "text": "一緒に去りました。",
-          "start_ms": 290607,
-          "end_ms": 292607,
-          "duration_ms": 2000
+          "start_ms": 290786,
+          "end_ms": 292751,
+          "duration_ms": 1965
         }
       ]
     },
     {
       "index": 59,
       "text": "はしばみの木のそばを通ると、二羽の白いはとが叫びました。",
-      "start_ms": 293107,
-      "end_ms": 299040,
-      "duration_ms": 5933,
+      "start_ms": 293251,
+      "end_ms": 299138,
+      "duration_ms": 5887,
       "clauses": [
         {
           "index": 0,
           "text": "はしばみの木のそばを通ると、",
-          "start_ms": 293107,
-          "end_ms": 295896,
-          "duration_ms": 2789
+          "start_ms": 293251,
+          "end_ms": 296006,
+          "duration_ms": 2755
         },
         {
           "index": 1,
           "text": "二羽の白いはとが叫びました。",
-          "start_ms": 296146,
-          "end_ms": 299040,
-          "duration_ms": 2894
+          "start_ms": 296256,
+          "end_ms": 299138,
+          "duration_ms": 2882
         }
       ]
     },
     {
       "index": 60,
       "text": "「振り向いて覗いてごらん。",
-      "start_ms": 299540,
-      "end_ms": 301830,
-      "duration_ms": 2290,
+      "start_ms": 299638,
+      "end_ms": 301940,
+      "duration_ms": 2302,
       "clauses": [
         {
           "index": 0,
           "text": "「振り向いて覗いてごらん。",
-          "start_ms": 299540,
-          "end_ms": 301830,
-          "duration_ms": 2290
+          "start_ms": 299638,
+          "end_ms": 301940,
+          "duration_ms": 2302
         }
       ]
     },
     {
       "index": 61,
       "text": "振り向いて覗いてごらん。",
-      "start_ms": 302330,
-      "end_ms": 304609,
-      "duration_ms": 2279,
+      "start_ms": 302440,
+      "end_ms": 304730,
+      "duration_ms": 2290,
       "clauses": [
         {
           "index": 0,
           "text": "振り向いて覗いてごらん。",
-          "start_ms": 302330,
-          "end_ms": 304609,
-          "duration_ms": 2279
+          "start_ms": 302440,
+          "end_ms": 304730,
+          "duration_ms": 2290
         }
       ]
     },
     {
       "index": 62,
       "text": "靴に血がついていないよ。",
-      "start_ms": 305109,
-      "end_ms": 307457,
-      "duration_ms": 2348,
+      "start_ms": 305230,
+      "end_ms": 307543,
+      "duration_ms": 2313,
       "clauses": [
         {
           "index": 0,
           "text": "靴に血がついていないよ。",
-          "start_ms": 305109,
-          "end_ms": 307457,
-          "duration_ms": 2348
+          "start_ms": 305230,
+          "end_ms": 307543,
+          "duration_ms": 2313
         }
       ]
     },
     {
       "index": 63,
       "text": "靴は小さすぎない。",
-      "start_ms": 307957,
-      "end_ms": 310061,
-      "duration_ms": 2104,
+      "start_ms": 308043,
+      "end_ms": 310264,
+      "duration_ms": 2221,
       "clauses": [
         {
           "index": 0,
           "text": "靴は小さすぎない。",
-          "start_ms": 307957,
-          "end_ms": 310061,
-          "duration_ms": 2104
+          "start_ms": 308043,
+          "end_ms": 310264,
+          "duration_ms": 2221
         }
       ]
     },
     {
       "index": 64,
       "text": "本当のはなよめがあなたと一緒だよ。」",
-      "start_ms": 310561,
-      "end_ms": 314024,
-      "duration_ms": 3463,
+      "start_ms": 310764,
+      "end_ms": 314215,
+      "duration_ms": 3451,
       "clauses": [
         {
           "index": 0,
           "text": "本当のはなよめがあなたと一緒だよ。」",
-          "start_ms": 310561,
-          "end_ms": 314024,
-          "duration_ms": 3463
+          "start_ms": 310764,
+          "end_ms": 314215,
+          "duration_ms": 3451
         }
       ]
     },
     {
       "index": 65,
-      "text": "二羽は降りってきて、シンデレラの肩に止まりました。",
-      "start_ms": 314524,
-      "end_ms": 319667,
-      "duration_ms": 5143,
+      "text": "二羽は降りてきて、シンデレラの肩に止まりました。",
+      "start_ms": 314715,
+      "end_ms": 319720,
+      "duration_ms": 5005,
       "clauses": [
         {
           "index": 0,
-          "text": "二羽は降りってきて、",
-          "start_ms": 314524,
-          "end_ms": 316628,
-          "duration_ms": 2104
+          "text": "二羽は降りてきて、",
+          "start_ms": 314715,
+          "end_ms": 316727,
+          "duration_ms": 2012
         },
         {
           "index": 1,
           "text": "シンデレラの肩に止まりました。",
-          "start_ms": 316878,
-          "end_ms": 319667,
-          "duration_ms": 2789
+          "start_ms": 316977,
+          "end_ms": 319720,
+          "duration_ms": 2743
         }
       ]
     },
     {
       "index": 66,
-      "text": "一羽が右に、もう一羽が左に、そのまま座ったままになりました。",
-      "start_ms": 320167,
-      "end_ms": 327213,
-      "duration_ms": 7046,
+      "text": "一羽が右に、もう一羽が左に、そのまま止まっていました。",
+      "start_ms": 320220,
+      "end_ms": 326836,
+      "duration_ms": 6616,
       "clauses": [
         {
           "index": 0,
           "text": "一羽が右に、",
-          "start_ms": 320167,
-          "end_ms": 321749,
-          "duration_ms": 1582
+          "start_ms": 320220,
+          "end_ms": 321872,
+          "duration_ms": 1652
         },
         {
           "index": 1,
           "text": "もう一羽が左に、",
-          "start_ms": 321999,
-          "end_ms": 323999,
-          "duration_ms": 2000
+          "start_ms": 322122,
+          "end_ms": 324145,
+          "duration_ms": 2023
         },
         {
           "index": 2,
-          "text": "そのまま座ったままになりました。",
-          "start_ms": 324249,
-          "end_ms": 327213,
-          "duration_ms": 2964
+          "text": "そのまま止まっていました。",
+          "start_ms": 324395,
+          "end_ms": 326836,
+          "duration_ms": 2441
         }
       ]
     },
     {
       "index": 67,
       "text": "おうじのけっこんしきが行われることになりました。",
-      "start_ms": 327713,
-      "end_ms": 331571,
-      "duration_ms": 3858,
+      "start_ms": 327336,
+      "end_ms": 331275,
+      "duration_ms": 3939,
       "clauses": [
         {
           "index": 0,
           "text": "おうじのけっこんしきが行われることになりました。",
-          "start_ms": 327713,
-          "end_ms": 331571,
-          "duration_ms": 3858
+          "start_ms": 327336,
+          "end_ms": 331275,
+          "duration_ms": 3939
         }
       ]
     },
     {
       "index": 68,
       "text": "二人の不実な姉たちがやってきて、シンデレラの機嫌をとり、幸せを分けてもらおうとしました。",
-      "start_ms": 332071,
-      "end_ms": 340962,
-      "duration_ms": 8891,
+      "start_ms": 331775,
+      "end_ms": 340910,
+      "duration_ms": 9135,
       "clauses": [
         {
           "index": 0,
           "text": "二人の不実な姉たちがやってきて、",
-          "start_ms": 332071,
-          "end_ms": 335069,
-          "duration_ms": 2998
+          "start_ms": 331775,
+          "end_ms": 334866,
+          "duration_ms": 3091
         },
         {
           "index": 1,
           "text": "シンデレラの機嫌をとり、",
-          "start_ms": 335319,
-          "end_ms": 337690,
-          "duration_ms": 2371
+          "start_ms": 335116,
+          "end_ms": 337534,
+          "duration_ms": 2418
         },
         {
           "index": 2,
           "text": "幸せを分けてもらおうとしました。",
-          "start_ms": 337940,
-          "end_ms": 340962,
-          "duration_ms": 3022
+          "start_ms": 337784,
+          "end_ms": 340910,
+          "duration_ms": 3126
         }
       ]
     },
     {
       "index": 69,
       "text": "きょうかいに行ったとき、姉は右側に、妹は左側にいました。",
-      "start_ms": 341462,
-      "end_ms": 348531,
-      "duration_ms": 7069,
+      "start_ms": 341410,
+      "end_ms": 348444,
+      "duration_ms": 7034,
       "clauses": [
         {
           "index": 0,
           "text": "きょうかいに行ったとき、",
-          "start_ms": 341462,
-          "end_ms": 343474,
-          "duration_ms": 2012
+          "start_ms": 341410,
+          "end_ms": 343433,
+          "duration_ms": 2023
         },
         {
           "index": 1,
           "text": "姉は右側に、",
-          "start_ms": 343724,
-          "end_ms": 345631,
-          "duration_ms": 1907
+          "start_ms": 343683,
+          "end_ms": 345532,
+          "duration_ms": 1849
         },
         {
           "index": 2,
           "text": "妹は左側にいました。",
-          "start_ms": 345881,
-          "end_ms": 348531,
-          "duration_ms": 2650
+          "start_ms": 345782,
+          "end_ms": 348444,
+          "duration_ms": 2662
         }
       ]
     },
     {
       "index": 70,
       "text": "はとたちがそれぞれから片目をつついて取り出しました。",
-      "start_ms": 349031,
-      "end_ms": 353423,
-      "duration_ms": 4392,
+      "start_ms": 348944,
+      "end_ms": 353394,
+      "duration_ms": 4450,
       "clauses": [
         {
           "index": 0,
           "text": "はとたちがそれぞれから片目をつついて取り出しました。",
-          "start_ms": 349031,
-          "end_ms": 353423,
-          "duration_ms": 4392
+          "start_ms": 348944,
+          "end_ms": 353394,
+          "duration_ms": 4450
         }
       ]
     },
     {
       "index": 71,
       "text": "帰りには姉が左、妹が右になったので、はとたちはそれぞれからもう一つの目をつついて取り出しました。",
-      "start_ms": 353923,
-      "end_ms": 364498,
-      "duration_ms": 10575,
+      "start_ms": 353894,
+      "end_ms": 364434,
+      "duration_ms": 10540,
       "clauses": [
         {
           "index": 0,
           "text": "帰りには姉が左、",
-          "start_ms": 353923,
-          "end_ms": 356434,
-          "duration_ms": 2511
+          "start_ms": 353894,
+          "end_ms": 356440,
+          "duration_ms": 2546
         },
         {
           "index": 1,
           "text": "妹が右になったので、",
-          "start_ms": 356684,
-          "end_ms": 359137,
-          "duration_ms": 2453
+          "start_ms": 356690,
+          "end_ms": 359096,
+          "duration_ms": 2406
         },
         {
           "index": 2,
           "text": "はとたちはそれぞれからもう一つの目をつついて取り出しました。",
-          "start_ms": 359387,
-          "end_ms": 364498,
-          "duration_ms": 5111
+          "start_ms": 359346,
+          "end_ms": 364434,
+          "duration_ms": 5088
         }
       ]
     },
     {
       "index": 72,
       "text": "こうして、いじわるとふせいじつな二人は、ばつを受けて、しょうがい目が見えないままでした。",
-      "start_ms": 364998,
-      "end_ms": 374225,
-      "duration_ms": 9227,
+      "start_ms": 364934,
+      "end_ms": 374147,
+      "duration_ms": 9213,
       "clauses": [
         {
           "index": 0,
           "text": "こうして、",
-          "start_ms": 364998,
-          "end_ms": 366290,
-          "duration_ms": 1292
+          "start_ms": 364934,
+          "end_ms": 366214,
+          "duration_ms": 1280
         },
         {
           "index": 1,
           "text": "いじわるとふせいじつな二人は、",
-          "start_ms": 366540,
-          "end_ms": 369260,
-          "duration_ms": 2720
+          "start_ms": 366464,
+          "end_ms": 369195,
+          "duration_ms": 2731
         },
         {
           "index": 2,
           "text": "ばつを受けて、",
-          "start_ms": 369510,
-          "end_ms": 371162,
-          "duration_ms": 1652
+          "start_ms": 369445,
+          "end_ms": 371073,
+          "duration_ms": 1628
         },
         {
           "index": 3,
           "text": "しょうがい目が見えないままでした。",
-          "start_ms": 371412,
-          "end_ms": 374225,
-          "duration_ms": 2813
+          "start_ms": 371323,
+          "end_ms": 374147,
+          "duration_ms": 2824
         }
       ]
     }

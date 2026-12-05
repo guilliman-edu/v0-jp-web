@@ -2,120 +2,120 @@
   "audio_file": "a2.2-s9-shichinin-no-samurai-c03-slow.wav",
   "sample_rate": 44100,
   "pause_ms": 500,
-  "total_duration_ms": 31053,
+  "total_duration_ms": 30925,
   "sentences": [
     {
       "index": 0,
       "text": "撮影",
       "start_ms": 0,
-      "end_ms": 1652,
-      "duration_ms": 1652,
+      "end_ms": 1640,
+      "duration_ms": 1640,
       "clauses": [
         {
           "index": 0,
           "text": "撮影",
           "start_ms": 0,
-          "end_ms": 1652,
-          "duration_ms": 1652
+          "end_ms": 1640,
+          "duration_ms": 1640
         }
       ]
     },
     {
       "index": 1,
       "text": "このえいがを作るとき、たくさんのじかんとお金がかかりました。",
-      "start_ms": 2152,
-      "end_ms": 8968,
-      "duration_ms": 6816,
+      "start_ms": 2140,
+      "end_ms": 8898,
+      "duration_ms": 6758,
       "clauses": [
         {
           "index": 0,
           "text": "このえいがを作るとき、",
-          "start_ms": 2152,
-          "end_ms": 4825,
-          "duration_ms": 2673
+          "start_ms": 2140,
+          "end_ms": 4837,
+          "duration_ms": 2697
         },
         {
           "index": 1,
           "text": "たくさんのじかんとお金がかかりました。",
-          "start_ms": 5075,
-          "end_ms": 8968,
-          "duration_ms": 3893
+          "start_ms": 5087,
+          "end_ms": 8898,
+          "duration_ms": 3811
         }
       ]
     },
     {
       "index": 2,
       "text": "お金は、ふつうのえいがのななばいでした。",
-      "start_ms": 9468,
-      "end_ms": 14264,
-      "duration_ms": 4796,
+      "start_ms": 9398,
+      "end_ms": 14275,
+      "duration_ms": 4877,
       "clauses": [
         {
           "index": 0,
           "text": "お金は、",
-          "start_ms": 9468,
-          "end_ms": 10899,
-          "duration_ms": 1431
+          "start_ms": 9398,
+          "end_ms": 10852,
+          "duration_ms": 1454
         },
         {
           "index": 1,
           "text": "ふつうのえいがのななばいでした。",
-          "start_ms": 11149,
-          "end_ms": 14264,
-          "duration_ms": 3115
+          "start_ms": 11102,
+          "end_ms": 14275,
+          "duration_ms": 3173
         }
       ]
     },
     {
       "index": 3,
-      "text": "天気がわるい日が多くて、九十日で撮るよていでしたが、いちねんぐらいかかりました。",
-      "start_ms": 14764,
-      "end_ms": 24445,
-      "duration_ms": 9681,
+      "text": "九十日で撮るよていでしたが、天気がわるい日が多くて、いちねんぐらいかかりました。",
+      "start_ms": 14775,
+      "end_ms": 24387,
+      "duration_ms": 9612,
       "clauses": [
         {
           "index": 0,
-          "text": "天気がわるい日が多くて、",
-          "start_ms": 14764,
-          "end_ms": 17658,
-          "duration_ms": 2894
+          "text": "九十日で撮るよていでしたが、",
+          "start_ms": 14775,
+          "end_ms": 18064,
+          "duration_ms": 3289
         },
         {
           "index": 1,
-          "text": "九十日で撮るよていでしたが、",
-          "start_ms": 17908,
-          "end_ms": 21266,
-          "duration_ms": 3358
+          "text": "天気がわるい日が多くて、",
+          "start_ms": 18314,
+          "end_ms": 21231,
+          "duration_ms": 2917
         },
         {
           "index": 2,
           "text": "いちねんぐらいかかりました。",
-          "start_ms": 21516,
-          "end_ms": 24445,
-          "duration_ms": 2929
+          "start_ms": 21481,
+          "end_ms": 24387,
+          "duration_ms": 2906
         }
       ]
     },
     {
       "index": 4,
       "text": "雨の中の戦いは、寒い二月に撮りました。",
-      "start_ms": 24945,
-      "end_ms": 31053,
-      "duration_ms": 6108,
+      "start_ms": 24887,
+      "end_ms": 30925,
+      "duration_ms": 6038,
       "clauses": [
         {
           "index": 0,
           "text": "雨の中の戦いは、",
-          "start_ms": 24945,
-          "end_ms": 27700,
-          "duration_ms": 2755
+          "start_ms": 24887,
+          "end_ms": 27595,
+          "duration_ms": 2708
         },
         {
           "index": 1,
           "text": "寒い二月に撮りました。",
-          "start_ms": 27950,
-          "end_ms": 31053,
-          "duration_ms": 3103
+          "start_ms": 27845,
+          "end_ms": 30925,
+          "duration_ms": 3080
         }
       ]
     }

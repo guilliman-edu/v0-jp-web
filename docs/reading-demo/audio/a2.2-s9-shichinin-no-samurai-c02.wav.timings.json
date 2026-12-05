@@ -2,276 +2,285 @@
   "audio_file": "a2.2-s9-shichinin-no-samurai-c02.wav",
   "sample_rate": 44100,
   "pause_ms": 500,
-  "total_duration_ms": 61865,
+  "total_duration_ms": 62846,
   "sentences": [
     {
       "index": 0,
       "text": "あらすじ",
       "start_ms": 0,
-      "end_ms": 1599,
-      "duration_ms": 1599,
+      "end_ms": 1611,
+      "duration_ms": 1611,
       "clauses": [
         {
           "index": 0,
           "text": "あらすじ",
           "start_ms": 0,
-          "end_ms": 1599,
-          "duration_ms": 1599
+          "end_ms": 1611,
+          "duration_ms": 1611
         }
       ]
     },
     {
       "index": 1,
       "text": "むかし、山のむらに、のうかの人たちが住んでいました。",
-      "start_ms": 2099,
-      "end_ms": 7672,
-      "duration_ms": 5573,
+      "start_ms": 2111,
+      "end_ms": 7695,
+      "duration_ms": 5584,
       "clauses": [
         {
           "index": 0,
           "text": "むかし、山のむらに、",
-          "start_ms": 2099,
-          "end_ms": 4279,
-          "duration_ms": 2180
+          "start_ms": 2111,
+          "end_ms": 4337,
+          "duration_ms": 2226
         },
         {
           "index": 1,
           "text": "のうかの人たちが住んでいました。",
-          "start_ms": 4529,
-          "end_ms": 7672,
-          "duration_ms": 3143
+          "start_ms": 4587,
+          "end_ms": 7695,
+          "duration_ms": 3108
         }
       ]
     },
     {
       "index": 2,
       "text": "のぶし（わるいぶしたち）がいつもむらに来て、たべものを取りました。",
-      "start_ms": 8172,
-      "end_ms": 14720,
-      "duration_ms": 6548,
+      "start_ms": 8195,
+      "end_ms": 14662,
+      "duration_ms": 6467,
       "clauses": [
         {
           "index": 0,
           "text": "のぶし（わるいぶしたち）がいつもむらに来て、",
-          "start_ms": 8172,
-          "end_ms": 12151,
-          "duration_ms": 3979
+          "start_ms": 8195,
+          "end_ms": 12139,
+          "duration_ms": 3944
         },
         {
           "index": 1,
           "text": "たべものを取りました。",
-          "start_ms": 12401,
-          "end_ms": 14720,
-          "duration_ms": 2319
+          "start_ms": 12389,
+          "end_ms": 14662,
+          "duration_ms": 2273
         }
       ]
     },
     {
       "index": 3,
       "text": "むらびとたちは、強いぶしがほしいと思いました。",
-      "start_ms": 15220,
-      "end_ms": 20619,
-      "duration_ms": 5399,
+      "start_ms": 15162,
+      "end_ms": 20514,
+      "duration_ms": 5352,
       "clauses": [
         {
           "index": 0,
           "text": "むらびとたちは、",
-          "start_ms": 15220,
-          "end_ms": 17156,
-          "duration_ms": 1936
+          "start_ms": 15162,
+          "end_ms": 17109,
+          "duration_ms": 1947
         },
         {
           "index": 1,
           "text": "強いぶしがほしいと思いました。",
-          "start_ms": 17406,
-          "end_ms": 20619,
-          "duration_ms": 3213
+          "start_ms": 17359,
+          "end_ms": 20514,
+          "duration_ms": 3155
         }
       ]
     },
     {
       "index": 4,
       "text": "ですから、町へぶしを探しに行きました。",
-      "start_ms": 21119,
-      "end_ms": 26123,
-      "duration_ms": 5004,
+      "start_ms": 21014,
+      "end_ms": 25983,
+      "duration_ms": 4969,
       "clauses": [
         {
           "index": 0,
           "text": "ですから、",
-          "start_ms": 21119,
-          "end_ms": 22590,
-          "duration_ms": 1471
+          "start_ms": 21014,
+          "end_ms": 22439,
+          "duration_ms": 1425
         },
         {
           "index": 1,
           "text": "町へぶしを探しに行きました。",
-          "start_ms": 22840,
-          "end_ms": 26123,
-          "duration_ms": 3283
+          "start_ms": 22689,
+          "end_ms": 25983,
+          "duration_ms": 3294
         }
       ]
     },
     {
       "index": 5,
       "text": "町で、かんべえというぶしに会いました。",
-      "start_ms": 26623,
-      "end_ms": 31093,
-      "duration_ms": 4470,
+      "start_ms": 26483,
+      "end_ms": 30988,
+      "duration_ms": 4505,
       "clauses": [
         {
           "index": 0,
           "text": "町で、",
-          "start_ms": 26623,
-          "end_ms": 27897,
+          "start_ms": 26483,
+          "end_ms": 27757,
           "duration_ms": 1274
         },
         {
           "index": 1,
           "text": "かんべえというぶしに会いました。",
-          "start_ms": 28147,
-          "end_ms": 31093,
-          "duration_ms": 2946
+          "start_ms": 28007,
+          "end_ms": 30988,
+          "duration_ms": 2981
         }
       ]
     },
     {
       "index": 6,
-      "text": "かんべえはほかのぶしを集めて、七人になりました。",
-      "start_ms": 31593,
-      "end_ms": 36768,
-      "duration_ms": 5175,
+      "text": "かんべえはほかのぶしを集めました。",
+      "start_ms": 31488,
+      "end_ms": 35084,
+      "duration_ms": 3596,
       "clauses": [
         {
           "index": 0,
-          "text": "かんべえはほかのぶしを集めて、",
-          "start_ms": 31593,
-          "end_ms": 34934,
-          "duration_ms": 3341
-        },
-        {
-          "index": 1,
-          "text": "七人になりました。",
-          "start_ms": 35184,
-          "end_ms": 36768,
-          "duration_ms": 1584
+          "text": "かんべえはほかのぶしを集めました。",
+          "start_ms": 31488,
+          "end_ms": 35084,
+          "duration_ms": 3596
         }
       ]
     },
     {
       "index": 7,
-      "text": "ぶしたちはむらに行って、むらびとたちとみんなで戦いました。",
-      "start_ms": 37268,
-      "end_ms": 43595,
-      "duration_ms": 6327,
+      "text": "ぶしは七人になりました。",
+      "start_ms": 35584,
+      "end_ms": 37783,
+      "duration_ms": 2199,
       "clauses": [
         {
           "index": 0,
-          "text": "ぶしたちはむらに行って、",
-          "start_ms": 37268,
-          "end_ms": 39842,
-          "duration_ms": 2574
-        },
-        {
-          "index": 1,
-          "text": "むらびとたちとみんなで戦いました。",
-          "start_ms": 40092,
-          "end_ms": 43595,
-          "duration_ms": 3503
+          "text": "ぶしは七人になりました。",
+          "start_ms": 35584,
+          "end_ms": 37783,
+          "duration_ms": 2199
         }
       ]
     },
     {
       "index": 8,
-      "text": "やっと、ぶしたちは勝ちました。",
-      "start_ms": 44095,
-      "end_ms": 48194,
-      "duration_ms": 4099,
+      "text": "ぶしたちはむらに行って、むらびとたちとみんなで戦いました。",
+      "start_ms": 38283,
+      "end_ms": 44588,
+      "duration_ms": 6305,
       "clauses": [
         {
           "index": 0,
-          "text": "やっと、",
-          "start_ms": 44095,
-          "end_ms": 45439,
-          "duration_ms": 1344
+          "text": "ぶしたちはむらに行って、",
+          "start_ms": 38283,
+          "end_ms": 40765,
+          "duration_ms": 2482
         },
         {
           "index": 1,
-          "text": "ぶしたちは勝ちました。",
-          "start_ms": 45689,
-          "end_ms": 48194,
-          "duration_ms": 2505
+          "text": "むらびとたちとみんなで戦いました。",
+          "start_ms": 41015,
+          "end_ms": 44588,
+          "duration_ms": 3573
         }
       ]
     },
     {
       "index": 9,
-      "text": "でも、四人のぶしが死にました。",
-      "start_ms": 48694,
-      "end_ms": 52572,
-      "duration_ms": 3878,
+      "text": "やっと、ぶしたちは勝ちました。",
+      "start_ms": 45088,
+      "end_ms": 49245,
+      "duration_ms": 4157,
       "clauses": [
         {
           "index": 0,
-          "text": "でも、",
-          "start_ms": 48694,
-          "end_ms": 49678,
-          "duration_ms": 984
+          "text": "やっと、",
+          "start_ms": 45088,
+          "end_ms": 46467,
+          "duration_ms": 1379
         },
         {
           "index": 1,
-          "text": "四人のぶしが死にました。",
-          "start_ms": 49928,
-          "end_ms": 52572,
-          "duration_ms": 2644
+          "text": "ぶしたちは勝ちました。",
+          "start_ms": 46717,
+          "end_ms": 49245,
+          "duration_ms": 2528
         }
       ]
     },
     {
       "index": 10,
-      "text": "かんべえは言いました。",
-      "start_ms": 53072,
-      "end_ms": 55263,
-      "duration_ms": 2191,
+      "text": "でも、四人のぶしが死にました。",
+      "start_ms": 49745,
+      "end_ms": 53611,
+      "duration_ms": 3866,
       "clauses": [
         {
           "index": 0,
-          "text": "かんべえは言いました。",
-          "start_ms": 53072,
-          "end_ms": 55263,
-          "duration_ms": 2191
+          "text": "でも、",
+          "start_ms": 49745,
+          "end_ms": 50740,
+          "duration_ms": 995
+        },
+        {
+          "index": 1,
+          "text": "四人のぶしが死にました。",
+          "start_ms": 50990,
+          "end_ms": 53611,
+          "duration_ms": 2621
         }
       ]
     },
     {
       "index": 11,
-      "text": "「勝ったのはむらびとたちです。",
-      "start_ms": 55763,
-      "end_ms": 58825,
-      "duration_ms": 3062,
+      "text": "かんべえは言いました。",
+      "start_ms": 54111,
+      "end_ms": 56291,
+      "duration_ms": 2180,
       "clauses": [
         {
           "index": 0,
-          "text": "「勝ったのはむらびとたちです。",
-          "start_ms": 55763,
-          "end_ms": 58825,
-          "duration_ms": 3062
+          "text": "かんべえは言いました。",
+          "start_ms": 54111,
+          "end_ms": 56291,
+          "duration_ms": 2180
         }
       ]
     },
     {
       "index": 12,
+      "text": "「勝ったのはむらびとたちです。",
+      "start_ms": 56791,
+      "end_ms": 59841,
+      "duration_ms": 3050,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "「勝ったのはむらびとたちです。",
+          "start_ms": 56791,
+          "end_ms": 59841,
+          "duration_ms": 3050
+        }
+      ]
+    },
+    {
+      "index": 13,
       "text": "わたしたちではありません。」",
-      "start_ms": 59325,
-      "end_ms": 61865,
-      "duration_ms": 2540,
+      "start_ms": 60341,
+      "end_ms": 62846,
+      "duration_ms": 2505,
       "clauses": [
         {
           "index": 0,
           "text": "わたしたちではありません。」",
-          "start_ms": 59325,
-          "end_ms": 61865,
-          "duration_ms": 2540
+          "start_ms": 60341,
+          "end_ms": 62846,
+          "duration_ms": 2505
         }
       ]
     }

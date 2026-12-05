@@ -2,59 +2,59 @@
   "audio_file": "b2.1-s1-shinderera-c01-slow.wav",
   "sample_rate": 44100,
   "pause_ms": 500,
-  "total_duration_ms": 191288,
+  "total_duration_ms": 191089,
   "sentences": [
     {
       "index": 0,
       "text": "金持ちの女の人の死",
       "start_ms": 0,
-      "end_ms": 2807,
-      "duration_ms": 2807,
+      "end_ms": 2830,
+      "duration_ms": 2830,
       "clauses": [
         {
           "index": 0,
           "text": "金持ちの女の人の死",
           "start_ms": 0,
-          "end_ms": 2807,
-          "duration_ms": 2807
+          "end_ms": 2830,
+          "duration_ms": 2830
         }
       ]
     },
     {
       "index": 1,
       "text": "金持ちの女の人が病気になりました。",
-      "start_ms": 3307,
-      "end_ms": 7298,
-      "duration_ms": 3991,
+      "start_ms": 3330,
+      "end_ms": 7344,
+      "duration_ms": 4014,
       "clauses": [
         {
           "index": 0,
           "text": "金持ちの女の人が病気になりました。",
-          "start_ms": 3307,
-          "end_ms": 7298,
-          "duration_ms": 3991
+          "start_ms": 3330,
+          "end_ms": 7344,
+          "duration_ms": 4014
         }
       ]
     },
     {
       "index": 2,
       "text": "とても具合が悪くて、もうすぐ死ぬということが分かりました。",
-      "start_ms": 7798,
-      "end_ms": 13858,
-      "duration_ms": 6060,
+      "start_ms": 7844,
+      "end_ms": 13916,
+      "duration_ms": 6072,
       "clauses": [
         {
           "index": 0,
           "text": "とても具合が悪くて、",
-          "start_ms": 7798,
-          "end_ms": 10140,
-          "duration_ms": 2342
+          "start_ms": 7844,
+          "end_ms": 10198,
+          "duration_ms": 2354
         },
         {
           "index": 1,
           "text": "もうすぐ死ぬということが分かりました。",
-          "start_ms": 10390,
-          "end_ms": 13858,
+          "start_ms": 10448,
+          "end_ms": 13916,
           "duration_ms": 3468
         }
       ]
@@ -62,30 +62,30 @@
     {
       "index": 3,
       "text": "それで、たった一人の娘をベッドのそばに呼んで、「愛しているわが子よ。",
-      "start_ms": 14358,
+      "start_ms": 14416,
       "end_ms": 22256,
-      "duration_ms": 7898,
+      "duration_ms": 7840,
       "clauses": [
         {
           "index": 0,
           "text": "それで、",
-          "start_ms": 14358,
-          "end_ms": 15562,
-          "duration_ms": 1204
+          "start_ms": 14416,
+          "end_ms": 15690,
+          "duration_ms": 1274
         },
         {
           "index": 1,
           "text": "たった一人の娘をベッドのそばに呼んで、",
-          "start_ms": 15812,
-          "end_ms": 19826,
-          "duration_ms": 4014
+          "start_ms": 15940,
+          "end_ms": 19838,
+          "duration_ms": 3898
         },
         {
           "index": 2,
           "text": "「愛しているわが子よ。",
-          "start_ms": 20076,
+          "start_ms": 20088,
           "end_ms": 22256,
-          "duration_ms": 2180
+          "duration_ms": 2168
         }
       ]
     },
@@ -93,92 +93,92 @@
       "index": 4,
       "text": "いい子でいてね。",
       "start_ms": 22756,
-      "end_ms": 24576,
-      "duration_ms": 1820,
+      "end_ms": 24622,
+      "duration_ms": 1866,
       "clauses": [
         {
           "index": 0,
           "text": "いい子でいてね。",
           "start_ms": 22756,
-          "end_ms": 24576,
-          "duration_ms": 1820
+          "end_ms": 24622,
+          "duration_ms": 1866
         }
       ]
     },
     {
       "index": 5,
       "text": "神様を信じているなら、神様はいつもあなたを守ってくれるよ。",
-      "start_ms": 25076,
-      "end_ms": 31949,
-      "duration_ms": 6873,
+      "start_ms": 25122,
+      "end_ms": 32089,
+      "duration_ms": 6967,
       "clauses": [
         {
           "index": 0,
           "text": "神様を信じているなら、",
-          "start_ms": 25076,
-          "end_ms": 27813,
-          "duration_ms": 2737
+          "start_ms": 25122,
+          "end_ms": 27871,
+          "duration_ms": 2749
         },
         {
           "index": 1,
           "text": "神様はいつもあなたを守ってくれるよ。",
-          "start_ms": 28063,
-          "end_ms": 31949,
-          "duration_ms": 3886
+          "start_ms": 28121,
+          "end_ms": 32089,
+          "duration_ms": 3968
         }
       ]
     },
     {
       "index": 6,
       "text": "私は天国からあなたを見下ろしているからね。」",
-      "start_ms": 32449,
-      "end_ms": 36997,
-      "duration_ms": 4548,
+      "start_ms": 32589,
+      "end_ms": 37044,
+      "duration_ms": 4455,
       "clauses": [
         {
           "index": 0,
           "text": "私は天国からあなたを見下ろしているからね。」",
-          "start_ms": 32449,
-          "end_ms": 36997,
-          "duration_ms": 4548
+          "start_ms": 32589,
+          "end_ms": 37044,
+          "duration_ms": 4455
         }
       ]
     },
     {
       "index": 7,
       "text": "と言いました。",
-      "start_ms": 37497,
-      "end_ms": 39177,
-      "duration_ms": 1680,
+      "start_ms": 37544,
+      "end_ms": 39201,
+      "duration_ms": 1657,
       "clauses": [
         {
           "index": 0,
           "text": "と言いました。",
-          "start_ms": 37497,
-          "end_ms": 39177,
-          "duration_ms": 1680
+          "start_ms": 37544,
+          "end_ms": 39201,
+          "duration_ms": 1657
         }
       ]
     },
     {
       "index": 8,
       "text": "それから、目を閉じて亡くなりました。",
-      "start_ms": 39677,
-      "end_ms": 44171,
-      "duration_ms": 4494,
+      "start_ms": 39701,
+      "end_ms": 44125,
+      "duration_ms": 4424,
       "clauses": [
         {
           "index": 0,
           "text": "それから、",
-          "start_ms": 39677,
-          "end_ms": 41265,
-          "duration_ms": 1588
+          "start_ms": 39701,
+          "end_ms": 41219,
+          "duration_ms": 1518
         },
         {
           "index": 1,
           "text": "目を閉じて亡くなりました。",
-          "start_ms": 41515,
-          "end_ms": 44171,
+          "start_ms": 41469,
+          "end_ms": 44125,
           "duration_ms": 2656
         }
       ]
@@ -186,22 +186,22 @@
     {
       "index": 9,
       "text": "娘は毎日、母親の墓に行って泣きました。",
-      "start_ms": 44671,
-      "end_ms": 50267,
-      "duration_ms": 5596,
+      "start_ms": 44625,
+      "end_ms": 50198,
+      "duration_ms": 5573,
       "clauses": [
         {
           "index": 0,
           "text": "娘は毎日、",
-          "start_ms": 44671,
-          "end_ms": 46874,
-          "duration_ms": 2203
+          "start_ms": 44625,
+          "end_ms": 46805,
+          "duration_ms": 2180
         },
         {
           "index": 1,
           "text": "母親の墓に行って泣きました。",
-          "start_ms": 47124,
-          "end_ms": 50267,
+          "start_ms": 47055,
+          "end_ms": 50198,
           "duration_ms": 3143
         }
       ]
@@ -209,192 +209,192 @@
     {
       "index": 10,
       "text": "でも、いつもいい子でいました。",
-      "start_ms": 50767,
-      "end_ms": 54377,
-      "duration_ms": 3610,
+      "start_ms": 50698,
+      "end_ms": 54320,
+      "duration_ms": 3622,
       "clauses": [
         {
           "index": 0,
           "text": "でも、",
-          "start_ms": 50767,
-          "end_ms": 51762,
+          "start_ms": 50698,
+          "end_ms": 51693,
           "duration_ms": 995
         },
         {
           "index": 1,
           "text": "いつもいい子でいました。",
-          "start_ms": 52012,
-          "end_ms": 54377,
-          "duration_ms": 2365
+          "start_ms": 51943,
+          "end_ms": 54320,
+          "duration_ms": 2377
         }
       ]
     },
     {
       "index": 11,
       "text": "冬になって、雪が墓の上に降りました。",
-      "start_ms": 54877,
-      "end_ms": 60160,
-      "duration_ms": 5283,
+      "start_ms": 54820,
+      "end_ms": 60080,
+      "duration_ms": 5260,
       "clauses": [
         {
           "index": 0,
           "text": "冬になって、",
-          "start_ms": 54877,
-          "end_ms": 56616,
-          "duration_ms": 1739
+          "start_ms": 54820,
+          "end_ms": 56582,
+          "duration_ms": 1762
         },
         {
           "index": 1,
           "text": "雪が墓の上に降りました。",
-          "start_ms": 56866,
-          "end_ms": 60160,
-          "duration_ms": 3294
+          "start_ms": 56832,
+          "end_ms": 60080,
+          "duration_ms": 3248
         }
       ]
     },
     {
       "index": 12,
       "text": "春の太陽が雪を溶かすころ、父は別の女の人を妻にもらいました。",
-      "start_ms": 60660,
-      "end_ms": 68416,
-      "duration_ms": 7756,
+      "start_ms": 60580,
+      "end_ms": 68255,
+      "duration_ms": 7675,
       "clauses": [
         {
           "index": 0,
           "text": "春の太陽が雪を溶かすころ、",
-          "start_ms": 60660,
-          "end_ms": 63943,
-          "duration_ms": 3283
+          "start_ms": 60580,
+          "end_ms": 63886,
+          "duration_ms": 3306
         },
         {
           "index": 1,
           "text": "父は別の女の人を妻にもらいました。",
-          "start_ms": 64193,
-          "end_ms": 68416,
-          "duration_ms": 4223
+          "start_ms": 64136,
+          "end_ms": 68255,
+          "duration_ms": 4119
         }
       ]
     },
     {
       "index": 13,
       "text": "その女は自分の娘を二人一緒に連れてきました。",
-      "start_ms": 68916,
-      "end_ms": 74033,
-      "duration_ms": 5117,
+      "start_ms": 68755,
+      "end_ms": 73930,
+      "duration_ms": 5175,
       "clauses": [
         {
           "index": 0,
           "text": "その女は自分の娘を二人一緒に連れてきました。",
-          "start_ms": 68916,
-          "end_ms": 74033,
-          "duration_ms": 5117
+          "start_ms": 68755,
+          "end_ms": 73930,
+          "duration_ms": 5175
         }
       ]
     },
     {
       "index": 14,
       "text": "二人の娘は顔はとても美しかったですが、心は汚くて真っ黒でした。",
-      "start_ms": 74533,
-      "end_ms": 82788,
-      "duration_ms": 8255,
+      "start_ms": 74430,
+      "end_ms": 82533,
+      "duration_ms": 8103,
       "clauses": [
         {
           "index": 0,
           "text": "二人の娘は顔はとても美しかったですが、",
-          "start_ms": 74533,
-          "end_ms": 79267,
-          "duration_ms": 4734
+          "start_ms": 74430,
+          "end_ms": 79175,
+          "duration_ms": 4745
         },
         {
           "index": 1,
           "text": "心は汚くて真っ黒でした。",
-          "start_ms": 79517,
-          "end_ms": 82788,
-          "duration_ms": 3271
+          "start_ms": 79425,
+          "end_ms": 82533,
+          "duration_ms": 3108
         }
       ]
     },
     {
       "index": 15,
       "text": "それから、かわいそうな継子の辛い生活が始まりました。",
-      "start_ms": 83288,
-      "end_ms": 89639,
-      "duration_ms": 6351,
+      "start_ms": 83033,
+      "end_ms": 89454,
+      "duration_ms": 6421,
       "clauses": [
         {
           "index": 0,
           "text": "それから、",
-          "start_ms": 83288,
-          "end_ms": 84864,
+          "start_ms": 83033,
+          "end_ms": 84609,
           "duration_ms": 1576
         },
         {
           "index": 1,
           "text": "かわいそうな継子の辛い生活が始まりました。",
-          "start_ms": 85114,
-          "end_ms": 89639,
-          "duration_ms": 4525
+          "start_ms": 84859,
+          "end_ms": 89454,
+          "duration_ms": 4595
         }
       ]
     },
     {
       "index": 16,
       "text": "「あの頭の悪い子が、私たちと一緒にここに座ってていいの？",
-      "start_ms": 90139,
-      "end_ms": 96734,
-      "duration_ms": 6595,
+      "start_ms": 89954,
+      "end_ms": 96514,
+      "duration_ms": 6560,
       "clauses": [
         {
           "index": 0,
           "text": "「あの頭の悪い子が、",
-          "start_ms": 90139,
-          "end_ms": 92621,
-          "duration_ms": 2482
+          "start_ms": 89954,
+          "end_ms": 92459,
+          "duration_ms": 2505
         },
         {
           "index": 1,
           "text": "私たちと一緒にここに座ってていいの？",
-          "start_ms": 92871,
-          "end_ms": 96734,
-          "duration_ms": 3863
+          "start_ms": 92709,
+          "end_ms": 96514,
+          "duration_ms": 3805
         }
       ]
     },
     {
       "index": 17,
       "text": "ご飯が食べたいなら、自分の力で稼がなくちゃ。",
-      "start_ms": 97234,
-      "end_ms": 102900,
-      "duration_ms": 5666,
+      "start_ms": 97014,
+      "end_ms": 102587,
+      "duration_ms": 5573,
       "clauses": [
         {
           "index": 0,
           "text": "ご飯が食べたいなら、",
-          "start_ms": 97234,
-          "end_ms": 99623,
-          "duration_ms": 2389
+          "start_ms": 97014,
+          "end_ms": 99345,
+          "duration_ms": 2331
         },
         {
           "index": 1,
           "text": "自分の力で稼がなくちゃ。",
-          "start_ms": 99873,
-          "end_ms": 102900,
-          "duration_ms": 3027
+          "start_ms": 99595,
+          "end_ms": 102587,
+          "duration_ms": 2992
         }
       ]
     },
     {
       "index": 18,
       "text": "台所女中は外よ。」",
-      "start_ms": 103400,
-      "end_ms": 106091,
+      "start_ms": 103087,
+      "end_ms": 105778,
       "duration_ms": 2691,
       "clauses": [
         {
           "index": 0,
           "text": "台所女中は外よ。」",
-          "start_ms": 103400,
-          "end_ms": 106091,
+          "start_ms": 103087,
+          "end_ms": 105778,
           "duration_ms": 2691
         }
       ]
@@ -402,109 +402,109 @@
     {
       "index": 19,
       "text": "二人の娘はそう言いました。",
-      "start_ms": 106591,
-      "end_ms": 109734,
-      "duration_ms": 3143,
+      "start_ms": 106278,
+      "end_ms": 109305,
+      "duration_ms": 3027,
       "clauses": [
         {
           "index": 0,
           "text": "二人の娘はそう言いました。",
-          "start_ms": 106591,
-          "end_ms": 109734,
-          "duration_ms": 3143
+          "start_ms": 106278,
+          "end_ms": 109305,
+          "duration_ms": 3027
         }
       ]
     },
     {
       "index": 20,
       "text": "二人の娘は、きれいな服を全部とりあげました。",
-      "start_ms": 110234,
-      "end_ms": 115900,
-      "duration_ms": 5666,
+      "start_ms": 109805,
+      "end_ms": 115413,
+      "duration_ms": 5608,
       "clauses": [
         {
           "index": 0,
           "text": "二人の娘は、",
-          "start_ms": 110234,
-          "end_ms": 112309,
-          "duration_ms": 2075
+          "start_ms": 109805,
+          "end_ms": 111834,
+          "duration_ms": 2029
         },
         {
           "index": 1,
           "text": "きれいな服を全部とりあげました。",
-          "start_ms": 112559,
-          "end_ms": 115900,
-          "duration_ms": 3341
+          "start_ms": 112084,
+          "end_ms": 115413,
+          "duration_ms": 3329
         }
       ]
     },
     {
       "index": 21,
       "text": "古い灰色の上着を着せて、木の靴をはかせました。",
-      "start_ms": 116400,
-      "end_ms": 122135,
-      "duration_ms": 5735,
+      "start_ms": 115913,
+      "end_ms": 121603,
+      "duration_ms": 5690,
       "clauses": [
         {
           "index": 0,
           "text": "古い灰色の上着を着せて、",
-          "start_ms": 116400,
-          "end_ms": 119276,
-          "duration_ms": 2876
+          "start_ms": 115913,
+          "end_ms": 118813,
+          "duration_ms": 2900
         },
         {
           "index": 1,
           "text": "木の靴をはかせました。",
-          "start_ms": 119526,
-          "end_ms": 122135,
-          "duration_ms": 2609
+          "start_ms": 119063,
+          "end_ms": 121603,
+          "duration_ms": 2540
         }
       ]
     },
     {
       "index": 22,
       "text": "「高慢な王女様を見てごらん。",
-      "start_ms": 122635,
-      "end_ms": 125593,
-      "duration_ms": 2958,
+      "start_ms": 122103,
+      "end_ms": 125095,
+      "duration_ms": 2992,
       "clauses": [
         {
           "index": 0,
           "text": "「高慢な王女様を見てごらん。",
-          "start_ms": 122635,
-          "end_ms": 125593,
-          "duration_ms": 2958
+          "start_ms": 122103,
+          "end_ms": 125095,
+          "duration_ms": 2992
         }
       ]
     },
     {
       "index": 23,
-      "text": "なんておめかしているの。」",
-      "start_ms": 126093,
-      "end_ms": 128424,
-      "duration_ms": 2331,
+      "text": "なんておめかししているの。」",
+      "start_ms": 125595,
+      "end_ms": 128135,
+      "duration_ms": 2540,
       "clauses": [
         {
           "index": 0,
-          "text": "なんておめかしているの。」",
-          "start_ms": 126093,
-          "end_ms": 128424,
-          "duration_ms": 2331
+          "text": "なんておめかししているの。」",
+          "start_ms": 125595,
+          "end_ms": 128135,
+          "duration_ms": 2540
         }
       ]
     },
     {
       "index": 24,
       "text": "と二人は笑いました。",
-      "start_ms": 128924,
-      "end_ms": 131359,
+      "start_ms": 128635,
+      "end_ms": 131070,
       "duration_ms": 2435,
       "clauses": [
         {
           "index": 0,
           "text": "と二人は笑いました。",
-          "start_ms": 128924,
-          "end_ms": 131359,
+          "start_ms": 128635,
+          "end_ms": 131070,
           "duration_ms": 2435
         }
       ]
@@ -512,189 +512,189 @@
     {
       "index": 25,
       "text": "それから、娘は朝から晩まで辛い仕事をしなければなりませんでした。",
-      "start_ms": 131859,
-      "end_ms": 139336,
-      "duration_ms": 7477,
+      "start_ms": 131570,
+      "end_ms": 139058,
+      "duration_ms": 7488,
       "clauses": [
         {
           "index": 0,
           "text": "それから、",
-          "start_ms": 131859,
-          "end_ms": 133435,
-          "duration_ms": 1576
+          "start_ms": 131570,
+          "end_ms": 133134,
+          "duration_ms": 1564
         },
         {
           "index": 1,
           "text": "娘は朝から晩まで辛い仕事をしなければなりませんでした。",
-          "start_ms": 133685,
-          "end_ms": 139336,
-          "duration_ms": 5651
+          "start_ms": 133384,
+          "end_ms": 139058,
+          "duration_ms": 5674
         }
       ]
     },
     {
       "index": 26,
       "text": "日の出前に起きて、水を汲んで、火をおこして、料理をして、洗濯をしました。",
-      "start_ms": 139836,
-      "end_ms": 150412,
-      "duration_ms": 10576,
+      "start_ms": 139558,
+      "end_ms": 150168,
+      "duration_ms": 10610,
       "clauses": [
         {
           "index": 0,
           "text": "日の出前に起きて、",
-          "start_ms": 139836,
-          "end_ms": 141981,
-          "duration_ms": 2145
+          "start_ms": 139558,
+          "end_ms": 141773,
+          "duration_ms": 2215
         },
         {
           "index": 1,
           "text": "水を汲んで、",
-          "start_ms": 142231,
-          "end_ms": 143900,
-          "duration_ms": 1669
+          "start_ms": 142023,
+          "end_ms": 143703,
+          "duration_ms": 1680
         },
         {
           "index": 2,
           "text": "火をおこして、",
-          "start_ms": 144150,
-          "end_ms": 145935,
-          "duration_ms": 1785
+          "start_ms": 143953,
+          "end_ms": 145726,
+          "duration_ms": 1773
         },
         {
           "index": 3,
           "text": "料理をして、",
-          "start_ms": 146185,
-          "end_ms": 147889,
-          "duration_ms": 1704
+          "start_ms": 145976,
+          "end_ms": 147703,
+          "duration_ms": 1727
         },
         {
           "index": 4,
           "text": "洗濯をしました。",
-          "start_ms": 148139,
-          "end_ms": 150412,
-          "duration_ms": 2273
+          "start_ms": 147953,
+          "end_ms": 150168,
+          "duration_ms": 2215
         }
       ]
     },
     {
       "index": 27,
       "text": "それだけでは足りなくて、二人はできる限りのいじわるをしました。",
-      "start_ms": 150912,
-      "end_ms": 157483,
-      "duration_ms": 6571,
+      "start_ms": 150668,
+      "end_ms": 157286,
+      "duration_ms": 6618,
       "clauses": [
         {
           "index": 0,
           "text": "それだけでは足りなくて、",
-          "start_ms": 150912,
-          "end_ms": 153428,
-          "duration_ms": 2516
+          "start_ms": 150668,
+          "end_ms": 153208,
+          "duration_ms": 2540
         },
         {
           "index": 1,
           "text": "二人はできる限りのいじわるをしました。",
-          "start_ms": 153678,
-          "end_ms": 157483,
-          "duration_ms": 3805
+          "start_ms": 153458,
+          "end_ms": 157286,
+          "duration_ms": 3828
         }
       ]
     },
     {
       "index": 28,
-      "text": "娘をバカにして、灰の中にエンドウ豆やレンズ豆をまいたので、娘は一度座って豆を全部拾わなければなりませんでした。",
-      "start_ms": 157983,
-      "end_ms": 170630,
-      "duration_ms": 12647,
+      "text": "娘をバカにして、灰の中にエンドウ豆やレンズ豆をまいたので、娘はまた座って豆を全部拾わなければなりませんでした。",
+      "start_ms": 157786,
+      "end_ms": 170410,
+      "duration_ms": 12624,
       "clauses": [
         {
           "index": 0,
           "text": "娘をバカにして、",
-          "start_ms": 157983,
-          "end_ms": 160198,
+          "start_ms": 157786,
+          "end_ms": 160001,
           "duration_ms": 2215
         },
         {
           "index": 1,
           "text": "灰の中にエンドウ豆やレンズ豆をまいたので、",
-          "start_ms": 160448,
-          "end_ms": 164717,
-          "duration_ms": 4269
+          "start_ms": 160251,
+          "end_ms": 164567,
+          "duration_ms": 4316
         },
         {
           "index": 2,
-          "text": "娘は一度座って豆を全部拾わなければなりませんでした。",
-          "start_ms": 164967,
-          "end_ms": 170630,
-          "duration_ms": 5663
+          "text": "娘はまた座って豆を全部拾わなければなりませんでした。",
+          "start_ms": 164817,
+          "end_ms": 170410,
+          "duration_ms": 5593
         }
       ]
     },
     {
       "index": 29,
       "text": "疲れるまで働いた夜には、ベッドがありませんでした。",
-      "start_ms": 171130,
-      "end_ms": 176820,
-      "duration_ms": 5690,
+      "start_ms": 170910,
+      "end_ms": 176645,
+      "duration_ms": 5735,
       "clauses": [
         {
           "index": 0,
           "text": "疲れるまで働いた夜には、",
-          "start_ms": 171130,
-          "end_ms": 174088,
-          "duration_ms": 2958
+          "start_ms": 170910,
+          "end_ms": 173879,
+          "duration_ms": 2969
         },
         {
           "index": 1,
           "text": "ベッドがありませんでした。",
-          "start_ms": 174338,
-          "end_ms": 176820,
-          "duration_ms": 2482
+          "start_ms": 174129,
+          "end_ms": 176645,
+          "duration_ms": 2516
         }
       ]
     },
     {
       "index": 30,
       "text": "灰があるかまどのそばで寝なければなりませんでした。",
-      "start_ms": 177320,
-      "end_ms": 181706,
-      "duration_ms": 4386,
+      "start_ms": 177145,
+      "end_ms": 181565,
+      "duration_ms": 4420,
       "clauses": [
         {
           "index": 0,
           "text": "灰があるかまどのそばで寝なければなりませんでした。",
-          "start_ms": 177320,
-          "end_ms": 181706,
-          "duration_ms": 4386
+          "start_ms": 177145,
+          "end_ms": 181565,
+          "duration_ms": 4420
         }
       ]
     },
     {
       "index": 31,
       "text": "だから、いつも埃をかぶって汚く見えたので、二人は娘を「はいかぶり」と呼びました。",
-      "start_ms": 182206,
-      "end_ms": 191288,
-      "duration_ms": 9082,
+      "start_ms": 182065,
+      "end_ms": 191089,
+      "duration_ms": 9024,
       "clauses": [
         {
           "index": 0,
           "text": "だから、",
-          "start_ms": 182206,
-          "end_ms": 183352,
-          "duration_ms": 1146
+          "start_ms": 182065,
+          "end_ms": 183258,
+          "duration_ms": 1193
         },
         {
           "index": 1,
           "text": "いつも埃をかぶって汚く見えたので、",
-          "start_ms": 183602,
-          "end_ms": 187361,
-          "duration_ms": 3759
+          "start_ms": 183508,
+          "end_ms": 187243,
+          "duration_ms": 3735
         },
         {
           "index": 2,
           "text": "二人は娘を「はいかぶり」と呼びました。",
-          "start_ms": 187611,
-          "end_ms": 191288,
-          "duration_ms": 3677
+          "start_ms": 187493,
+          "end_ms": 191089,
+          "duration_ms": 3596
         }
       ]
     }
