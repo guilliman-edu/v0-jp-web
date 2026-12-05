@@ -1,0 +1,275 @@
+{
+  "audio_file": "b2.1-s3-mitsubachi-vida-y-ciclo-c02-slow.wav",
+  "sample_rate": 44100,
+  "pause_ms": 500,
+  "total_duration_ms": 91410,
+  "sentences": [
+    {
+      "index": 0,
+      "text": "だいにしょう　なぜかみつがハチミツになるのか",
+      "start_ms": 0,
+      "end_ms": 3793,
+      "duration_ms": 3793,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "だいにしょう　なぜかみつがハチミツになるのか",
+          "start_ms": 0,
+          "end_ms": 3793,
+          "duration_ms": 3793
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "がいきんはちがすに戻ってくると、集めたかみつをないきんはちに口移しで渡します。",
+      "start_ms": 4293,
+      "end_ms": 12594,
+      "duration_ms": 8301,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "がいきんはちがすに戻ってくると、",
+          "start_ms": 4293,
+          "end_ms": 7494,
+          "duration_ms": 3201
+        },
+        {
+          "index": 1,
+          "text": "集めたかみつをないきんはちに口移しで渡します。",
+          "start_ms": 7744,
+          "end_ms": 12594,
+          "duration_ms": 4850
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "このとき、がいきんはちがだえきの中に含むこうそが、かみつと混ざり始めます。",
+      "start_ms": 13094,
+      "end_ms": 21991,
+      "duration_ms": 8897,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "このとき、",
+          "start_ms": 13094,
+          "end_ms": 14589,
+          "duration_ms": 1495
+        },
+        {
+          "index": 1,
+          "text": "がいきんはちがだえきの中に含むこうそが、",
+          "start_ms": 14839,
+          "end_ms": 18841,
+          "duration_ms": 4002
+        },
+        {
+          "index": 2,
+          "text": "かみつと混ざり始めます。",
+          "start_ms": 19091,
+          "end_ms": 21991,
+          "duration_ms": 2900
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "このこうそが、かみつに含まれる複雑な糖を、消化しやすい形に分解していくのです。",
+      "start_ms": 22491,
+      "end_ms": 31875,
+      "duration_ms": 9384,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "このこうそが、",
+          "start_ms": 22491,
+          "end_ms": 24276,
+          "duration_ms": 1785
+        },
+        {
+          "index": 1,
+          "text": "かみつに含まれる複雑な糖を、",
+          "start_ms": 24526,
+          "end_ms": 27681,
+          "duration_ms": 3155
+        },
+        {
+          "index": 2,
+          "text": "消化しやすい形に分解していくのです。",
+          "start_ms": 27931,
+          "end_ms": 31875,
+          "duration_ms": 3944
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "ないきんはちはこのかみつを、すの中にあるろっかくけいの小さな部屋（ハニカム）に一滴ずつ詰めていきます。",
+      "start_ms": 32375,
+      "end_ms": 41872,
+      "duration_ms": 9497,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "ないきんはちはこのかみつを、",
+          "start_ms": 32375,
+          "end_ms": 35286,
+          "duration_ms": 2911
+        },
+        {
+          "index": 1,
+          "text": "すの中にあるろっかくけいの小さな部屋（ハニカム）に一滴ずつ詰めていきます。",
+          "start_ms": 35536,
+          "end_ms": 41872,
+          "duration_ms": 6336
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "この時点のかみつは、すいぶんがたくさん含まれていて、まだサラサラしています。",
+      "start_ms": 42372,
+      "end_ms": 50665,
+      "duration_ms": 8293,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "この時点のかみつは、",
+          "start_ms": 42372,
+          "end_ms": 44621,
+          "duration_ms": 2249
+        },
+        {
+          "index": 1,
+          "text": "すいぶんがたくさん含まれていて、",
+          "start_ms": 44871,
+          "end_ms": 47968,
+          "duration_ms": 3097
+        },
+        {
+          "index": 2,
+          "text": "まだサラサラしています。",
+          "start_ms": 48218,
+          "end_ms": 50665,
+          "duration_ms": 2447
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "これではすぐに腐ってしまうはずだと考える人もいるでしょう。",
+      "start_ms": 51165,
+      "end_ms": 56665,
+      "duration_ms": 5500,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "これではすぐに腐ってしまうはずだと考える人もいるでしょう。",
+          "start_ms": 51165,
+          "end_ms": 56665,
+          "duration_ms": 5500
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "しかし、ミツバチたちはすいぶんを減らす工夫をしているので、長く保存できるハチミツになるのです。",
+      "start_ms": 57165,
+      "end_ms": 67618,
+      "duration_ms": 10453,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "しかし、",
+          "start_ms": 57165,
+          "end_ms": 58660,
+          "duration_ms": 1495
+        },
+        {
+          "index": 1,
+          "text": "ミツバチたちはすいぶんを減らす工夫をしているので、",
+          "start_ms": 58910,
+          "end_ms": 63447,
+          "duration_ms": 4537
+        },
+        {
+          "index": 2,
+          "text": "長く保存できるハチミツになるのです。",
+          "start_ms": 63697,
+          "end_ms": 67618,
+          "duration_ms": 3921
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "ないきんはちたちは、羽を激しくパタパタと動かしてすの中の空気を送ります。",
+      "start_ms": 68118,
+      "end_ms": 76222,
+      "duration_ms": 8104,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "ないきんはちたちは、",
+          "start_ms": 68118,
+          "end_ms": 70228,
+          "duration_ms": 2110
+        },
+        {
+          "index": 1,
+          "text": "羽を激しくパタパタと動かしてすの中の空気を送ります。",
+          "start_ms": 70478,
+          "end_ms": 76222,
+          "duration_ms": 5744
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "その風によって、かみつの中のすいぶんが少しずつ蒸発していきます。",
+      "start_ms": 76722,
+      "end_ms": 84176,
+      "duration_ms": 7454,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "その風によって、",
+          "start_ms": 76722,
+          "end_ms": 78832,
+          "duration_ms": 2110
+        },
+        {
+          "index": 1,
+          "text": "かみつの中のすいぶんが少しずつ蒸発していきます。",
+          "start_ms": 79082,
+          "end_ms": 84176,
+          "duration_ms": 5094
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "こうしてぎょうしゅくが進むと、糖分の割合が高くなっていきます。",
+      "start_ms": 84676,
+      "end_ms": 91410,
+      "duration_ms": 6734,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "こうしてぎょうしゅくが進むと、",
+          "start_ms": 84676,
+          "end_ms": 87668,
+          "duration_ms": 2992
+        },
+        {
+          "index": 1,
+          "text": "糖分の割合が高くなっていきます。",
+          "start_ms": 87918,
+          "end_ms": 91410,
+          "duration_ms": 3492
+        }
+      ]
+    }
+  ]
+}

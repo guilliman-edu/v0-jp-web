@@ -1,0 +1,268 @@
+{
+  "audio_file": "b2.1-s4-onigiri-nombres-historia-c02.wav",
+  "sample_rate": 44100,
+  "pause_ms": 500,
+  "total_duration_ms": 70743,
+  "sentences": [
+    {
+      "index": 0,
+      "text": "だいにしょう　むかしのおにぎり",
+      "start_ms": 0,
+      "end_ms": 2488,
+      "duration_ms": 2488,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "だいにしょう　むかしのおにぎり",
+          "start_ms": 0,
+          "end_ms": 2488,
+          "duration_ms": 2488
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "おにぎりは、いつからあったのか、はっきりしていません。",
+      "start_ms": 2988,
+      "end_ms": 8977,
+      "duration_ms": 5989,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "おにぎりは、",
+          "start_ms": 2988,
+          "end_ms": 4454,
+          "duration_ms": 1466
+        },
+        {
+          "index": 1,
+          "text": "いつからあったのか、",
+          "start_ms": 4704,
+          "end_ms": 6704,
+          "duration_ms": 2000
+        },
+        {
+          "index": 2,
+          "text": "はっきりしていません。",
+          "start_ms": 6954,
+          "end_ms": 8977,
+          "duration_ms": 2023
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "にほんでこめを作るようになってから、人は作ったこめを手でまとめていたと考えられています。",
+      "start_ms": 9477,
+      "end_ms": 17582,
+      "duration_ms": 8105,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "にほんでこめを作るようになってから、",
+          "start_ms": 9477,
+          "end_ms": 12441,
+          "duration_ms": 2964
+        },
+        {
+          "index": 1,
+          "text": "人は作ったこめを手でまとめていたと考えられています。",
+          "start_ms": 12691,
+          "end_ms": 17582,
+          "duration_ms": 4891
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "にほんのあるばしょでは、にせん年前のこめが出たこともあります。",
+      "start_ms": 18082,
+      "end_ms": 23598,
+      "duration_ms": 5516,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "にほんのあるばしょでは、",
+          "start_ms": 18082,
+          "end_ms": 20117,
+          "duration_ms": 2035
+        },
+        {
+          "index": 1,
+          "text": "にせん年前のこめが出たこともあります。",
+          "start_ms": 20367,
+          "end_ms": 23598,
+          "duration_ms": 3231
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "手で作ったのではなく、ほかのしゅだんで作られたと考えられているものもあります。",
+      "start_ms": 24098,
+      "end_ms": 31077,
+      "duration_ms": 6979,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "手で作ったのではなく、",
+          "start_ms": 24098,
+          "end_ms": 26319,
+          "duration_ms": 2221
+        },
+        {
+          "index": 1,
+          "text": "ほかのしゅだんで作られたと考えられているものもあります。",
+          "start_ms": 26569,
+          "end_ms": 31077,
+          "duration_ms": 4508
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "そして、それを「むかしのおにぎりのしょうこ」と言っています。",
+      "start_ms": 31577,
+      "end_ms": 36896,
+      "duration_ms": 5319,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "そして、",
+          "start_ms": 31577,
+          "end_ms": 32846,
+          "duration_ms": 1269
+        },
+        {
+          "index": 1,
+          "text": "それを「むかしのおにぎりのしょうこ」と言っています。",
+          "start_ms": 33096,
+          "end_ms": 36896,
+          "duration_ms": 3800
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "このこめについては、人によって違う説明をしています。",
+      "start_ms": 37396,
+      "end_ms": 43050,
+      "duration_ms": 5654,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "このこめについては、",
+          "start_ms": 37396,
+          "end_ms": 39442,
+          "duration_ms": 2046
+        },
+        {
+          "index": 1,
+          "text": "人によって違う説明をしています。",
+          "start_ms": 39692,
+          "end_ms": 43050,
+          "duration_ms": 3358
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "大切なのは、こめを手でまとめて持ちやすくすることを、にほんではとてもむかしからやっていることです。",
+      "start_ms": 43550,
+      "end_ms": 52813,
+      "duration_ms": 9263,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "大切なのは、",
+          "start_ms": 43550,
+          "end_ms": 45283,
+          "duration_ms": 1733
+        },
+        {
+          "index": 1,
+          "text": "こめを手でまとめて持ちやすくすることを、",
+          "start_ms": 45533,
+          "end_ms": 48868,
+          "duration_ms": 3335
+        },
+        {
+          "index": 2,
+          "text": "にほんではとてもむかしからやっていることです。",
+          "start_ms": 49118,
+          "end_ms": 52813,
+          "duration_ms": 3695
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "むかしの本には、にほんごで「にぎりいい」と書かれたことばが出ています。",
+      "start_ms": 53313,
+      "end_ms": 59304,
+      "duration_ms": 5991,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "むかしの本には、",
+          "start_ms": 53313,
+          "end_ms": 55208,
+          "duration_ms": 1895
+        },
+        {
+          "index": 1,
+          "text": "にほんごで「にぎりいい」と書かれたことばが出ています。",
+          "start_ms": 55458,
+          "end_ms": 59304,
+          "duration_ms": 3846
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "人はたべものを持って会い、こめをみんなで食べていました。",
+      "start_ms": 59804,
+      "end_ms": 65563,
+      "duration_ms": 5759,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "人はたべものを持って会い、",
+          "start_ms": 59804,
+          "end_ms": 62640,
+          "duration_ms": 2836
+        },
+        {
+          "index": 1,
+          "text": "こめをみんなで食べていました。",
+          "start_ms": 62890,
+          "end_ms": 65563,
+          "duration_ms": 2673
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "その使い方は、とてもみじかなものでした。",
+      "start_ms": 66063,
+      "end_ms": 70743,
+      "duration_ms": 4680,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "その使い方は、",
+          "start_ms": 66063,
+          "end_ms": 67982,
+          "duration_ms": 1919
+        },
+        {
+          "index": 1,
+          "text": "とてもみじかなものでした。",
+          "start_ms": 68232,
+          "end_ms": 70743,
+          "duration_ms": 2511
+        }
+      ]
+    }
+  ]
+}

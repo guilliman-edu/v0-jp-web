@@ -1,0 +1,173 @@
+{
+  "audio_file": "a2.2-s3-nihon-no-tatami-c02-slow.wav",
+  "sample_rate": 44100,
+  "pause_ms": 500,
+  "total_duration_ms": 44609,
+  "sentences": [
+    {
+      "index": 0,
+      "text": "たたみのれきし",
+      "start_ms": 0,
+      "end_ms": 2139,
+      "duration_ms": 2139,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "たたみのれきし",
+          "start_ms": 0,
+          "end_ms": 2139,
+          "duration_ms": 2139
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "にほんでは、むかしからたたみがあります。",
+      "start_ms": 2639,
+      "end_ms": 7702,
+      "duration_ms": 5063,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "にほんでは、",
+          "start_ms": 2639,
+          "end_ms": 4442,
+          "duration_ms": 1803
+        },
+        {
+          "index": 1,
+          "text": "むかしからたたみがあります。",
+          "start_ms": 4692,
+          "end_ms": 7702,
+          "duration_ms": 3010
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "むかしのたたみはいまとちがいました。",
+      "start_ms": 8202,
+      "end_ms": 12373,
+      "duration_ms": 4171,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "むかしのたたみはいまとちがいました。",
+          "start_ms": 8202,
+          "end_ms": 12373,
+          "duration_ms": 4171
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "ひとびとはたたみをはこんでつかっていました。",
+      "start_ms": 12873,
+      "end_ms": 17358,
+      "duration_ms": 4485,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "ひとびとはたたみをはこんでつかっていました。",
+          "start_ms": 12873,
+          "end_ms": 17358,
+          "duration_ms": 4485
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "おかねもちのいえのへやにありました。",
+      "start_ms": 17858,
+      "end_ms": 21472,
+      "duration_ms": 3614,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "おかねもちのいえのへやにありました。",
+          "start_ms": 17858,
+          "end_ms": 21472,
+          "duration_ms": 3614
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "その後、たたみをつかうひとがおおくなりました。",
+      "start_ms": 21972,
+      "end_ms": 27719,
+      "duration_ms": 5747,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "その後、",
+          "start_ms": 21972,
+          "end_ms": 23693,
+          "duration_ms": 1721
+        },
+        {
+          "index": 1,
+          "text": "たたみをつかうひとがおおくなりました。",
+          "start_ms": 23943,
+          "end_ms": 27719,
+          "duration_ms": 3776
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "おちゃをするひともふえました。",
+      "start_ms": 28219,
+      "end_ms": 31287,
+      "duration_ms": 3068,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "おちゃをするひともふえました。",
+          "start_ms": 28219,
+          "end_ms": 31287,
+          "duration_ms": 3068
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "たたみをつくるせんもんのひとやみせもでました。",
+      "start_ms": 31787,
+      "end_ms": 36132,
+      "duration_ms": 4345,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "たたみをつくるせんもんのひとやみせもでました。",
+          "start_ms": 31787,
+          "end_ms": 36132,
+          "duration_ms": 4345
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "ようふうのいえがおおくなりましたが、たたみはいまもにほんのへやにあります。",
+      "start_ms": 36632,
+      "end_ms": 44609,
+      "duration_ms": 7977,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "ようふうのいえがおおくなりましたが、",
+          "start_ms": 36632,
+          "end_ms": 40130,
+          "duration_ms": 3498
+        },
+        {
+          "index": 1,
+          "text": "たたみはいまもにほんのへやにあります。",
+          "start_ms": 40380,
+          "end_ms": 44609,
+          "duration_ms": 4229
+        }
+      ]
+    }
+  ]
+}

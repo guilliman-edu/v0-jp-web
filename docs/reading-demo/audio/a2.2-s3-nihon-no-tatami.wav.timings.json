@@ -2,52 +2,52 @@
   "audio_file": "a2.2-s3-nihon-no-tatami.wav",
   "sample_rate": 44100,
   "pause_ms": 500,
-  "total_duration_ms": 128194,
+  "total_duration_ms": 127847,
   "sentences": [
     {
       "index": 0,
       "text": "にほんのたたみ",
       "start_ms": 0,
-      "end_ms": 1889,
-      "duration_ms": 1889,
+      "end_ms": 1901,
+      "duration_ms": 1901,
       "clauses": [
         {
           "index": 0,
           "text": "にほんのたたみ",
           "start_ms": 0,
-          "end_ms": 1889,
-          "duration_ms": 1889
+          "end_ms": 1901,
+          "duration_ms": 1901
         }
       ]
     },
     {
       "index": 1,
       "text": "たたみはにほんのいえにあります。",
-      "start_ms": 2389,
-      "end_ms": 5648,
-      "duration_ms": 3259,
+      "start_ms": 2401,
+      "end_ms": 5579,
+      "duration_ms": 3178,
       "clauses": [
         {
           "index": 0,
           "text": "たたみはにほんのいえにあります。",
-          "start_ms": 2389,
-          "end_ms": 5648,
-          "duration_ms": 3259
+          "start_ms": 2401,
+          "end_ms": 5579,
+          "duration_ms": 3178
         }
       ]
     },
     {
       "index": 2,
       "text": "にほんのせいかつでとてもたいせつです。",
-      "start_ms": 6148,
-      "end_ms": 9872,
+      "start_ms": 6079,
+      "end_ms": 9803,
       "duration_ms": 3724,
       "clauses": [
         {
           "index": 0,
           "text": "にほんのせいかつでとてもたいせつです。",
-          "start_ms": 6148,
-          "end_ms": 9872,
+          "start_ms": 6079,
+          "end_ms": 9803,
           "duration_ms": 3724
         }
       ]
@@ -55,22 +55,22 @@
     {
       "index": 3,
       "text": "れきしがながくて、つくりかたもとくべつです。",
-      "start_ms": 10372,
-      "end_ms": 15377,
-      "duration_ms": 5005,
+      "start_ms": 10303,
+      "end_ms": 15366,
+      "duration_ms": 5063,
       "clauses": [
         {
           "index": 0,
           "text": "れきしがながくて、",
-          "start_ms": 10372,
-          "end_ms": 12436,
-          "duration_ms": 2064
+          "start_ms": 10303,
+          "end_ms": 12425,
+          "duration_ms": 2122
         },
         {
           "index": 1,
           "text": "つくりかたもとくべつです。",
-          "start_ms": 12686,
-          "end_ms": 15377,
+          "start_ms": 12675,
+          "end_ms": 15366,
           "duration_ms": 2691
         }
       ]
@@ -78,226 +78,226 @@
     {
       "index": 4,
       "text": "きょうは、たたみのれきしとつくりかた、そしていまとしょうらいのことをせつめいします。",
-      "start_ms": 15877,
-      "end_ms": 24623,
-      "duration_ms": 8746,
+      "start_ms": 15866,
+      "end_ms": 24507,
+      "duration_ms": 8641,
       "clauses": [
         {
           "index": 0,
           "text": "きょうは、",
-          "start_ms": 15877,
-          "end_ms": 17163,
-          "duration_ms": 1286
+          "start_ms": 15866,
+          "end_ms": 17070,
+          "duration_ms": 1204
         },
         {
           "index": 1,
           "text": "たたみのれきしとつくりかた、",
-          "start_ms": 17413,
-          "end_ms": 20115,
-          "duration_ms": 2702
+          "start_ms": 17320,
+          "end_ms": 20034,
+          "duration_ms": 2714
         },
         {
           "index": 2,
           "text": "そしていまとしょうらいのことをせつめいします。",
-          "start_ms": 20365,
-          "end_ms": 24623,
-          "duration_ms": 4258
+          "start_ms": 20284,
+          "end_ms": 24507,
+          "duration_ms": 4223
         }
       ]
     },
     {
       "index": 5,
       "text": "にほんでは、むかしからたたみがあります。",
-      "start_ms": 25123,
-      "end_ms": 29756,
-      "duration_ms": 4633,
+      "start_ms": 25007,
+      "end_ms": 29570,
+      "duration_ms": 4563,
       "clauses": [
         {
           "index": 0,
           "text": "にほんでは、",
-          "start_ms": 25123,
-          "end_ms": 26711,
-          "duration_ms": 1588
+          "start_ms": 25007,
+          "end_ms": 26606,
+          "duration_ms": 1599
         },
         {
           "index": 1,
           "text": "むかしからたたみがあります。",
-          "start_ms": 26961,
-          "end_ms": 29756,
-          "duration_ms": 2795
+          "start_ms": 26856,
+          "end_ms": 29570,
+          "duration_ms": 2714
         }
       ]
     },
     {
       "index": 6,
       "text": "むかしのたたみはいまとちがいました。",
-      "start_ms": 30256,
-      "end_ms": 33980,
+      "start_ms": 30070,
+      "end_ms": 33794,
       "duration_ms": 3724,
       "clauses": [
         {
           "index": 0,
           "text": "むかしのたたみはいまとちがいました。",
-          "start_ms": 30256,
-          "end_ms": 33980,
+          "start_ms": 30070,
+          "end_ms": 33794,
           "duration_ms": 3724
         }
       ]
     },
     {
       "index": 7,
-      "text": "ひとびとはたたみをうんでつかっていました。",
-      "start_ms": 34480,
-      "end_ms": 38459,
-      "duration_ms": 3979,
+      "text": "ひとびとはたたみをはこんでつかっていました。",
+      "start_ms": 34294,
+      "end_ms": 38343,
+      "duration_ms": 4049,
       "clauses": [
         {
           "index": 0,
-          "text": "ひとびとはたたみをうんでつかっていました。",
-          "start_ms": 34480,
-          "end_ms": 38459,
-          "duration_ms": 3979
+          "text": "ひとびとはたたみをはこんでつかっていました。",
+          "start_ms": 34294,
+          "end_ms": 38343,
+          "duration_ms": 4049
         }
       ]
     },
     {
       "index": 8,
       "text": "おかねもちのいえのへやにありました。",
-      "start_ms": 38959,
-      "end_ms": 42230,
-      "duration_ms": 3271,
+      "start_ms": 38843,
+      "end_ms": 42102,
+      "duration_ms": 3259,
       "clauses": [
         {
           "index": 0,
           "text": "おかねもちのいえのへやにありました。",
-          "start_ms": 38959,
-          "end_ms": 42230,
-          "duration_ms": 3271
+          "start_ms": 38843,
+          "end_ms": 42102,
+          "duration_ms": 3259
         }
       ]
     },
     {
       "index": 9,
       "text": "その後、たたみをつかうひとがおおくなりました。",
-      "start_ms": 42730,
-      "end_ms": 48036,
-      "duration_ms": 5306,
+      "start_ms": 42602,
+      "end_ms": 47839,
+      "duration_ms": 5237,
       "clauses": [
         {
           "index": 0,
           "text": "その後、",
-          "start_ms": 42730,
-          "end_ms": 44329,
-          "duration_ms": 1599
+          "start_ms": 42602,
+          "end_ms": 44155,
+          "duration_ms": 1553
         },
         {
           "index": 1,
           "text": "たたみをつかうひとがおおくなりました。",
-          "start_ms": 44579,
-          "end_ms": 48036,
-          "duration_ms": 3457
+          "start_ms": 44405,
+          "end_ms": 47839,
+          "duration_ms": 3434
         }
       ]
     },
     {
       "index": 10,
-      "text": "おちゃをするひともおえました。",
-      "start_ms": 48536,
-      "end_ms": 51354,
-      "duration_ms": 2818,
+      "text": "おちゃをするひともふえました。",
+      "start_ms": 48339,
+      "end_ms": 51134,
+      "duration_ms": 2795,
       "clauses": [
         {
           "index": 0,
-          "text": "おちゃをするひともおえました。",
-          "start_ms": 48536,
-          "end_ms": 51354,
-          "duration_ms": 2818
+          "text": "おちゃをするひともふえました。",
+          "start_ms": 48339,
+          "end_ms": 51134,
+          "duration_ms": 2795
         }
       ]
     },
     {
       "index": 11,
       "text": "たたみをつくるせんもんのひとやみせもでました。",
-      "start_ms": 51854,
-      "end_ms": 55706,
-      "duration_ms": 3852,
+      "start_ms": 51634,
+      "end_ms": 55509,
+      "duration_ms": 3875,
       "clauses": [
         {
           "index": 0,
           "text": "たたみをつくるせんもんのひとやみせもでました。",
-          "start_ms": 51854,
-          "end_ms": 55706,
-          "duration_ms": 3852
+          "start_ms": 51634,
+          "end_ms": 55509,
+          "duration_ms": 3875
         }
       ]
     },
     {
       "index": 12,
       "text": "ようふうのいえがおおくなりましたが、たたみはいまもにほんのへやにあります。",
-      "start_ms": 56206,
-      "end_ms": 63416,
-      "duration_ms": 7210,
+      "start_ms": 56009,
+      "end_ms": 63289,
+      "duration_ms": 7280,
       "clauses": [
         {
           "index": 0,
           "text": "ようふうのいえがおおくなりましたが、",
-          "start_ms": 56206,
-          "end_ms": 59373,
-          "duration_ms": 3167
+          "start_ms": 56009,
+          "end_ms": 59234,
+          "duration_ms": 3225
         },
         {
           "index": 1,
           "text": "たたみはいまもにほんのへやにあります。",
-          "start_ms": 59623,
-          "end_ms": 63416,
-          "duration_ms": 3793
+          "start_ms": 59484,
+          "end_ms": 63289,
+          "duration_ms": 3805
         }
       ]
     },
     {
       "index": 13,
       "text": "たたみは三つのぶぶんでできています。",
-      "start_ms": 63916,
-      "end_ms": 67605,
-      "duration_ms": 3689,
+      "start_ms": 63789,
+      "end_ms": 67408,
+      "duration_ms": 3619,
       "clauses": [
         {
           "index": 0,
           "text": "たたみは三つのぶぶんでできています。",
-          "start_ms": 63916,
-          "end_ms": 67605,
-          "duration_ms": 3689
+          "start_ms": 63789,
+          "end_ms": 67408,
+          "duration_ms": 3619
         }
       ]
     },
     {
       "index": 14,
       "text": "ひとつめはたたみおもてです。",
-      "start_ms": 68105,
-      "end_ms": 71074,
-      "duration_ms": 2969,
+      "start_ms": 67908,
+      "end_ms": 70819,
+      "duration_ms": 2911,
       "clauses": [
         {
           "index": 0,
           "text": "ひとつめはたたみおもてです。",
-          "start_ms": 68105,
-          "end_ms": 71074,
-          "duration_ms": 2969
+          "start_ms": 67908,
+          "end_ms": 70819,
+          "duration_ms": 2911
         }
       ]
     },
     {
       "index": 15,
       "text": "ひとがさわるところです。",
-      "start_ms": 71574,
-      "end_ms": 74056,
+      "start_ms": 71319,
+      "end_ms": 73801,
       "duration_ms": 2482,
       "clauses": [
         {
           "index": 0,
           "text": "ひとがさわるところです。",
-          "start_ms": 71574,
-          "end_ms": 74056,
+          "start_ms": 71319,
+          "end_ms": 73801,
           "duration_ms": 2482
         }
       ]
@@ -305,31 +305,31 @@
     {
       "index": 16,
       "text": "いぐさでつくっています。",
-      "start_ms": 74556,
-      "end_ms": 76945,
-      "duration_ms": 2389,
+      "start_ms": 74301,
+      "end_ms": 76713,
+      "duration_ms": 2412,
       "clauses": [
         {
           "index": 0,
           "text": "いぐさでつくっています。",
-          "start_ms": 74556,
-          "end_ms": 76945,
-          "duration_ms": 2389
+          "start_ms": 74301,
+          "end_ms": 76713,
+          "duration_ms": 2412
         }
       ]
     },
     {
       "index": 17,
       "text": "ふたつめはたたみどこです。",
-      "start_ms": 77445,
-      "end_ms": 80275,
+      "start_ms": 77213,
+      "end_ms": 80043,
       "duration_ms": 2830,
       "clauses": [
         {
           "index": 0,
           "text": "ふたつめはたたみどこです。",
-          "start_ms": 77445,
-          "end_ms": 80275,
+          "start_ms": 77213,
+          "end_ms": 80043,
           "duration_ms": 2830
         }
       ]
@@ -337,190 +337,190 @@
     {
       "index": 18,
       "text": "たたみのなかにあるたいせつなぶぶんです。",
-      "start_ms": 80775,
-      "end_ms": 84348,
-      "duration_ms": 3573,
+      "start_ms": 80543,
+      "end_ms": 84093,
+      "duration_ms": 3550,
       "clauses": [
         {
           "index": 0,
           "text": "たたみのなかにあるたいせつなぶぶんです。",
-          "start_ms": 80775,
-          "end_ms": 84348,
-          "duration_ms": 3573
+          "start_ms": 80543,
+          "end_ms": 84093,
+          "duration_ms": 3550
         }
       ]
     },
     {
       "index": 19,
       "text": "みっつめはたたみべりです。",
-      "start_ms": 84848,
-      "end_ms": 87504,
-      "duration_ms": 2656,
+      "start_ms": 84593,
+      "end_ms": 87237,
+      "duration_ms": 2644,
       "clauses": [
         {
           "index": 0,
           "text": "みっつめはたたみべりです。",
-          "start_ms": 84848,
-          "end_ms": 87504,
-          "duration_ms": 2656
+          "start_ms": 84593,
+          "end_ms": 87237,
+          "duration_ms": 2644
         }
       ]
     },
     {
       "index": 20,
       "text": "たたみのながいへんにあるぬのです。",
-      "start_ms": 88004,
-      "end_ms": 91008,
-      "duration_ms": 3004,
+      "start_ms": 87737,
+      "end_ms": 90718,
+      "duration_ms": 2981,
       "clauses": [
         {
           "index": 0,
           "text": "たたみのながいへんにあるぬのです。",
-          "start_ms": 88004,
-          "end_ms": 91008,
-          "duration_ms": 3004
+          "start_ms": 87737,
+          "end_ms": 90718,
+          "duration_ms": 2981
         }
       ]
     },
     {
       "index": 21,
       "text": "いろやがらがいろいろあります。",
-      "start_ms": 91508,
-      "end_ms": 94280,
-      "duration_ms": 2772,
+      "start_ms": 91218,
+      "end_ms": 94036,
+      "duration_ms": 2818,
       "clauses": [
         {
           "index": 0,
           "text": "いろやがらがいろいろあります。",
-          "start_ms": 91508,
-          "end_ms": 94280,
-          "duration_ms": 2772
+          "start_ms": 91218,
+          "end_ms": 94036,
+          "duration_ms": 2818
         }
       ]
     },
     {
       "index": 22,
       "text": "いまはむかしよりたたみのへやがすくなくなりました。",
-      "start_ms": 94780,
-      "end_ms": 99444,
-      "duration_ms": 4664,
+      "start_ms": 94536,
+      "end_ms": 99247,
+      "duration_ms": 4711,
       "clauses": [
         {
           "index": 0,
           "text": "いまはむかしよりたたみのへやがすくなくなりました。",
-          "start_ms": 94780,
-          "end_ms": 99444,
-          "duration_ms": 4664
+          "start_ms": 94536,
+          "end_ms": 99247,
+          "duration_ms": 4711
         }
       ]
     },
     {
       "index": 23,
       "text": "でも、たたみはにほんのきこうにあっています。",
-      "start_ms": 99944,
-      "end_ms": 104751,
-      "duration_ms": 4807,
+      "start_ms": 99747,
+      "end_ms": 104495,
+      "duration_ms": 4748,
       "clauses": [
         {
           "index": 0,
           "text": "でも、",
-          "start_ms": 99944,
-          "end_ms": 100928,
-          "duration_ms": 984
+          "start_ms": 99747,
+          "end_ms": 100742,
+          "duration_ms": 995
         },
         {
           "index": 1,
           "text": "たたみはにほんのきこうにあっています。",
-          "start_ms": 101178,
-          "end_ms": 104751,
-          "duration_ms": 3573
+          "start_ms": 100992,
+          "end_ms": 104495,
+          "duration_ms": 3503
         }
       ]
     },
     {
       "index": 24,
       "text": "なつは涼しく、ふゆはあたたかいです。",
-      "start_ms": 105251,
-      "end_ms": 110023,
-      "duration_ms": 4772,
+      "start_ms": 104995,
+      "end_ms": 109756,
+      "duration_ms": 4761,
       "clauses": [
         {
           "index": 0,
           "text": "なつは涼しく、",
-          "start_ms": 105251,
-          "end_ms": 107303,
-          "duration_ms": 2052
+          "start_ms": 104995,
+          "end_ms": 107024,
+          "duration_ms": 2029
         },
         {
           "index": 1,
           "text": "ふゆはあたたかいです。",
-          "start_ms": 107553,
-          "end_ms": 110023,
-          "duration_ms": 2470
+          "start_ms": 107274,
+          "end_ms": 109756,
+          "duration_ms": 2482
         }
       ]
     },
     {
       "index": 25,
       "text": "たたみのへやでやすむこともできます。",
-      "start_ms": 110523,
-      "end_ms": 113875,
-      "duration_ms": 3352,
+      "start_ms": 110256,
+      "end_ms": 113562,
+      "duration_ms": 3306,
       "clauses": [
         {
           "index": 0,
           "text": "たたみのへやでやすむこともできます。",
-          "start_ms": 110523,
-          "end_ms": 113875,
-          "duration_ms": 3352
+          "start_ms": 110256,
+          "end_ms": 113562,
+          "duration_ms": 3306
         }
       ]
     },
     {
       "index": 26,
       "text": "いまのたたみはいろやデザインがすてきになりました。",
-      "start_ms": 114375,
-      "end_ms": 119004,
-      "duration_ms": 4629,
+      "start_ms": 114062,
+      "end_ms": 118633,
+      "duration_ms": 4571,
       "clauses": [
         {
           "index": 0,
           "text": "いまのたたみはいろやデザインがすてきになりました。",
-          "start_ms": 114375,
-          "end_ms": 119004,
-          "duration_ms": 4629
+          "start_ms": 114062,
+          "end_ms": 118633,
+          "duration_ms": 4571
         }
       ]
     },
     {
       "index": 27,
       "text": "たたみはにほんのたいせつなぶんかです。",
-      "start_ms": 119504,
-      "end_ms": 123216,
-      "duration_ms": 3712,
+      "start_ms": 119133,
+      "end_ms": 122892,
+      "duration_ms": 3759,
       "clauses": [
         {
           "index": 0,
           "text": "たたみはにほんのたいせつなぶんかです。",
-          "start_ms": 119504,
-          "end_ms": 123216,
-          "duration_ms": 3712
+          "start_ms": 119133,
+          "end_ms": 122892,
+          "duration_ms": 3759
         }
       ]
     },
     {
       "index": 28,
       "text": "これからもたたみのあるくらしをたいせつにしたいです。",
-      "start_ms": 123716,
-      "end_ms": 128194,
-      "duration_ms": 4478,
+      "start_ms": 123392,
+      "end_ms": 127847,
+      "duration_ms": 4455,
       "clauses": [
         {
           "index": 0,
           "text": "これからもたたみのあるくらしをたいせつにしたいです。",
-          "start_ms": 123716,
-          "end_ms": 128194,
-          "duration_ms": 4478
+          "start_ms": 123392,
+          "end_ms": 127847,
+          "duration_ms": 4455
         }
       ]
     }

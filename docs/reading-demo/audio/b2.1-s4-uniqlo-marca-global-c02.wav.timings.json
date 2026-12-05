@@ -1,0 +1,162 @@
+{
+  "audio_file": "b2.1-s4-uniqlo-marca-global-c02.wav",
+  "sample_rate": 44100,
+  "pause_ms": 500,
+  "total_duration_ms": 44200,
+  "sentences": [
+    {
+      "index": 0,
+      "text": "だいにしょう　にせんにじゅうろく年のけっか",
+      "start_ms": 0,
+      "end_ms": 3300,
+      "duration_ms": 3300,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "だいにしょう　にせんにじゅうろく年のけっか",
+          "start_ms": 0,
+          "end_ms": 3300,
+          "duration_ms": 3300
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "にせんにじゅうろく年10月8日、ファーストリテイリングは、にせんにじゅうろく年8月までの1ねんかんのけっかをはっぴょうしました。",
+      "start_ms": 3800,
+      "end_ms": 15106,
+      "duration_ms": 11306,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "にせんにじゅうろく年10月8日、",
+          "start_ms": 3800,
+          "end_ms": 7042,
+          "duration_ms": 3242
+        },
+        {
+          "index": 1,
+          "text": "ファーストリテイリングは、",
+          "start_ms": 7292,
+          "end_ms": 9396,
+          "duration_ms": 2104
+        },
+        {
+          "index": 2,
+          "text": "にせんにじゅうろく年8月までの1ねんかんのけっかをはっぴょうしました。",
+          "start_ms": 9646,
+          "end_ms": 15106,
+          "duration_ms": 5460
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "かいしゃぜんたいのうりあげは3ちょうきゅうせんろっぴゃくさんじゅうさんおく円で、前の年より16.",
+      "start_ms": 15606,
+      "end_ms": 23490,
+      "duration_ms": 7884,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "かいしゃぜんたいのうりあげは3ちょうきゅうせんろっぴゃくさんじゅうさんおく円で、",
+          "start_ms": 15606,
+          "end_ms": 21008,
+          "duration_ms": 5402
+        },
+        {
+          "index": 1,
+          "text": "前の年より16.",
+          "start_ms": 21258,
+          "end_ms": 23490,
+          "duration_ms": 2232
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "6％増えました。",
+      "start_ms": 23990,
+      "end_ms": 25746,
+      "duration_ms": 1756,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "6％増えました。",
+          "start_ms": 23990,
+          "end_ms": 25746,
+          "duration_ms": 1756
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "りえきも30.",
+      "start_ms": 26246,
+      "end_ms": 28072,
+      "duration_ms": 1826,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "りえきも30.",
+          "start_ms": 26246,
+          "end_ms": 28072,
+          "duration_ms": 1826
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "4％増えて、5年続けて今までで一番いいけっかになりました。",
+      "start_ms": 28572,
+      "end_ms": 34924,
+      "duration_ms": 6352,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "4％増えて、",
+          "start_ms": 28572,
+          "end_ms": 29957,
+          "duration_ms": 1385
+        },
+        {
+          "index": 1,
+          "text": "5年続けて今までで一番いいけっかになりました。",
+          "start_ms": 30207,
+          "end_ms": 34924,
+          "duration_ms": 4717
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "はっぴょうでは、ユニクロはにほんでもかいがいでも、すべてのちいきでうりあげとりえきが増えました。",
+      "start_ms": 35424,
+      "end_ms": 44200,
+      "duration_ms": 8776,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "はっぴょうでは、",
+          "start_ms": 35424,
+          "end_ms": 37099,
+          "duration_ms": 1675
+        },
+        {
+          "index": 1,
+          "text": "ユニクロはにほんでもかいがいでも、",
+          "start_ms": 37349,
+          "end_ms": 40243,
+          "duration_ms": 2894
+        },
+        {
+          "index": 2,
+          "text": "すべてのちいきでうりあげとりえきが増えました。",
+          "start_ms": 40493,
+          "end_ms": 44200,
+          "duration_ms": 3707
+        }
+      ]
+    }
+  ]
+}

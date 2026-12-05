@@ -1,0 +1,268 @@
+{
+  "audio_file": "b2.1-s4-onigiri-nombres-historia-c04.wav",
+  "sample_rate": 44100,
+  "pause_ms": 500,
+  "total_duration_ms": 64426,
+  "sentences": [
+    {
+      "index": 0,
+      "text": "だいよんしょう　みんなで食べる",
+      "start_ms": 0,
+      "end_ms": 2395,
+      "duration_ms": 2395,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "だいよんしょう　みんなで食べる",
+          "start_ms": 0,
+          "end_ms": 2395,
+          "duration_ms": 2395
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "こめを作る仕事は、一人では終わりません。",
+      "start_ms": 2895,
+      "end_ms": 7505,
+      "duration_ms": 4610,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "こめを作る仕事は、",
+          "start_ms": 2895,
+          "end_ms": 5011,
+          "duration_ms": 2116
+        },
+        {
+          "index": 1,
+          "text": "一人では終わりません。",
+          "start_ms": 5261,
+          "end_ms": 7505,
+          "duration_ms": 2244
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "みんなでみずを集め、みんなで使います。",
+      "start_ms": 8005,
+      "end_ms": 12208,
+      "duration_ms": 4203,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "みんなでみずを集め、",
+          "start_ms": 8005,
+          "end_ms": 10028,
+          "duration_ms": 2023
+        },
+        {
+          "index": 1,
+          "text": "みんなで使います。",
+          "start_ms": 10278,
+          "end_ms": 12208,
+          "duration_ms": 1930
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "みずをまもるのも、こめをうえるのも、みんなの仕事です。",
+      "start_ms": 12708,
+      "end_ms": 18802,
+      "duration_ms": 6094,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "みずをまもるのも、",
+          "start_ms": 12708,
+          "end_ms": 14603,
+          "duration_ms": 1895
+        },
+        {
+          "index": 1,
+          "text": "こめをうえるのも、",
+          "start_ms": 14853,
+          "end_ms": 16598,
+          "duration_ms": 1745
+        },
+        {
+          "index": 2,
+          "text": "みんなの仕事です。",
+          "start_ms": 16848,
+          "end_ms": 18802,
+          "duration_ms": 1954
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "そして、作ったこめをみんなで食べるのに、とてもいいたべものが「おにぎり」です。",
+      "start_ms": 19302,
+      "end_ms": 26754,
+      "duration_ms": 7452,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "そして、",
+          "start_ms": 19302,
+          "end_ms": 20512,
+          "duration_ms": 1210
+        },
+        {
+          "index": 1,
+          "text": "作ったこめをみんなで食べるのに、",
+          "start_ms": 20762,
+          "end_ms": 23691,
+          "duration_ms": 2929
+        },
+        {
+          "index": 2,
+          "text": "とてもいいたべものが「おにぎり」です。",
+          "start_ms": 23941,
+          "end_ms": 26754,
+          "duration_ms": 2813
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "じしんのとき、にほんではよく「おにぎり」が出ます。",
+      "start_ms": 27254,
+      "end_ms": 32351,
+      "duration_ms": 5097,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "じしんのとき、",
+          "start_ms": 27254,
+          "end_ms": 28975,
+          "duration_ms": 1721
+        },
+        {
+          "index": 1,
+          "text": "にほんではよく「おにぎり」が出ます。",
+          "start_ms": 29225,
+          "end_ms": 32351,
+          "duration_ms": 3126
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "持ちやすく、作るのも楽で、食べるのに何も要りません。",
+      "start_ms": 32851,
+      "end_ms": 39374,
+      "duration_ms": 6523,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "持ちやすく、",
+          "start_ms": 32851,
+          "end_ms": 34398,
+          "duration_ms": 1547
+        },
+        {
+          "index": 1,
+          "text": "作るのも楽で、",
+          "start_ms": 34648,
+          "end_ms": 36485,
+          "duration_ms": 1837
+        },
+        {
+          "index": 2,
+          "text": "食べるのに何も要りません。",
+          "start_ms": 36735,
+          "end_ms": 39374,
+          "duration_ms": 2639
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "みんなにおにぎりを与えました。",
+      "start_ms": 39874,
+      "end_ms": 42501,
+      "duration_ms": 2627,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "みんなにおにぎりを与えました。",
+          "start_ms": 39874,
+          "end_ms": 42501,
+          "duration_ms": 2627
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "そのとき、人は人と人がつながることを知りました。",
+      "start_ms": 43001,
+      "end_ms": 48703,
+      "duration_ms": 5702,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "そのとき、",
+          "start_ms": 43001,
+          "end_ms": 44479,
+          "duration_ms": 1478
+        },
+        {
+          "index": 1,
+          "text": "人は人と人がつながることを知りました。",
+          "start_ms": 44729,
+          "end_ms": 48703,
+          "duration_ms": 3974
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "にせん年、にほんでは1月17日を「おむすびの日」にしました。",
+      "start_ms": 49203,
+      "end_ms": 55717,
+      "duration_ms": 6514,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "にせん年、",
+          "start_ms": 49203,
+          "end_ms": 50634,
+          "duration_ms": 1431
+        },
+        {
+          "index": 1,
+          "text": "にほんでは1月17日を「おむすびの日」にしました。",
+          "start_ms": 50884,
+          "end_ms": 55717,
+          "duration_ms": 4833
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "「おにぎり」ではなく「おむすび」というなまえを使ったのは、人と人がつながることを大切にしたからです。",
+      "start_ms": 56217,
+      "end_ms": 64426,
+      "duration_ms": 8209,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "「おにぎり」ではなく「おむすび」というなまえを使ったのは、",
+          "start_ms": 56217,
+          "end_ms": 60144,
+          "duration_ms": 3927
+        },
+        {
+          "index": 1,
+          "text": "人と人がつながることを大切にしたからです。",
+          "start_ms": 60394,
+          "end_ms": 64426,
+          "duration_ms": 4032
+        }
+      ]
+    }
+  ]
+}

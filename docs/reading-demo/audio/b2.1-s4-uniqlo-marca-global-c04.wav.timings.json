@@ -1,0 +1,137 @@
+{
+  "audio_file": "b2.1-s4-uniqlo-marca-global-c04.wav",
+  "sample_rate": 44100,
+  "pause_ms": 500,
+  "total_duration_ms": 35679,
+  "sentences": [
+    {
+      "index": 0,
+      "text": "だいよんしょう　べんりなふくと、はやりのふく",
+      "start_ms": 0,
+      "end_ms": 3358,
+      "duration_ms": 3358,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "だいよんしょう　べんりなふくと、はやりのふく",
+          "start_ms": 0,
+          "end_ms": 3358,
+          "duration_ms": 3358
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "にほんでは、よくのびる「ウルトラストレッチパンツ」や、なつの強いひざしからからだをまもる「UVカット」のふくなど、せいかつにべんりなふくがよく売れました。",
+      "start_ms": 3858,
+      "end_ms": 16927,
+      "duration_ms": 13069,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "にほんでは、",
+          "start_ms": 3858,
+          "end_ms": 5312,
+          "duration_ms": 1454
+        },
+        {
+          "index": 1,
+          "text": "よくのびる「ウルトラストレッチパンツ」や、",
+          "start_ms": 5562,
+          "end_ms": 8653,
+          "duration_ms": 3091
+        },
+        {
+          "index": 2,
+          "text": "なつの強いひざしからからだをまもる「UVカット」のふくなど、",
+          "start_ms": 8903,
+          "end_ms": 13295,
+          "duration_ms": 4392
+        },
+        {
+          "index": 3,
+          "text": "せいかつにべんりなふくがよく売れました。",
+          "start_ms": 13545,
+          "end_ms": 16927,
+          "duration_ms": 3382
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "また、はやりのかたちの「バレルパンツ」も、にほんとかいがいでよく売れました。",
+      "start_ms": 17427,
+      "end_ms": 24613,
+      "duration_ms": 7186,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "また、",
+          "start_ms": 17427,
+          "end_ms": 18452,
+          "duration_ms": 1025
+        },
+        {
+          "index": 1,
+          "text": "はやりのかたちの「バレルパンツ」も、",
+          "start_ms": 18702,
+          "end_ms": 21515,
+          "duration_ms": 2813
+        },
+        {
+          "index": 2,
+          "text": "にほんとかいがいでよく売れました。",
+          "start_ms": 21765,
+          "end_ms": 24613,
+          "duration_ms": 2848
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "べんりなふくと、はやりのふく。",
+      "start_ms": 25113,
+      "end_ms": 28724,
+      "duration_ms": 3611,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "べんりなふくと、",
+          "start_ms": 25113,
+          "end_ms": 26834,
+          "duration_ms": 1721
+        },
+        {
+          "index": 1,
+          "text": "はやりのふく。",
+          "start_ms": 27084,
+          "end_ms": 28724,
+          "duration_ms": 1640
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "そのりょうほうがあるからこそ、たくさんのおきゃくさんがユニクロをえらぶのでしょう。",
+      "start_ms": 29224,
+      "end_ms": 35679,
+      "duration_ms": 6455,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "そのりょうほうがあるからこそ、",
+          "start_ms": 29224,
+          "end_ms": 31688,
+          "duration_ms": 2464
+        },
+        {
+          "index": 1,
+          "text": "たくさんのおきゃくさんがユニクロをえらぶのでしょう。",
+          "start_ms": 31938,
+          "end_ms": 35679,
+          "duration_ms": 3741
+        }
+      ]
+    }
+  ]
+}

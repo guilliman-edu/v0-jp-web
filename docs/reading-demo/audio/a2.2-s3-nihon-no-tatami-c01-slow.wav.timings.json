@@ -1,0 +1,109 @@
+{
+  "audio_file": "a2.2-s3-nihon-no-tatami-c01-slow.wav",
+  "sample_rate": 44100,
+  "pause_ms": 500,
+  "total_duration_ms": 26866,
+  "sentences": [
+    {
+      "index": 0,
+      "text": "にほんのたたみ",
+      "start_ms": 0,
+      "end_ms": 2093,
+      "duration_ms": 2093,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "にほんのたたみ",
+          "start_ms": 0,
+          "end_ms": 2093,
+          "duration_ms": 2093
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "たたみはにほんのいえにあります。",
+      "start_ms": 2593,
+      "end_ms": 6126,
+      "duration_ms": 3533,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "たたみはにほんのいえにあります。",
+          "start_ms": 2593,
+          "end_ms": 6126,
+          "duration_ms": 3533
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "にほんのせいかつでとてもたいせつです。",
+      "start_ms": 6626,
+      "end_ms": 10669,
+      "duration_ms": 4043,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "にほんのせいかつでとてもたいせつです。",
+          "start_ms": 6626,
+          "end_ms": 10669,
+          "duration_ms": 4043
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "れきしがながくて、つくりかたもとくべつです。",
+      "start_ms": 11169,
+      "end_ms": 16766,
+      "duration_ms": 5597,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "れきしがながくて、",
+          "start_ms": 11169,
+          "end_ms": 13459,
+          "duration_ms": 2290
+        },
+        {
+          "index": 1,
+          "text": "つくりかたもとくべつです。",
+          "start_ms": 13709,
+          "end_ms": 16766,
+          "duration_ms": 3057
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "きょうは、たたみのれきしとつくりかた、そしていまとしょうらいのことをせつめいします。",
+      "start_ms": 17266,
+      "end_ms": 26866,
+      "duration_ms": 9600,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "きょうは、",
+          "start_ms": 17266,
+          "end_ms": 18616,
+          "duration_ms": 1350
+        },
+        {
+          "index": 1,
+          "text": "たたみのれきしとつくりかた、",
+          "start_ms": 18866,
+          "end_ms": 21899,
+          "duration_ms": 3033
+        },
+        {
+          "index": 2,
+          "text": "そしていまとしょうらいのことをせつめいします。",
+          "start_ms": 22149,
+          "end_ms": 26866,
+          "duration_ms": 4717
+        }
+      ]
+    }
+  ]
+}

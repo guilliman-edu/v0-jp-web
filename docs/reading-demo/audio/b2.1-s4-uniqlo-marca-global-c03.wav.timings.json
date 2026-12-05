@@ -1,0 +1,229 @@
+{
+  "audio_file": "b2.1-s4-uniqlo-marca-global-c03.wav",
+  "sample_rate": 44100,
+  "pause_ms": 500,
+  "total_duration_ms": 66289,
+  "sentences": [
+    {
+      "index": 0,
+      "text": "だいさんしょう　かいがいで大きく伸びたユニクロ",
+      "start_ms": 0,
+      "end_ms": 3846,
+      "duration_ms": 3846,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "だいさんしょう　かいがいで大きく伸びたユニクロ",
+          "start_ms": 0,
+          "end_ms": 3846,
+          "duration_ms": 3846
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "特に大きく伸びたのは、かいがいのユニクロです。",
+      "start_ms": 4346,
+      "end_ms": 9199,
+      "duration_ms": 4853,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "特に大きく伸びたのは、",
+          "start_ms": 4346,
+          "end_ms": 6752,
+          "duration_ms": 2406
+        },
+        {
+          "index": 1,
+          "text": "かいがいのユニクロです。",
+          "start_ms": 7002,
+          "end_ms": 9199,
+          "duration_ms": 2197
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "かいがいのうりあげは2ちょうよんせんひゃくじゅういちおく円で、にほんのうりあげ（1ちょう848おく円）の2倍以上になりました。",
+      "start_ms": 9699,
+      "end_ms": 20555,
+      "duration_ms": 10856,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "かいがいのうりあげは2ちょうよんせんひゃくじゅういちおく円で、",
+          "start_ms": 9699,
+          "end_ms": 14346,
+          "duration_ms": 4647
+        },
+        {
+          "index": 1,
+          "text": "にほんのうりあげ（1ちょう848おく円）の2倍以上になりました。",
+          "start_ms": 14596,
+          "end_ms": 20555,
+          "duration_ms": 5959
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "伸び方はちいきによってさまざまですが、ヨーロッパでは38.",
+      "start_ms": 21055,
+      "end_ms": 27743,
+      "duration_ms": 6688,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "伸び方はちいきによってさまざまですが、",
+          "start_ms": 21055,
+          "end_ms": 24762,
+          "duration_ms": 3707
+        },
+        {
+          "index": 1,
+          "text": "ヨーロッパでは38.",
+          "start_ms": 25012,
+          "end_ms": 27743,
+          "duration_ms": 2731
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "7％、ほくべいでは34.",
+      "start_ms": 28243,
+      "end_ms": 31553,
+      "duration_ms": 3310,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "7％、",
+          "start_ms": 28243,
+          "end_ms": 29094,
+          "duration_ms": 851
+        },
+        {
+          "index": 1,
+          "text": "ほくべいでは34.",
+          "start_ms": 29344,
+          "end_ms": 31553,
+          "duration_ms": 2209
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "6％もうりあげが増えました。",
+      "start_ms": 32053,
+      "end_ms": 34506,
+      "duration_ms": 2453,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "6％もうりあげが増えました。",
+          "start_ms": 32053,
+          "end_ms": 34506,
+          "duration_ms": 2453
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "ヨーロッパとほくべいを合わせたうりあげは、ちゅうごくなどのちいきや、かんこく・とうなんあじあなどのちいきをはじめて超えたということです。",
+      "start_ms": 35006,
+      "end_ms": 46266,
+      "duration_ms": 11260,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "ヨーロッパとほくべいを合わせたうりあげは、",
+          "start_ms": 35006,
+          "end_ms": 38364,
+          "duration_ms": 3358
+        },
+        {
+          "index": 1,
+          "text": "ちゅうごくなどのちいきや、",
+          "start_ms": 38614,
+          "end_ms": 40916,
+          "duration_ms": 2302
+        },
+        {
+          "index": 2,
+          "text": "かんこく・とうなんあじあなどのちいきをはじめて超えたということです。",
+          "start_ms": 41166,
+          "end_ms": 46266,
+          "duration_ms": 5100
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "今では、ヨーロッパとほくべいは、かいしゃにとってたいせつなちいきになっています。",
+      "start_ms": 46766,
+      "end_ms": 54509,
+      "duration_ms": 7743,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "今では、",
+          "start_ms": 46766,
+          "end_ms": 47965,
+          "duration_ms": 1199
+        },
+        {
+          "index": 1,
+          "text": "ヨーロッパとほくべいは、",
+          "start_ms": 48215,
+          "end_ms": 50378,
+          "duration_ms": 2163
+        },
+        {
+          "index": 2,
+          "text": "かいしゃにとってたいせつなちいきになっています。",
+          "start_ms": 50628,
+          "end_ms": 54509,
+          "duration_ms": 3881
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "かいしゃは、あたらしいみせを出すとき、そのくにの人に「LifeWear」のよさが伝わるように、みせのつくりをくふうしているということです。",
+      "start_ms": 55009,
+      "end_ms": 66289,
+      "duration_ms": 11280,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "かいしゃは、",
+          "start_ms": 55009,
+          "end_ms": 56440,
+          "duration_ms": 1431
+        },
+        {
+          "index": 1,
+          "text": "あたらしいみせを出すとき、",
+          "start_ms": 56690,
+          "end_ms": 59108,
+          "duration_ms": 2418
+        },
+        {
+          "index": 2,
+          "text": "そのくにの人に「LifeWear」のよさが伝わるように、",
+          "start_ms": 59358,
+          "end_ms": 62623,
+          "duration_ms": 3265
+        },
+        {
+          "index": 3,
+          "text": "みせのつくりをくふうしているということです。",
+          "start_ms": 62873,
+          "end_ms": 66289,
+          "duration_ms": 3416
+        }
+      ]
+    }
+  ]
+}

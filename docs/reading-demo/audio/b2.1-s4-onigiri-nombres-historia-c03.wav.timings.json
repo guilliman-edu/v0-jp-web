@@ -1,0 +1,351 @@
+{
+  "audio_file": "b2.1-s4-onigiri-nombres-historia-c03.wav",
+  "sample_rate": 44100,
+  "pause_ms": 500,
+  "total_duration_ms": 95990,
+  "sentences": [
+    {
+      "index": 0,
+      "text": "だいさんしょう　「おにぎり」のなまえ",
+      "start_ms": 0,
+      "end_ms": 2673,
+      "duration_ms": 2673,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "だいさんしょう　「おにぎり」のなまえ",
+          "start_ms": 0,
+          "end_ms": 2673,
+          "duration_ms": 2673
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "「おにぎり」ということばのむかしのなまえは「にぎりいい」（にぎりいい）です。",
+      "start_ms": 3173,
+      "end_ms": 8052,
+      "duration_ms": 4879,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "「おにぎり」ということばのむかしのなまえは「にぎりいい」（にぎりいい）です。",
+          "start_ms": 3173,
+          "end_ms": 8052,
+          "duration_ms": 4879
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "にほんではむかし、「にぎりいい」と言っていました。",
+      "start_ms": 8552,
+      "end_ms": 12988,
+      "duration_ms": 4436,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "にほんではむかし、",
+          "start_ms": 8552,
+          "end_ms": 10471,
+          "duration_ms": 1919
+        },
+        {
+          "index": 1,
+          "text": "「にぎりいい」と言っていました。",
+          "start_ms": 10721,
+          "end_ms": 12988,
+          "duration_ms": 2267
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "「にぎりいい」が使われているうちに、「にぎりめし」というなまえに変わりました。",
+      "start_ms": 13488,
+      "end_ms": 19537,
+      "duration_ms": 6049,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "「にぎりいい」が使われているうちに、",
+          "start_ms": 13488,
+          "end_ms": 16161,
+          "duration_ms": 2673
+        },
+        {
+          "index": 1,
+          "text": "「にぎりめし」というなまえに変わりました。",
+          "start_ms": 16411,
+          "end_ms": 19537,
+          "duration_ms": 3126
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "さらに、けいごの「お」を付けたなまえが「おにぎり」です。",
+      "start_ms": 20037,
+      "end_ms": 24577,
+      "duration_ms": 4540,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "さらに、",
+          "start_ms": 20037,
+          "end_ms": 21201,
+          "duration_ms": 1164
+        },
+        {
+          "index": 1,
+          "text": "けいごの「お」を付けたなまえが「おにぎり」です。",
+          "start_ms": 21451,
+          "end_ms": 24577,
+          "duration_ms": 3126
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "「おにぎり」をせつめいすることばは、「おむすび」もあります。",
+      "start_ms": 25077,
+      "end_ms": 30000,
+      "duration_ms": 4923,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "「おにぎり」をせつめいすることばは、",
+          "start_ms": 25077,
+          "end_ms": 27750,
+          "duration_ms": 2673
+        },
+        {
+          "index": 1,
+          "text": "「おむすび」もあります。",
+          "start_ms": 28000,
+          "end_ms": 30000,
+          "duration_ms": 2000
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "「むすび」というなまえをみんなが使い始めたのは、えどじだいです。",
+      "start_ms": 30500,
+      "end_ms": 36503,
+      "duration_ms": 6003,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "「むすび」というなまえをみんなが使い始めたのは、",
+          "start_ms": 30500,
+          "end_ms": 34474,
+          "duration_ms": 3974
+        },
+        {
+          "index": 1,
+          "text": "えどじだいです。",
+          "start_ms": 34724,
+          "end_ms": 36503,
+          "duration_ms": 1779
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "そこにもけいごの「お」を付けました。",
+      "start_ms": 37003,
+      "end_ms": 39781,
+      "duration_ms": 2778,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "そこにもけいごの「お」を付けました。",
+          "start_ms": 37003,
+          "end_ms": 39781,
+          "duration_ms": 2778
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "むかしの本には、「むすび」を「にぎりいい」の別のなまえと書いて、「もとは女のことばです」とも書かれています。",
+      "start_ms": 40281,
+      "end_ms": 49695,
+      "duration_ms": 9414,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "むかしの本には、",
+          "start_ms": 40281,
+          "end_ms": 42165,
+          "duration_ms": 1884
+        },
+        {
+          "index": 1,
+          "text": "「むすび」を「にぎりいい」の別のなまえと書いて、",
+          "start_ms": 42415,
+          "end_ms": 45680,
+          "duration_ms": 3265
+        },
+        {
+          "index": 2,
+          "text": "「もとは女のことばです」とも書かれています。",
+          "start_ms": 45930,
+          "end_ms": 49695,
+          "duration_ms": 3765
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "「むすび」は、なまえのいみをあらわすだけのことばではありません。",
+      "start_ms": 50195,
+      "end_ms": 55769,
+      "duration_ms": 5574,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "「むすび」は、",
+          "start_ms": 50195,
+          "end_ms": 51638,
+          "duration_ms": 1443
+        },
+        {
+          "index": 1,
+          "text": "なまえのいみをあらわすだけのことばではありません。",
+          "start_ms": 51888,
+          "end_ms": 55769,
+          "duration_ms": 3881
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "むかしの本には、かみさまのなまえにも出ていて、そこに何かを作るいみや、人と人がつながるいみが加わっているのです。",
+      "start_ms": 56269,
+      "end_ms": 67758,
+      "duration_ms": 11489,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "むかしの本には、",
+          "start_ms": 56269,
+          "end_ms": 58118,
+          "duration_ms": 1849
+        },
+        {
+          "index": 1,
+          "text": "かみさまのなまえにも出ていて、",
+          "start_ms": 58368,
+          "end_ms": 61018,
+          "duration_ms": 2650
+        },
+        {
+          "index": 2,
+          "text": "そこに何かを作るいみや、",
+          "start_ms": 61268,
+          "end_ms": 63767,
+          "duration_ms": 2499
+        },
+        {
+          "index": 3,
+          "text": "人と人がつながるいみが加わっているのです。",
+          "start_ms": 64017,
+          "end_ms": 67758,
+          "duration_ms": 3741
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "text": "つまり、「むすび」は、いみがさまざまに加わったことばということです。",
+      "start_ms": 68258,
+      "end_ms": 75350,
+      "duration_ms": 7092,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "つまり、",
+          "start_ms": 68258,
+          "end_ms": 69503,
+          "duration_ms": 1245
+        },
+        {
+          "index": 1,
+          "text": "「むすび」は、",
+          "start_ms": 69753,
+          "end_ms": 71184,
+          "duration_ms": 1431
+        },
+        {
+          "index": 2,
+          "text": "いみがさまざまに加わったことばということです。",
+          "start_ms": 71434,
+          "end_ms": 75350,
+          "duration_ms": 3916
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "text": "だからといって、「むすび」というなまえがかみさまとつながっているとは言えません。",
+      "start_ms": 75850,
+      "end_ms": 82480,
+      "duration_ms": 6630,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "だからといって、",
+          "start_ms": 75850,
+          "end_ms": 77455,
+          "duration_ms": 1605
+        },
+        {
+          "index": 1,
+          "text": "「むすび」というなまえがかみさまとつながっているとは言えません。",
+          "start_ms": 77705,
+          "end_ms": 82480,
+          "duration_ms": 4775
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "text": "でも、ことばのいみがさまざまに加わっていることにちゅうもくすると、この毎日のたべものがにほんに住む人にとって、大切ないみを持つのでしょう。",
+      "start_ms": 82980,
+      "end_ms": 95990,
+      "duration_ms": 13010,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "でも、",
+          "start_ms": 82980,
+          "end_ms": 83877,
+          "duration_ms": 897
+        },
+        {
+          "index": 1,
+          "text": "ことばのいみがさまざまに加わっていることにちゅうもくすると、",
+          "start_ms": 84127,
+          "end_ms": 88762,
+          "duration_ms": 4635
+        },
+        {
+          "index": 2,
+          "text": "この毎日のたべものがにほんに住む人にとって、",
+          "start_ms": 89012,
+          "end_ms": 93090,
+          "duration_ms": 4078
+        },
+        {
+          "index": 3,
+          "text": "大切ないみを持つのでしょう。",
+          "start_ms": 93340,
+          "end_ms": 95990,
+          "duration_ms": 2650
+        }
+      ]
+    }
+  ]
+}

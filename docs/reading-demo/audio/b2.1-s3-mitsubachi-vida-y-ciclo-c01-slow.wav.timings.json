@@ -1,0 +1,268 @@
+{
+  "audio_file": "b2.1-s3-mitsubachi-vida-y-ciclo-c01-slow.wav",
+  "sample_rate": 44100,
+  "pause_ms": 500,
+  "total_duration_ms": 86414,
+  "sentences": [
+    {
+      "index": 0,
+      "text": "だいいっしょう　はなのみつからハチミツへ",
+      "start_ms": 0,
+      "end_ms": 3399,
+      "duration_ms": 3399,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "だいいっしょう　はなのみつからハチミツへ",
+          "start_ms": 0,
+          "end_ms": 3399,
+          "duration_ms": 3399
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "みなさんは、ハチミツがどうやってできるのか知っていますか。",
+      "start_ms": 3899,
+      "end_ms": 9843,
+      "duration_ms": 5944,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "みなさんは、",
+          "start_ms": 3899,
+          "end_ms": 5382,
+          "duration_ms": 1483
+        },
+        {
+          "index": 1,
+          "text": "ハチミツがどうやってできるのか知っていますか。",
+          "start_ms": 5632,
+          "end_ms": 9843,
+          "duration_ms": 4211
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "「ミツバチがはなのかみつを集めて作るもの」と思う人が多いかもしれません。",
+      "start_ms": 10343,
+      "end_ms": 16377,
+      "duration_ms": 6034,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "「ミツバチがはなのかみつを集めて作るもの」と思う人が多いかもしれません。",
+          "start_ms": 10343,
+          "end_ms": 16377,
+          "duration_ms": 6034
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "しかし、かみつそのものがそのままハチミツになることはできません。",
+      "start_ms": 16877,
+      "end_ms": 23808,
+      "duration_ms": 6931,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "しかし、",
+          "start_ms": 16877,
+          "end_ms": 18360,
+          "duration_ms": 1483
+        },
+        {
+          "index": 1,
+          "text": "かみつそのものがそのままハチミツになることはできません。",
+          "start_ms": 18610,
+          "end_ms": 23808,
+          "duration_ms": 5198
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "かみつとハチミツは、性質も成分も少しずつ違っていくのです。",
+      "start_ms": 24308,
+      "end_ms": 31228,
+      "duration_ms": 6920,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "かみつとハチミツは、",
+          "start_ms": 24308,
+          "end_ms": 26685,
+          "duration_ms": 2377
+        },
+        {
+          "index": 1,
+          "text": "性質も成分も少しずつ違っていくのです。",
+          "start_ms": 26935,
+          "end_ms": 31228,
+          "duration_ms": 4293
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "ハチミツ作りは、ミツバチたちの忙しい一日の中から始まります。",
+      "start_ms": 31728,
+      "end_ms": 38880,
+      "duration_ms": 7152,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "ハチミツ作りは、",
+          "start_ms": 31728,
+          "end_ms": 33873,
+          "duration_ms": 2145
+        },
+        {
+          "index": 1,
+          "text": "ミツバチたちの忙しい一日の中から始まります。",
+          "start_ms": 34123,
+          "end_ms": 38880,
+          "duration_ms": 4757
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "朝早く、がいきんはちと呼ばれるはたらきばちたちは、すを飛び立ってはなを探しに出かけます。",
+      "start_ms": 39380,
+      "end_ms": 49739,
+      "duration_ms": 10359,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "朝早く、",
+          "start_ms": 39380,
+          "end_ms": 41478,
+          "duration_ms": 2098
+        },
+        {
+          "index": 1,
+          "text": "がいきんはちと呼ばれるはたらきばちたちは、",
+          "start_ms": 41728,
+          "end_ms": 45463,
+          "duration_ms": 3735
+        },
+        {
+          "index": 2,
+          "text": "すを飛び立ってはなを探しに出かけます。",
+          "start_ms": 45713,
+          "end_ms": 49739,
+          "duration_ms": 4026
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "彼らが目指すのは、甘いかみつと、タンパク源となるかふんです。",
+      "start_ms": 50239,
+      "end_ms": 57673,
+      "duration_ms": 7434,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "彼らが目指すのは、",
+          "start_ms": 50239,
+          "end_ms": 52442,
+          "duration_ms": 2203
+        },
+        {
+          "index": 1,
+          "text": "甘いかみつと、",
+          "start_ms": 52692,
+          "end_ms": 54593,
+          "duration_ms": 1901
+        },
+        {
+          "index": 2,
+          "text": "タンパク源となるかふんです。",
+          "start_ms": 54843,
+          "end_ms": 57673,
+          "duration_ms": 2830
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "がいきんはちは、すから2〜3km離れた場所まで飛び、1日に何度もはなを訪れます。",
+      "start_ms": 58173,
+      "end_ms": 67906,
+      "duration_ms": 9733,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "がいきんはちは、",
+          "start_ms": 58173,
+          "end_ms": 60109,
+          "duration_ms": 1936
+        },
+        {
+          "index": 1,
+          "text": "すから2〜3km離れた場所まで飛び、",
+          "start_ms": 60359,
+          "end_ms": 63804,
+          "duration_ms": 3445
+        },
+        {
+          "index": 2,
+          "text": "1日に何度もはなを訪れます。",
+          "start_ms": 64054,
+          "end_ms": 67906,
+          "duration_ms": 3852
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "大切なかみつをあつめるためには、自分の体重の半分近くもの重さを運ばなければなりません。",
+      "start_ms": 68406,
+      "end_ms": 77590,
+      "duration_ms": 9184,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "大切なかみつをあつめるためには、",
+          "start_ms": 68406,
+          "end_ms": 71735,
+          "duration_ms": 3329
+        },
+        {
+          "index": 1,
+          "text": "自分の体重の半分近くもの重さを運ばなければなりません。",
+          "start_ms": 71985,
+          "end_ms": 77590,
+          "duration_ms": 5605
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "そのため、経験を積んだ年配のがいきんはちがこの仕事を担当するのがふつうです。",
+      "start_ms": 78090,
+      "end_ms": 86414,
+      "duration_ms": 8324,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "そのため、",
+          "start_ms": 78090,
+          "end_ms": 79631,
+          "duration_ms": 1541
+        },
+        {
+          "index": 1,
+          "text": "経験を積んだ年配のがいきんはちがこの仕事を担当するのがふつうです。",
+          "start_ms": 79881,
+          "end_ms": 86414,
+          "duration_ms": 6533
+        }
+      ]
+    }
+  ]
+}

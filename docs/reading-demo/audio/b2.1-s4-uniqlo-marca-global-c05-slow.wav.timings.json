@@ -1,0 +1,176 @@
+{
+  "audio_file": "b2.1-s4-uniqlo-marca-global-c05-slow.wav",
+  "sample_rate": 44100,
+  "pause_ms": 500,
+  "total_duration_ms": 47575,
+  "sentences": [
+    {
+      "index": 0,
+      "text": "だいごしょう　えんやすのしんぱい",
+      "start_ms": 0,
+      "end_ms": 2725,
+      "duration_ms": 2725,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "だいごしょう　えんやすのしんぱい",
+          "start_ms": 0,
+          "end_ms": 2725,
+          "duration_ms": 2725
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "でも、しんぱいなこともあります。",
+      "start_ms": 3225,
+      "end_ms": 7057,
+      "duration_ms": 3832,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "でも、",
+          "start_ms": 3225,
+          "end_ms": 4209,
+          "duration_ms": 984
+        },
+        {
+          "index": 1,
+          "text": "しんぱいなこともあります。",
+          "start_ms": 4459,
+          "end_ms": 7057,
+          "duration_ms": 2598
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "えんやすで、がいこくでふくをつくるひようが高くなりました。",
+      "start_ms": 7557,
+      "end_ms": 13502,
+      "duration_ms": 5945,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "えんやすで、",
+          "start_ms": 7557,
+          "end_ms": 9145,
+          "duration_ms": 1588
+        },
+        {
+          "index": 1,
+          "text": "がいこくでふくをつくるひようが高くなりました。",
+          "start_ms": 9395,
+          "end_ms": 13502,
+          "duration_ms": 4107
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "そのため、にほんのユニクロでは、うりあげの中のもうけのわりあいが少し下がりました。",
+      "start_ms": 14002,
+      "end_ms": 23096,
+      "duration_ms": 9094,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "そのため、",
+          "start_ms": 14002,
+          "end_ms": 15578,
+          "duration_ms": 1576
+        },
+        {
+          "index": 1,
+          "text": "にほんのユニクロでは、",
+          "start_ms": 15828,
+          "end_ms": 18135,
+          "duration_ms": 2307
+        },
+        {
+          "index": 2,
+          "text": "うりあげの中のもうけのわりあいが少し下がりました。",
+          "start_ms": 18385,
+          "end_ms": 23096,
+          "duration_ms": 4711
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "来年も、えんやすでふくをつくるひようが高くなりそうです。",
+      "start_ms": 23596,
+      "end_ms": 29517,
+      "duration_ms": 5921,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "来年も、",
+          "start_ms": 23596,
+          "end_ms": 25114,
+          "duration_ms": 1518
+        },
+        {
+          "index": 1,
+          "text": "えんやすでふくをつくるひようが高くなりそうです。",
+          "start_ms": 25364,
+          "end_ms": 29517,
+          "duration_ms": 4153
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "かいしゃは、にほんでのもうけのわりあいがまた少し下がるかもしれないと考えています。",
+      "start_ms": 30017,
+      "end_ms": 38086,
+      "duration_ms": 8069,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "かいしゃは、",
+          "start_ms": 30017,
+          "end_ms": 31616,
+          "duration_ms": 1599
+        },
+        {
+          "index": 1,
+          "text": "にほんでのもうけのわりあいがまた少し下がるかもしれないと考えています。",
+          "start_ms": 31866,
+          "end_ms": 38086,
+          "duration_ms": 6220
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "そのため、来年のにほんでのりえきは、前の年とほとんど変わらないということです。",
+      "start_ms": 38586,
+      "end_ms": 47575,
+      "duration_ms": 8989,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "そのため、",
+          "start_ms": 38586,
+          "end_ms": 40150,
+          "duration_ms": 1564
+        },
+        {
+          "index": 1,
+          "text": "来年のにほんでのりえきは、",
+          "start_ms": 40400,
+          "end_ms": 43137,
+          "duration_ms": 2737
+        },
+        {
+          "index": 2,
+          "text": "前の年とほとんど変わらないということです。",
+          "start_ms": 43387,
+          "end_ms": 47575,
+          "duration_ms": 4188
+        }
+      ]
+    }
+  ]
+}
