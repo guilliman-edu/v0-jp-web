@@ -4993,7 +4993,7 @@
       "tituloEs": "La historia de Nobita Nobi",
       "ilustracion": {
         "escena": "nobita",
-        "alt": "Nobita, un niño con gafas redondas, y el gato robot azul Doraemon en una habitación japonesa.",
+        "alt": "Nobita, un niño con gafas redondas, y el gato robot azul Doraemon, que saca del bolsillo un gorrocóptero, en una habitación japonesa.",
         "ruta": "lectura/imagenes/a2.2-s12-nobita.webp"
       },
       "modoFurigana": "templado",
@@ -5207,6 +5207,11 @@
           "literal": "家",
           "lectura": "いえ",
           "significado": "casa"
+        },
+        {
+          "literal": "家族",
+          "lectura": "かぞく",
+          "significado": "familia"
         },
         {
           "literal": "始める",
