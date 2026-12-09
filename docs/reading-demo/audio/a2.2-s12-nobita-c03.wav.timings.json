@@ -1,0 +1,293 @@
+{
+  "audio_file": "a2.2-s12-nobita-c03.wav",
+  "sample_rate": 44100,
+  "pause_ms": 500,
+  "total_duration_ms": 69630,
+  "sentences": [
+    {
+      "index": 0,
+      "text": "いいところとわるいところ",
+      "start_ms": 0,
+      "end_ms": 2516,
+      "duration_ms": 2516,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "いいところとわるいところ",
+          "start_ms": 0,
+          "end_ms": 2516,
+          "duration_ms": 2516
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "のびたはしんせつなひとです。",
+      "start_ms": 3016,
+      "end_ms": 6159,
+      "duration_ms": 3143,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "のびたはしんせつなひとです。",
+          "start_ms": 3016,
+          "end_ms": 6159,
+          "duration_ms": 3143
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "ひとが困っている時、のびたは「どうしたの？」",
+      "start_ms": 6659,
+      "end_ms": 11558,
+      "duration_ms": 4899,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "ひとが困っている時、",
+          "start_ms": 6659,
+          "end_ms": 9082,
+          "duration_ms": 2423
+        },
+        {
+          "index": 1,
+          "text": "のびたは「どうしたの？」",
+          "start_ms": 9332,
+          "end_ms": 11558,
+          "duration_ms": 2226
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "と聞いて、そのひとと話します。",
+      "start_ms": 12058,
+      "end_ms": 16307,
+      "duration_ms": 4249,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "と聞いて、",
+          "start_ms": 12058,
+          "end_ms": 13564,
+          "duration_ms": 1506
+        },
+        {
+          "index": 1,
+          "text": "そのひとと話します。",
+          "start_ms": 13814,
+          "end_ms": 16307,
+          "duration_ms": 2493
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "こわい時も、ともだちのまえに立ちます。",
+      "start_ms": 16807,
+      "end_ms": 21382,
+      "duration_ms": 4575,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "こわい時も、",
+          "start_ms": 16807,
+          "end_ms": 18546,
+          "duration_ms": 1739
+        },
+        {
+          "index": 1,
+          "text": "ともだちのまえに立ちます。",
+          "start_ms": 18796,
+          "end_ms": 21382,
+          "duration_ms": 2586
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "しずかのおとうさんは「のびたくんは、ひとのことをたいせつにするひとです」と言いました。",
+      "start_ms": 21882,
+      "end_ms": 29464,
+      "duration_ms": 7582,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "しずかのおとうさんは「のびたくんは、",
+          "start_ms": 21882,
+          "end_ms": 25188,
+          "duration_ms": 3306
+        },
+        {
+          "index": 1,
+          "text": "ひとのことをたいせつにするひとです」と言いました。",
+          "start_ms": 25438,
+          "end_ms": 29464,
+          "duration_ms": 4026
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "でも、のびたはつよいひとではありません。",
+      "start_ms": 29964,
+      "end_ms": 34619,
+      "duration_ms": 4655,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "でも、",
+          "start_ms": 29964,
+          "end_ms": 30959,
+          "duration_ms": 995
+        },
+        {
+          "index": 1,
+          "text": "のびたはつよいひとではありません。",
+          "start_ms": 31209,
+          "end_ms": 34619,
+          "duration_ms": 3410
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "困った時は、「ドラえも〜ん」と言います。",
+      "start_ms": 35119,
+      "end_ms": 39485,
+      "duration_ms": 4366,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "困った時は、",
+          "start_ms": 35119,
+          "end_ms": 37020,
+          "duration_ms": 1901
+        },
+        {
+          "index": 1,
+          "text": "「ドラえも〜ん」と言います。",
+          "start_ms": 37270,
+          "end_ms": 39485,
+          "duration_ms": 2215
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "そして、ドラえもんにべんりなどうぐをもらいます。",
+      "start_ms": 39985,
+      "end_ms": 45094,
+      "duration_ms": 5109,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "そして、",
+          "start_ms": 39985,
+          "end_ms": 41364,
+          "duration_ms": 1379
+        },
+        {
+          "index": 1,
+          "text": "ドラえもんにべんりなどうぐをもらいます。",
+          "start_ms": 41614,
+          "end_ms": 45094,
+          "duration_ms": 3480
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "ドラえもんは、のびたにたくさんのどうぐをあげます。",
+      "start_ms": 45594,
+      "end_ms": 50854,
+      "duration_ms": 5260,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "ドラえもんは、",
+          "start_ms": 45594,
+          "end_ms": 47263,
+          "duration_ms": 1669
+        },
+        {
+          "index": 1,
+          "text": "のびたにたくさんのどうぐをあげます。",
+          "start_ms": 47513,
+          "end_ms": 50854,
+          "duration_ms": 3341
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "のびたは、そのどうぐであそぶことがすきです。",
+      "start_ms": 51354,
+      "end_ms": 56486,
+      "duration_ms": 5132,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "のびたは、",
+          "start_ms": 51354,
+          "end_ms": 52988,
+          "duration_ms": 1634
+        },
+        {
+          "index": 1,
+          "text": "そのどうぐであそぶことがすきです。",
+          "start_ms": 53238,
+          "end_ms": 56486,
+          "duration_ms": 3248
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "text": "せいせきがわるい時は落ち込みますが、つぎのひには笑います。",
+      "start_ms": 56986,
+      "end_ms": 63650,
+      "duration_ms": 6664,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "せいせきがわるい時は落ち込みますが、",
+          "start_ms": 56986,
+          "end_ms": 60872,
+          "duration_ms": 3886
+        },
+        {
+          "index": 1,
+          "text": "つぎのひには笑います。",
+          "start_ms": 61122,
+          "end_ms": 63650,
+          "duration_ms": 2528
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "text": "のびたは、たのしいことがすきなおとこのこです。",
+      "start_ms": 64150,
+      "end_ms": 69630,
+      "duration_ms": 5480,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "のびたは、",
+          "start_ms": 64150,
+          "end_ms": 65761,
+          "duration_ms": 1611
+        },
+        {
+          "index": 1,
+          "text": "たのしいことがすきなおとこのこです。",
+          "start_ms": 66011,
+          "end_ms": 69630,
+          "duration_ms": 3619
+        }
+      ]
+    }
+  ]
+}

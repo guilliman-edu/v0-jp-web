@@ -4985,6 +4985,586 @@
     "apiVersion": "v1",
     "kind": "ActividadLectura",
     "metadata": {
+      "name": "a2.2-s12-nobita"
+    },
+    "data": {
+      "genero": "practica",
+      "titulo": "野比のび太の話",
+      "tituloEs": "La historia de Nobita Nobi",
+      "ilustracion": {
+        "escena": "nobita",
+        "alt": "Nobita, un niño con gafas redondas, y el gato robot azul Doraemon en una habitación japonesa.",
+        "ruta": "lectura/imagenes/a2.2-s12-nobita.webp"
+      },
+      "modoFurigana": "templado",
+      "furiganaList": [
+        "小学生",
+        "勉強",
+        "苦手",
+        "本当",
+        "未来",
+        "孫",
+        "8月7日",
+        "一緒に",
+        "お父さん",
+        "道具",
+        "だめ",
+        "結婚する",
+        "手伝う",
+        "生まれる"
+      ],
+      "nombres_propios": [
+        {
+          "literal": "野比のび太",
+          "lectura": "のびのびた",
+          "significado": "Nobita Nobi"
+        },
+        {
+          "literal": "のび太",
+          "lectura": "のびた",
+          "significado": "Nobita"
+        },
+        {
+          "literal": "ドラえもん",
+          "lectura": "どらえもん",
+          "significado": "Doraemon"
+        },
+        {
+          "literal": "藤子・F・不二雄",
+          "lectura": "ふじこ・エフ・ふじお",
+          "significado": "Fujiko F. Fujio"
+        },
+        {
+          "literal": "セワシ",
+          "lectura": "せわし",
+          "significado": "Sewashi"
+        },
+        {
+          "literal": "のび助",
+          "lectura": "のびすけ",
+          "significado": "Nobisuke (padre)"
+        },
+        {
+          "literal": "玉子",
+          "lectura": "たまこ",
+          "significado": "Tamako"
+        },
+        {
+          "literal": "しずか",
+          "lectura": "しずか",
+          "significado": "Shizuka"
+        },
+        {
+          "literal": "ジャイ子",
+          "lectura": "じゃいこ",
+          "significado": "Jaiko"
+        },
+        {
+          "literal": "ノビスケ",
+          "lectura": "のびすけ",
+          "significado": "Nobisuke (hijo)"
+        }
+      ],
+      "preguntas": [
+        "のび太はどんな男の子ですか。",
+        "のび太の誕生日はいつですか。",
+        "ドラえもんはどこから来ましたか。",
+        "ドラえもんが来る前の未来で、のび太は大学に入ることができましたか。",
+        "ドラえもんが来た後で、のび太の生活はどうなりましたか。",
+        "しずかのお父さんは、のび太のことをどう言いましたか。"
+      ],
+      "preguntasEs": [
+        "¿Qué clase de niño es Nobita?",
+        "¿Cuándo es el cumpleaños de Nobita?",
+        "¿De dónde vino Doraemon?",
+        "En el futuro anterior a la llegada de Doraemon, ¿pudo Nobita entrar en la universidad?",
+        "Después de que llegara Doraemon, ¿cómo se volvió la vida de Nobita?",
+        "¿Qué dijo el padre de Shizuka sobre Nobita?"
+      ],
+      "vocabulario": [
+        {
+          "literal": "漫画",
+          "lectura": "まんが",
+          "significado": "manga, cómic"
+        },
+        {
+          "literal": "男の子",
+          "lectura": "おとこのこ",
+          "significado": "niño"
+        },
+        {
+          "literal": "日本",
+          "lectura": "にほん",
+          "significado": "Japón"
+        },
+        {
+          "literal": "町",
+          "lectura": "まち",
+          "significado": "pueblo, localidad"
+        },
+        {
+          "literal": "住む",
+          "lectura": "すむ",
+          "significado": "vivir, residir"
+        },
+        {
+          "literal": "小学生",
+          "lectura": "しょうがくせい",
+          "significado": "estudiante de primaria",
+          "exclusion": true
+        },
+        {
+          "literal": "勉強",
+          "lectura": "べんきょう",
+          "significado": "estudios; estudiar",
+          "exclusion": true
+        },
+        {
+          "literal": "スポーツ",
+          "lectura": "スポーツ",
+          "significado": "deporte"
+        },
+        {
+          "literal": "苦手",
+          "lectura": "にがて",
+          "significado": "malo para",
+          "exclusion": true
+        },
+        {
+          "literal": "成績",
+          "lectura": "せいせき",
+          "significado": "notas, calificaciones"
+        },
+        {
+          "literal": "悪い",
+          "lectura": "わるい",
+          "significado": "malo"
+        },
+        {
+          "literal": "友達",
+          "lectura": "ともだち",
+          "significado": "amigo"
+        },
+        {
+          "literal": "たくさん",
+          "lectura": "たくさん",
+          "significado": "muchos, mucho"
+        },
+        {
+          "literal": "本当",
+          "lectura": "ほんとう",
+          "significado": "verdad; en realidad (本当は)",
+          "exclusion": true
+        },
+        {
+          "literal": "将来",
+          "lectura": "しょうらい",
+          "significado": "futuro"
+        },
+        {
+          "literal": "良い",
+          "lectura": "よい",
+          "significado": "bueno"
+        },
+        {
+          "literal": "未来",
+          "lectura": "みらい",
+          "significado": "futuro",
+          "exclusion": true
+        },
+        {
+          "literal": "孫",
+          "lectura": "まご",
+          "significado": "nieto; descendiente (孫の孫)",
+          "exclusion": true
+        },
+        {
+          "literal": "生活",
+          "lectura": "せいかつ",
+          "significado": "vida diaria"
+        },
+        {
+          "literal": "楽しい",
+          "lectura": "たのしい",
+          "significado": "divertido, agradable"
+        },
+        {
+          "literal": "言う",
+          "lectura": "いう",
+          "significado": "decir"
+        },
+        {
+          "literal": "送る",
+          "lectura": "おくる",
+          "significado": "enviar, mandar"
+        },
+        {
+          "literal": "来る",
+          "lectura": "くる",
+          "significado": "venir"
+        },
+        {
+          "literal": "家",
+          "lectura": "いえ",
+          "significado": "casa"
+        },
+        {
+          "literal": "始める",
+          "lectura": "はじめる",
+          "significado": "empezar"
+        },
+        {
+          "literal": "思う",
+          "lectura": "おもう",
+          "significado": "pensar"
+        },
+        {
+          "literal": "誕生日",
+          "lectura": "たんじょうび",
+          "significado": "cumpleaños"
+        },
+        {
+          "literal": "8月7日",
+          "lectura": "はちがつなのか",
+          "significado": "7 de agosto",
+          "exclusion": true
+        },
+        {
+          "literal": "両親",
+          "lectura": "りょうしん",
+          "significado": "padres"
+        },
+        {
+          "literal": "一緒に",
+          "lectura": "いっしょに",
+          "significado": "juntos",
+          "exclusion": true
+        },
+        {
+          "literal": "部屋",
+          "lectura": "へや",
+          "significado": "habitación, cuarto"
+        },
+        {
+          "literal": "机",
+          "lectura": "つくえ",
+          "significado": "escritorio"
+        },
+        {
+          "literal": "毎日",
+          "lectura": "まいにち",
+          "significado": "todos los días"
+        },
+        {
+          "literal": "今日",
+          "lectura": "きょう",
+          "significado": "hoy"
+        },
+        {
+          "literal": "学校",
+          "lectura": "がっこう",
+          "significado": "escuela"
+        },
+        {
+          "literal": "行く",
+          "lectura": "いく",
+          "significado": "ir"
+        },
+        {
+          "literal": "朝寝坊する",
+          "lectura": "あさねぼうする",
+          "significado": "quedarse dormido, levantarse tarde"
+        },
+        {
+          "literal": "多い",
+          "lectura": "おおい",
+          "significado": "muchos; a menudo (ことが多い)"
+        },
+        {
+          "literal": "授業中に",
+          "lectura": "じゅぎょうちゅうに",
+          "significado": "durante la clase"
+        },
+        {
+          "literal": "寝る",
+          "lectura": "ねる",
+          "significado": "dormir"
+        },
+        {
+          "literal": "宿題",
+          "lectura": "しゅくだい",
+          "significado": "deberes, tarea"
+        },
+        {
+          "literal": "忘れる",
+          "lectura": "わすれる",
+          "significado": "olvidar"
+        },
+        {
+          "literal": "先生",
+          "lectura": "せんせい",
+          "significado": "profesor"
+        },
+        {
+          "literal": "親切",
+          "lectura": "しんせつ",
+          "significado": "amable, bondadoso"
+        },
+        {
+          "literal": "人",
+          "lectura": "ひと",
+          "significado": "persona"
+        },
+        {
+          "literal": "困る",
+          "lectura": "こまる",
+          "significado": "tener problemas, estar en apuros"
+        },
+        {
+          "literal": "聞く",
+          "lectura": "きく",
+          "significado": "preguntar, escuchar"
+        },
+        {
+          "literal": "話す",
+          "lectura": "はなす",
+          "significado": "hablar"
+        },
+        {
+          "literal": "怖い",
+          "lectura": "こわい",
+          "significado": "que da miedo, espantoso"
+        },
+        {
+          "literal": "前",
+          "lectura": "まえ",
+          "significado": "delante"
+        },
+        {
+          "literal": "立つ",
+          "lectura": "たつ",
+          "significado": "levantarse, ponerse de pie"
+        },
+        {
+          "literal": "お父さん",
+          "lectura": "おとうさん",
+          "significado": "padre (de otra persona)",
+          "exclusion": true
+        },
+        {
+          "literal": "大切",
+          "lectura": "たいせつ",
+          "significado": "importante, valioso"
+        },
+        {
+          "literal": "強い",
+          "lectura": "つよい",
+          "significado": "fuerte"
+        },
+        {
+          "literal": "便利",
+          "lectura": "べんり",
+          "significado": "conveniente, útil"
+        },
+        {
+          "literal": "道具",
+          "lectura": "どうぐ",
+          "significado": "herramienta, artilugio",
+          "exclusion": true
+        },
+        {
+          "literal": "もらう",
+          "lectura": "もらう",
+          "significado": "recibir (de alguien)"
+        },
+        {
+          "literal": "遊ぶ",
+          "lectura": "あそぶ",
+          "significado": "jugar"
+        },
+        {
+          "literal": "好き",
+          "lectura": "すき",
+          "significado": "gustar"
+        },
+        {
+          "literal": "落ち込む",
+          "lectura": "おちこむ",
+          "significado": "deprimirse, sentirse abatido"
+        },
+        {
+          "literal": "笑う",
+          "lectura": "わらう",
+          "significado": "reír, reírse"
+        },
+        {
+          "literal": "次",
+          "lectura": "つぎ",
+          "significado": "siguiente"
+        },
+        {
+          "literal": "日",
+          "lectura": "ひ",
+          "significado": "día"
+        },
+        {
+          "literal": "大学",
+          "lectura": "だいがく",
+          "significado": "universidad"
+        },
+        {
+          "literal": "試験",
+          "lectura": "しけん",
+          "significado": "examen"
+        },
+        {
+          "literal": "入る",
+          "lectura": "はいる",
+          "significado": "entrar"
+        },
+        {
+          "literal": "会社",
+          "lectura": "かいしゃ",
+          "significado": "empresa, compañía"
+        },
+        {
+          "literal": "作る",
+          "lectura": "つくる",
+          "significado": "hacer, crear"
+        },
+        {
+          "literal": "一年",
+          "lectura": "いちねん",
+          "significado": "un año"
+        },
+        {
+          "literal": "だめ",
+          "lectura": "だめ",
+          "significado": "inútil; fracasar (だめになる)",
+          "exclusion": true
+        },
+        {
+          "literal": "結婚する",
+          "lectura": "けっこんする",
+          "significado": "casarse",
+          "exclusion": true
+        },
+        {
+          "literal": "新しい",
+          "lectura": "あたらしい",
+          "significado": "nuevo"
+        },
+        {
+          "literal": "自分で",
+          "lectura": "じぶんで",
+          "significado": "por sí mismo, uno mismo"
+        },
+        {
+          "literal": "教える",
+          "lectura": "おしえる",
+          "significado": "enseñar"
+        },
+        {
+          "literal": "わかる",
+          "lectura": "わかる",
+          "significado": "entender"
+        },
+        {
+          "literal": "手伝う",
+          "lectura": "てつだう",
+          "significado": "ayudar",
+          "exclusion": true
+        },
+        {
+          "literal": "生まれる",
+          "lectura": "うまれる",
+          "significado": "nacer",
+          "exclusion": true
+        },
+        {
+          "literal": "あまり",
+          "lectura": "あまり",
+          "significado": "no muy (con negación)"
+        },
+        {
+          "literal": "よく",
+          "lectura": "よく",
+          "significado": "a menudo"
+        },
+        {
+          "literal": "いつも",
+          "lectura": "いつも",
+          "significado": "siempre"
+        },
+        {
+          "literal": "その",
+          "lectura": "その",
+          "significado": "ese"
+        },
+        {
+          "literal": "でも",
+          "lectura": "でも",
+          "significado": "pero"
+        },
+        {
+          "literal": "そして",
+          "lectura": "そして",
+          "significado": "y entonces"
+        }
+      ],
+      "referencias": [
+        "peticion-te-itadakemasen-ka",
+        "deseo-to-ii",
+        "subordinada-toki",
+        "disculpa-te-sumimasen-deshita",
+        "dar-recibir-agemasu-moraimasu",
+        "obligacion-nakereba-ikemasen-oral",
+        "sugerencia-tara-dou-desu-ka",
+        "consejo-houga-ii"
+      ],
+      "nivel": "A2.2",
+      "mapaGramatica": [
+        {
+          "oracion": "ですから、未来に住んでいる孫の孫のセワシは、「のび太さんの生活が楽しくなるといいですね」と言って、ドラえもんを送りました。",
+          "alias": "deseo-to-ii"
+        },
+        {
+          "oracion": "宿題は毎日しなければいけません。",
+          "alias": "obligacion-nakereba-ikemasen"
+        },
+        {
+          "oracion": "そして、先生に「宿題を忘れて、すみませんでした」と言うことがあります。",
+          "alias": "disculpa-te-sumimasen-deshita"
+        },
+        {
+          "oracion": "ドラえもんは、のび太にたくさんの道具をあげます。",
+          "alias": "dar-recibir-agemasu-moraimasu"
+        },
+        {
+          "oracion": "成績が悪い時は落ち込みますが、次の日には笑います。",
+          "alias": "subordinada-toki"
+        },
+        {
+          "oracion": "ドラえもんは「毎日、自分で勉強したほうがいいですよ。",
+          "alias": "consejo-houga-ii"
+        },
+        {
+          "oracion": "今日から始めたらどうですか」と言いました。",
+          "alias": "sugerencia-tara-dou-desu-ka"
+        },
+        {
+          "oracion": "わからない時は、先生に「教えていただけませんか」と聞きました。",
+          "alias": "peticion-te-itadakemasen-ka"
+        }
+      ],
+      "texto": "ドラえもんが来た日\n野比のび太は、藤子・F・不二雄の漫画『ドラえもん』の男の子です。日本の町に住んでいます。小学生です。勉強もスポーツも苦手で、成績も悪いです。でも、友達がたくさんいます。\n\n本当は、のび太の将来はあまりよくありませんでした。ですから、未来に住んでいる孫の孫のセワシは、「のび太さんの生活が楽しくなるといいですね」と言って、ドラえもんを送りました。ドラえもんは未来から来ました。そして、のび太の家に住みました。ドラえもんは、のび太の生活をよくしたいと思っていました。\n\n\n---\n\n家族と誕生日\nのび太の誕生日は8月7日です。両親は、のび助と玉子です。のび太は両親と一緒に住んでいます。家には、のび太の部屋があります。部屋には机があります。\n\nのび太は毎日学校へ行きます。でも、朝寝坊することが多いです。授業中に寝ることもあります。宿題は毎日しなければいけません。でも、のび太はよく宿題を忘れます。そして、先生に「宿題を忘れて、すみませんでした」と言うことがあります。\n\n\n---\n\nいいところと悪いところ\nのび太は親切な人です。人が困っている時、のび太は「どうしたの？」と聞いて、その人と話します。怖い時も、友達の前に立ちます。しずかのお父さんは「のび太くんは、人のことを大切にする人です」と言いました。\n\nでも、のび太は強い人ではありません。困った時は、「ドラえも〜ん」と言います。そして、ドラえもんに便利な道具をもらいます。ドラえもんは、のび太にたくさんの道具をあげます。のび太は、その道具で遊ぶことが好きです。\n\n成績が悪い時は落ち込みますが、次の日には笑います。のび太は、楽しいことが好きな男の子です。\n\n\n---\n\nのび太の将来\nドラえもんが来る前の未来では、のび太は大学の試験の成績が悪くて、大学に入ることができませんでした。そして、会社を作りましたが、一年でだめになりました。ジャイ子と結婚しましたが、生活は楽ではありませんでした。\n\nでも、ドラえもんが来た後で、のび太は新しい生活を始めました。ドラえもんは「毎日、自分で勉強したほうがいいですよ。今日から始めたらどうですか」と言いました。のび太は毎日勉強しました。そして、大学に入ることができました。わからない時は、先生に「教えていただけませんか」と聞きました。ドラえもんは、いつも親切に手伝ってくれました。\n\nそして、のび太の将来はよくなりました。しずかと結婚して、ノビスケという男の子が生まれました。のび太の生活は、楽しくなりました。\n",
+      "textoEs": "El día que llegó Doraemon\nNobita Nobi es un niño del manga «Doraemon», de Fujiko F. Fujio. Vive en un pueblo de Japón. Es un estudiante de primaria. Es malo tanto en los estudios como en el deporte, y sus notas también son malas. Pero tiene muchos amigos.\n\nEn realidad, el futuro de Nobita no era muy bueno. Por eso, Sewashi, el tataranieto de Nobita que vive en el futuro, dijo: «Ojalá la vida de Nobita se vuelva divertida», y le envió a Doraemon. Doraemon vino desde el futuro. Y vivió en la casa de Nobita. Doraemon quería mejorar la vida de Nobita.\n\n\n---\n\nFamilia y cumpleaños\nEl cumpleaños de Nobita es el 7 de agosto. Sus padres son Nobisuke y Tamako. Nobita vive junto con sus padres. En la casa hay una habitación de Nobita. En la habitación hay un escritorio.\n\nNobita va a la escuela todos los días. Pero a menudo se queda dormido. También hay veces que duerme durante la clase. Los deberes hay que hacerlos todos los días. Pero Nobita a menudo olvida los deberes. Y hay veces que le dice al profesor: «Lo siento por olvidarlos».\n\n\n---\n\nLo bueno y lo malo\nNobita es una persona amable. Cuando alguien tiene problemas, Nobita le pregunta «¿Qué te pasa?» y habla con esa persona. Incluso cuando tiene miedo, se pone delante de sus amigos. El padre de Shizuka dijo: «Nobita es una persona que valora a los demás».\n\nPero Nobita no es una persona fuerte. Cuando tiene problemas, dice «¡Doraemon!». Y recibe de Doraemon herramientas útiles. Doraemon le da muchas herramientas a Nobita. A Nobita le gusta jugar con esas herramientas.\n\nCuando sus notas son malas, se deprime, pero al día siguiente se ríe. Nobita es un niño al que le gustan las cosas divertidas.\n\n\n---\n\nEl futuro de Nobita\nEn el futuro anterior a la llegada de Doraemon, Nobita tenía malas notas en los exámenes de la universidad y no pudo entrar en la universidad. Y creó una empresa, pero en un año fracasó. Se casó con Jaiko, pero su vida no era cómoda.\n\nPero, después de que llegara Doraemon, Nobita empezó una nueva vida. Doraemon le dijo: «Es mejor que estudies por tu cuenta todos los días. ¿Por qué no empiezas hoy?». Nobita estudió todos los días. Y pudo entrar en la universidad. Cuando no entendía algo, le preguntaba al profesor: «¿Podría enseñármelo?». Doraemon siempre le ayudaba amablemente.\n\nY el futuro de Nobita mejoró. Se casó con Shizuka y nació un niño llamado Nobisuke. La vida de Nobita se volvió divertida.\n"
+    }
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "ActividadLectura",
+    "metadata": {
       "name": "a2.2-s2-choushiro"
     },
     "data": {
