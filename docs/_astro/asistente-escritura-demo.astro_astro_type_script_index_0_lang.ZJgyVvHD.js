@@ -1,1 +1,0 @@
-import{i as t,l as e,a,c as r}from"./retorno-sesion.D_MK8MGz.js";import"./preload-helper.-yzuyGuI.js";import"./compartir.jGPgtXsz.js";import"./pdf-puente.DORv7TxP.js";import"./retorno.CSyLF-_k.js";t();const o=e(document);o!==null&&document.querySelector("[data-ae-demo]")?.dataset.modo!=="mostrador"&&(a(document,o,"/v0-jp-web/"),r(document,o));
