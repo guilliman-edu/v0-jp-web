@@ -2,134 +2,127 @@
   "audio_file": "b2.1-s11-kurosawa-akira-c03-slow.wav",
   "sample_rate": 44100,
   "pause_ms": 500,
-  "total_duration_ms": 41075,
+  "total_duration_ms": 40188,
   "sentences": [
     {
       "index": 0,
       "text": "三、困難な時代",
       "start_ms": 0,
-      "end_ms": 2914,
-      "duration_ms": 2914,
+      "end_ms": 2238,
+      "duration_ms": 2238,
       "clauses": [
         {
           "index": 0,
-          "text": "三、",
+          "text": "三、困難な時代",
           "start_ms": 0,
-          "end_ms": 775,
-          "duration_ms": 775
-        },
-        {
-          "index": 1,
-          "text": "困難な時代",
-          "start_ms": 1025,
-          "end_ms": 2914,
-          "duration_ms": 1889
+          "end_ms": 2238,
+          "duration_ms": 2238
         }
       ]
     },
     {
       "index": 1,
-      "text": "1960ねんだいのこうはん、にほんでは映画を見る人が少なくなり、映画を作る仕事は困難になった。",
-      "start_ms": 3414,
-      "end_ms": 15028,
-      "duration_ms": 11614,
+      "text": "せんきゅうひゃくろくじゅうねんだいのこうはん、にほんでは映画を見る人が少なくなり、映画を作る仕事は困難になった。",
+      "start_ms": 2738,
+      "end_ms": 14131,
+      "duration_ms": 11393,
       "clauses": [
         {
           "index": 0,
-          "text": "1960ねんだいのこうはん、",
-          "start_ms": 3414,
-          "end_ms": 6929,
-          "duration_ms": 3515
+          "text": "せんきゅうひゃくろくじゅうねんだいのこうはん、",
+          "start_ms": 2738,
+          "end_ms": 6195,
+          "duration_ms": 3457
         },
         {
           "index": 1,
           "text": "にほんでは映画を見る人が少なくなり、",
-          "start_ms": 7179,
-          "end_ms": 11054,
-          "duration_ms": 3875
+          "start_ms": 6445,
+          "end_ms": 10180,
+          "duration_ms": 3735
         },
         {
           "index": 2,
           "text": "映画を作る仕事は困難になった。",
-          "start_ms": 11304,
-          "end_ms": 15028,
-          "duration_ms": 3724
+          "start_ms": 10430,
+          "end_ms": 14131,
+          "duration_ms": 3701
         }
       ]
     },
     {
       "index": 2,
       "text": "黒澤はアメリカで仕事をしようとしたものの、思ったようにはいかなかった。",
-      "start_ms": 15528,
-      "end_ms": 23446,
-      "duration_ms": 7918,
+      "start_ms": 14631,
+      "end_ms": 22502,
+      "duration_ms": 7871,
       "clauses": [
         {
           "index": 0,
           "text": "黒澤はアメリカで仕事をしようとしたものの、",
-          "start_ms": 15528,
-          "end_ms": 20053,
-          "duration_ms": 4525
+          "start_ms": 14631,
+          "end_ms": 19109,
+          "duration_ms": 4478
         },
         {
           "index": 1,
           "text": "思ったようにはいかなかった。",
-          "start_ms": 20303,
-          "end_ms": 23446,
+          "start_ms": 19359,
+          "end_ms": 22502,
           "duration_ms": 3143
         }
       ]
     },
     {
       "index": 3,
-      "text": "それでも、かいがいのしきんのおかげで、『デルス・ウザーラ』『影武者』『乱』を作ることができた。",
-      "start_ms": 23946,
-      "end_ms": 32529,
-      "duration_ms": 8583,
+      "text": "それでも、かいがいのしきんのおかげで、『デルス・ウザーラ』『かげむしゃ』『らん』を作ることができた。",
+      "start_ms": 23002,
+      "end_ms": 31689,
+      "duration_ms": 8687,
       "clauses": [
         {
           "index": 0,
           "text": "それでも、",
-          "start_ms": 23946,
-          "end_ms": 25476,
-          "duration_ms": 1530
+          "start_ms": 23002,
+          "end_ms": 24543,
+          "duration_ms": 1541
         },
         {
           "index": 1,
           "text": "かいがいのしきんのおかげで、",
-          "start_ms": 25726,
-          "end_ms": 28277,
-          "duration_ms": 2551
+          "start_ms": 24793,
+          "end_ms": 27402,
+          "duration_ms": 2609
         },
         {
           "index": 2,
-          "text": "『デルス・ウザーラ』『影武者』『乱』を作ることができた。",
-          "start_ms": 28527,
-          "end_ms": 32529,
-          "duration_ms": 4002
+          "text": "『デルス・ウザーラ』『かげむしゃ』『らん』を作ることができた。",
+          "start_ms": 27652,
+          "end_ms": 31689,
+          "duration_ms": 4037
         }
       ]
     },
     {
       "index": 4,
-      "text": "1985年には、映画を作る人として初めて文化勲章を受けた。",
-      "start_ms": 33029,
-      "end_ms": 41075,
-      "duration_ms": 8046,
+      "text": "せんきゅうひゃくはちじゅうご年には、映画を作る人として初めてぶんかくんしょうを受けた。",
+      "start_ms": 32189,
+      "end_ms": 40188,
+      "duration_ms": 7999,
       "clauses": [
         {
           "index": 0,
-          "text": "1985年には、",
-          "start_ms": 33029,
-          "end_ms": 36091,
-          "duration_ms": 3062
+          "text": "せんきゅうひゃくはちじゅうご年には、",
+          "start_ms": 32189,
+          "end_ms": 35239,
+          "duration_ms": 3050
         },
         {
           "index": 1,
-          "text": "映画を作る人として初めて文化勲章を受けた。",
-          "start_ms": 36341,
-          "end_ms": 41075,
-          "duration_ms": 4734
+          "text": "映画を作る人として初めてぶんかくんしょうを受けた。",
+          "start_ms": 35489,
+          "end_ms": 40188,
+          "duration_ms": 4699
         }
       ]
     }

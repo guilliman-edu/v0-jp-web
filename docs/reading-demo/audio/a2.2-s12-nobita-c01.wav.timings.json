@@ -2,98 +2,98 @@
   "audio_file": "a2.2-s12-nobita-c01.wav",
   "sample_rate": 44100,
   "pause_ms": 500,
-  "total_duration_ms": 61197,
+  "total_duration_ms": 64301,
   "sentences": [
     {
       "index": 0,
       "text": "ドラえもんが来たひ",
       "start_ms": 0,
-      "end_ms": 2168,
-      "duration_ms": 2168,
+      "end_ms": 2122,
+      "duration_ms": 2122,
       "clauses": [
         {
           "index": 0,
           "text": "ドラえもんが来たひ",
           "start_ms": 0,
-          "end_ms": 2168,
-          "duration_ms": 2168
+          "end_ms": 2122,
+          "duration_ms": 2122
         }
       ]
     },
     {
       "index": 1,
       "text": "のびのびたは、ふじこ・エフ・ふじおのまんが『ドラえもん』のおとこのこです。",
-      "start_ms": 2668,
-      "end_ms": 9297,
-      "duration_ms": 6629,
+      "start_ms": 2622,
+      "end_ms": 9286,
+      "duration_ms": 6664,
       "clauses": [
         {
           "index": 0,
           "text": "のびのびたは、",
-          "start_ms": 2668,
-          "end_ms": 4534,
-          "duration_ms": 1866
+          "start_ms": 2622,
+          "end_ms": 4523,
+          "duration_ms": 1901
         },
         {
           "index": 1,
           "text": "ふじこ・エフ・ふじおのまんが『ドラえもん』のおとこのこです。",
-          "start_ms": 4784,
-          "end_ms": 9297,
+          "start_ms": 4773,
+          "end_ms": 9286,
           "duration_ms": 4513
         }
       ]
     },
     {
       "index": 2,
-      "text": "にほんのまちに住んでいます。",
-      "start_ms": 9797,
-      "end_ms": 12534,
-      "duration_ms": 2737,
+      "text": "にほんのまちにすんでいます。",
+      "start_ms": 9786,
+      "end_ms": 12500,
+      "duration_ms": 2714,
       "clauses": [
         {
           "index": 0,
-          "text": "にほんのまちに住んでいます。",
-          "start_ms": 9797,
-          "end_ms": 12534,
-          "duration_ms": 2737
+          "text": "にほんのまちにすんでいます。",
+          "start_ms": 9786,
+          "end_ms": 12500,
+          "duration_ms": 2714
         }
       ]
     },
     {
       "index": 3,
       "text": "しょうがくせいです。",
-      "start_ms": 13034,
-      "end_ms": 15063,
-      "duration_ms": 2029,
+      "start_ms": 13000,
+      "end_ms": 15087,
+      "duration_ms": 2087,
       "clauses": [
         {
           "index": 0,
           "text": "しょうがくせいです。",
-          "start_ms": 13034,
-          "end_ms": 15063,
-          "duration_ms": 2029
+          "start_ms": 13000,
+          "end_ms": 15087,
+          "duration_ms": 2087
         }
       ]
     },
     {
       "index": 4,
       "text": "べんきょうもスポーツもにがてで、せいせきもわるいです。",
-      "start_ms": 15563,
-      "end_ms": 20903,
-      "duration_ms": 5340,
+      "start_ms": 15587,
+      "end_ms": 20881,
+      "duration_ms": 5294,
       "clauses": [
         {
           "index": 0,
           "text": "べんきょうもスポーツもにがてで、",
-          "start_ms": 15563,
-          "end_ms": 18288,
-          "duration_ms": 2725
+          "start_ms": 15587,
+          "end_ms": 18266,
+          "duration_ms": 2679
         },
         {
           "index": 1,
           "text": "せいせきもわるいです。",
-          "start_ms": 18538,
-          "end_ms": 20903,
+          "start_ms": 18516,
+          "end_ms": 20881,
           "duration_ms": 2365
         }
       ]
@@ -101,145 +101,152 @@
     {
       "index": 5,
       "text": "でも、ともだちがたくさんいます。",
-      "start_ms": 21403,
-      "end_ms": 25222,
-      "duration_ms": 3819,
+      "start_ms": 21381,
+      "end_ms": 25201,
+      "duration_ms": 3820,
       "clauses": [
         {
           "index": 0,
           "text": "でも、",
-          "start_ms": 21403,
-          "end_ms": 22398,
-          "duration_ms": 995
+          "start_ms": 21381,
+          "end_ms": 22353,
+          "duration_ms": 972
         },
         {
           "index": 1,
           "text": "ともだちがたくさんいます。",
-          "start_ms": 22648,
-          "end_ms": 25222,
-          "duration_ms": 2574
+          "start_ms": 22603,
+          "end_ms": 25201,
+          "duration_ms": 2598
         }
       ]
     },
     {
       "index": 6,
-      "text": "ほんとうは、のびたのしょうらいはあまりよくありませんでした。",
-      "start_ms": 25722,
-      "end_ms": 31899,
-      "duration_ms": 6177,
+      "text": "実は、もともとのみらいでは、のびたのせいかつはあまりよくありませんでした。",
+      "start_ms": 25701,
+      "end_ms": 34354,
+      "duration_ms": 8653,
       "clauses": [
         {
           "index": 0,
-          "text": "ほんとうは、",
-          "start_ms": 25722,
-          "end_ms": 27333,
-          "duration_ms": 1611
+          "text": "実は、",
+          "start_ms": 25701,
+          "end_ms": 27172,
+          "duration_ms": 1471
         },
         {
           "index": 1,
-          "text": "のびたのしょうらいはあまりよくありませんでした。",
-          "start_ms": 27583,
-          "end_ms": 31899,
-          "duration_ms": 4316
+          "text": "もともとのみらいでは、",
+          "start_ms": 27422,
+          "end_ms": 29753,
+          "duration_ms": 2331
+        },
+        {
+          "index": 2,
+          "text": "のびたのせいかつはあまりよくありませんでした。",
+          "start_ms": 30003,
+          "end_ms": 34354,
+          "duration_ms": 4351
         }
       ]
     },
     {
       "index": 7,
-      "text": "ですから、みらいに住んでいるまごのまごのセワシは、「のびたさんのせいかつが楽しくなるといいですね」と言って、ドラえもんを送りました。",
-      "start_ms": 32399,
-      "end_ms": 45884,
+      "text": "ですから、みらいに住んでいるまごのまごのセワシは、「のびたさんのせいかつが楽しくなるといいですね」と言って、ドラえもんをおくりました。",
+      "start_ms": 34854,
+      "end_ms": 48339,
       "duration_ms": 13485,
       "clauses": [
         {
           "index": 0,
           "text": "ですから、",
-          "start_ms": 32399,
-          "end_ms": 33870,
-          "duration_ms": 1471
+          "start_ms": 34854,
+          "end_ms": 36302,
+          "duration_ms": 1448
         },
         {
           "index": 1,
           "text": "みらいに住んでいるまごのまごのセワシは、",
-          "start_ms": 34120,
-          "end_ms": 37681,
-          "duration_ms": 3561
+          "start_ms": 36552,
+          "end_ms": 40148,
+          "duration_ms": 3596
         },
         {
           "index": 2,
           "text": "「のびたさんのせいかつが楽しくなるといいですね」と言って、",
-          "start_ms": 37931,
-          "end_ms": 43176,
-          "duration_ms": 5245
+          "start_ms": 40398,
+          "end_ms": 45666,
+          "duration_ms": 5268
         },
         {
           "index": 3,
-          "text": "ドラえもんを送りました。",
-          "start_ms": 43426,
-          "end_ms": 45884,
-          "duration_ms": 2458
+          "text": "ドラえもんをおくりました。",
+          "start_ms": 45916,
+          "end_ms": 48339,
+          "duration_ms": 2423
         }
       ]
     },
     {
       "index": 8,
-      "text": "ドラえもんはみらいから来ました。",
-      "start_ms": 46384,
-      "end_ms": 49492,
+      "text": "ドラえもんはみらいからきました。",
+      "start_ms": 48839,
+      "end_ms": 51947,
       "duration_ms": 3108,
       "clauses": [
         {
           "index": 0,
-          "text": "ドラえもんはみらいから来ました。",
-          "start_ms": 46384,
-          "end_ms": 49492,
+          "text": "ドラえもんはみらいからきました。",
+          "start_ms": 48839,
+          "end_ms": 51947,
           "duration_ms": 3108
         }
       ]
     },
     {
       "index": 9,
-      "text": "そして、のびたのいえに住みました。",
-      "start_ms": 49992,
-      "end_ms": 54276,
-      "duration_ms": 4284,
+      "text": "そして、のびたのいえにすむことになりました。",
+      "start_ms": 52447,
+      "end_ms": 57474,
+      "duration_ms": 5027,
       "clauses": [
         {
           "index": 0,
           "text": "そして、",
-          "start_ms": 49992,
-          "end_ms": 51347,
-          "duration_ms": 1355
+          "start_ms": 52447,
+          "end_ms": 53779,
+          "duration_ms": 1332
         },
         {
           "index": 1,
-          "text": "のびたのいえに住みました。",
-          "start_ms": 51597,
-          "end_ms": 54276,
-          "duration_ms": 2679
+          "text": "のびたのいえにすむことになりました。",
+          "start_ms": 54029,
+          "end_ms": 57474,
+          "duration_ms": 3445
         }
       ]
     },
     {
       "index": 10,
-      "text": "ドラえもんは、のびたのせいかつをよくしたいと思っていました。",
-      "start_ms": 54776,
-      "end_ms": 61197,
-      "duration_ms": 6421,
+      "text": "ドラえもんは、のびたのせいかつをよくしたいとおもっていました。",
+      "start_ms": 57974,
+      "end_ms": 64301,
+      "duration_ms": 6327,
       "clauses": [
         {
           "index": 0,
           "text": "ドラえもんは、",
-          "start_ms": 54776,
-          "end_ms": 56503,
-          "duration_ms": 1727
+          "start_ms": 57974,
+          "end_ms": 59654,
+          "duration_ms": 1680
         },
         {
           "index": 1,
-          "text": "のびたのせいかつをよくしたいと思っていました。",
-          "start_ms": 56753,
-          "end_ms": 61197,
-          "duration_ms": 4444
+          "text": "のびたのせいかつをよくしたいとおもっていました。",
+          "start_ms": 59904,
+          "end_ms": 64301,
+          "duration_ms": 4397
         }
       ]
     }

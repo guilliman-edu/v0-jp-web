@@ -2,150 +2,164 @@
   "audio_file": "a2.2-s8-chocolate-c02-slow.wav",
   "sample_rate": 44100,
   "pause_ms": 500,
-  "total_duration_ms": 57686,
+  "total_duration_ms": 61836,
   "sentences": [
     {
       "index": 0,
       "text": "デパートのこうこくと森永のこうこく",
       "start_ms": 0,
-      "end_ms": 3916,
-      "duration_ms": 3916,
+      "end_ms": 3939,
+      "duration_ms": 3939,
       "clauses": [
         {
           "index": 0,
           "text": "デパートのこうこくと森永のこうこく",
           "start_ms": 0,
-          "end_ms": 3916,
-          "duration_ms": 3916
+          "end_ms": 3939,
+          "duration_ms": 3939
         }
       ]
     },
     {
       "index": 1,
-      "text": "バレンタインデーはせんきゅうひゃくごじゅう年代に日本でゆうめいになりました。",
-      "start_ms": 4416,
-      "end_ms": 11002,
-      "duration_ms": 6586,
+      "text": "バレンタインデーはせんきゅうひゃくごじゅう年代に、日本でゆうめいになり始めました。",
+      "start_ms": 4439,
+      "end_ms": 12868,
+      "duration_ms": 8429,
       "clauses": [
         {
           "index": 0,
-          "text": "バレンタインデーはせんきゅうひゃくごじゅう年代に日本でゆうめいになりました。",
-          "start_ms": 4416,
-          "end_ms": 11002,
-          "duration_ms": 6586
+          "text": "バレンタインデーはせんきゅうひゃくごじゅう年代に、",
+          "start_ms": 4439,
+          "end_ms": 9109,
+          "duration_ms": 4670
+        },
+        {
+          "index": 1,
+          "text": "日本でゆうめいになり始めました。",
+          "start_ms": 9359,
+          "end_ms": 12868,
+          "duration_ms": 3509
         }
       ]
     },
     {
       "index": 2,
       "text": "せんきゅうひゃくごじゅうはち年、メリーチョコレートカムパニーというかいしゃが、いせたんのみせに「バレンタインセール」と書いたこうこくを出して、チョコレートを売りました。",
-      "start_ms": 11502,
-      "end_ms": 26963,
-      "duration_ms": 15461,
+      "start_ms": 13368,
+      "end_ms": 29015,
+      "duration_ms": 15647,
       "clauses": [
         {
           "index": 0,
           "text": "せんきゅうひゃくごじゅうはち年、",
-          "start_ms": 11502,
-          "end_ms": 14559,
-          "duration_ms": 3057
+          "start_ms": 13368,
+          "end_ms": 16506,
+          "duration_ms": 3138
         },
         {
           "index": 1,
           "text": "メリーチョコレートカムパニーというかいしゃが、",
-          "start_ms": 14809,
-          "end_ms": 18713,
-          "duration_ms": 3904
+          "start_ms": 16756,
+          "end_ms": 20672,
+          "duration_ms": 3916
         },
         {
           "index": 2,
           "text": "いせたんのみせに「バレンタインセール」と書いたこうこくを出して、",
-          "start_ms": 18963,
-          "end_ms": 24237,
-          "duration_ms": 5274
+          "start_ms": 20922,
+          "end_ms": 26231,
+          "duration_ms": 5309
         },
         {
           "index": 3,
           "text": "チョコレートを売りました。",
-          "start_ms": 24487,
-          "end_ms": 26963,
-          "duration_ms": 2476
+          "start_ms": 26481,
+          "end_ms": 29015,
+          "duration_ms": 2534
         }
       ]
     },
     {
       "index": 3,
       "text": "さらにせんきゅうひゃくろくじゅう年には、もりながせいかがテレビやしんぶんで、バレンタインのこうこくをたくさん出しました。",
-      "start_ms": 27463,
-      "end_ms": 39548,
-      "duration_ms": 12085,
+      "start_ms": 29515,
+      "end_ms": 41750,
+      "duration_ms": 12235,
       "clauses": [
         {
           "index": 0,
           "text": "さらにせんきゅうひゃくろくじゅう年には、",
-          "start_ms": 27463,
-          "end_ms": 31054,
-          "duration_ms": 3591
+          "start_ms": 29515,
+          "end_ms": 33233,
+          "duration_ms": 3718
         },
         {
           "index": 1,
           "text": "もりながせいかがテレビやしんぶんで、",
-          "start_ms": 31304,
-          "end_ms": 34953,
-          "duration_ms": 3649
+          "start_ms": 33483,
+          "end_ms": 37178,
+          "duration_ms": 3695
         },
         {
           "index": 2,
           "text": "バレンタインのこうこくをたくさん出しました。",
-          "start_ms": 35203,
-          "end_ms": 39548,
-          "duration_ms": 4345
+          "start_ms": 37428,
+          "end_ms": 41750,
+          "duration_ms": 4322
         }
       ]
     },
     {
       "index": 4,
       "text": "こうして、バレンタインデーは日本でおおきいぎょうじになりました。",
-      "start_ms": 40048,
-      "end_ms": 46899,
-      "duration_ms": 6851,
+      "start_ms": 42250,
+      "end_ms": 49077,
+      "duration_ms": 6827,
       "clauses": [
         {
           "index": 0,
           "text": "こうして、",
-          "start_ms": 40048,
-          "end_ms": 41619,
-          "duration_ms": 1571
+          "start_ms": 42250,
+          "end_ms": 43797,
+          "duration_ms": 1547
         },
         {
           "index": 1,
           "text": "バレンタインデーは日本でおおきいぎょうじになりました。",
-          "start_ms": 41869,
-          "end_ms": 46899,
+          "start_ms": 44047,
+          "end_ms": 49077,
           "duration_ms": 5030
         }
       ]
     },
     {
       "index": 5,
-      "text": "すきな男の人にチョコレートをあげる人もおおいし、いちねんでチョコレートをたくさん食べられる日にもなりました。",
-      "start_ms": 47399,
-      "end_ms": 57686,
-      "duration_ms": 10287,
+      "text": "すきな男の人にチョコレートをあげる人もおおいし、みせでいろいろなチョコレートが買えるし、とても楽しい日になりました。",
+      "start_ms": 49577,
+      "end_ms": 61836,
+      "duration_ms": 12259,
       "clauses": [
         {
           "index": 0,
           "text": "すきな男の人にチョコレートをあげる人もおおいし、",
-          "start_ms": 47399,
-          "end_ms": 52336,
-          "duration_ms": 4937
+          "start_ms": 49577,
+          "end_ms": 54433,
+          "duration_ms": 4856
         },
         {
           "index": 1,
-          "text": "いちねんでチョコレートをたくさん食べられる日にもなりました。",
-          "start_ms": 52586,
-          "end_ms": 57686,
-          "duration_ms": 5100
+          "text": "みせでいろいろなチョコレートが買えるし、",
+          "start_ms": 54683,
+          "end_ms": 58378,
+          "duration_ms": 3695
+        },
+        {
+          "index": 2,
+          "text": "とても楽しい日になりました。",
+          "start_ms": 58628,
+          "end_ms": 61836,
+          "duration_ms": 3208
         }
       ]
     }

@@ -2,82 +2,82 @@
   "audio_file": "a2.2-s1-densha-otoko-slow.wav",
   "sample_rate": 44100,
   "pause_ms": 500,
-  "total_duration_ms": 216057,
+  "total_duration_ms": 227706,
   "sentences": [
     {
       "index": 0,
-      "text": "でんしゃおとこの物語",
+      "text": "でんしゃおとこのものがたり",
       "start_ms": 0,
-      "end_ms": 2848,
-      "duration_ms": 2848,
+      "end_ms": 2824,
+      "duration_ms": 2824,
       "clauses": [
         {
           "index": 0,
-          "text": "でんしゃおとこの物語",
+          "text": "でんしゃおとこのものがたり",
           "start_ms": 0,
-          "end_ms": 2848,
-          "duration_ms": 2848
+          "end_ms": 2824,
+          "duration_ms": 2824
         }
       ]
     },
     {
       "index": 1,
-      "text": "にせんよ年のにほんで、あることが起きました。",
-      "start_ms": 3348,
-      "end_ms": 8794,
-      "duration_ms": 5446,
+      "text": "にせんよ年のにほんで、あることがおきました。",
+      "start_ms": 3324,
+      "end_ms": 8805,
+      "duration_ms": 5481,
       "clauses": [
         {
           "index": 0,
           "text": "にせんよ年のにほんで、",
-          "start_ms": 3348,
+          "start_ms": 3324,
           "end_ms": 5963,
-          "duration_ms": 2615
+          "duration_ms": 2639
         },
         {
           "index": 1,
-          "text": "あることが起きました。",
+          "text": "あることがおきました。",
           "start_ms": 6213,
-          "end_ms": 8794,
-          "duration_ms": 2581
+          "end_ms": 8805,
+          "duration_ms": 2592
         }
       ]
     },
     {
       "index": 2,
-      "text": "にほんのインターネットのばしょで、おとこのことおんなのこのあいだにとてもいいことが起きました。",
-      "start_ms": 9294,
-      "end_ms": 18316,
-      "duration_ms": 9022,
+      "text": "にほんのインターネットのけいじばんで、男の人とおんなのこのあいだにとてもいいことがおきました。",
+      "start_ms": 9305,
+      "end_ms": 19093,
+      "duration_ms": 9788,
       "clauses": [
         {
           "index": 0,
-          "text": "にほんのインターネットのばしょで、",
-          "start_ms": 9294,
-          "end_ms": 12293,
-          "duration_ms": 2999
+          "text": "にほんのインターネットのけいじばんで、",
+          "start_ms": 9305,
+          "end_ms": 12687,
+          "duration_ms": 3382
         },
         {
           "index": 1,
-          "text": "おとこのことおんなのこのあいだにとてもいいことが起きました。",
-          "start_ms": 12543,
-          "end_ms": 18316,
-          "duration_ms": 5773
+          "text": "男の人とおんなのこのあいだにとてもいいことがおきました。",
+          "start_ms": 12937,
+          "end_ms": 19093,
+          "duration_ms": 6156
         }
       ]
     },
     {
       "index": 3,
       "text": "これはしょうせつになりました。",
-      "start_ms": 18816,
-      "end_ms": 21989,
+      "start_ms": 19593,
+      "end_ms": 22766,
       "duration_ms": 3173,
       "clauses": [
         {
           "index": 0,
           "text": "これはしょうせつになりました。",
-          "start_ms": 18816,
-          "end_ms": 21989,
+          "start_ms": 19593,
+          "end_ms": 22766,
           "duration_ms": 3173
         }
       ]
@@ -85,691 +85,712 @@
     {
       "index": 4,
       "text": "テレビでもみることができました。",
-      "start_ms": 22489,
-      "end_ms": 25720,
-      "duration_ms": 3231,
+      "start_ms": 23266,
+      "end_ms": 26624,
+      "duration_ms": 3358,
       "clauses": [
         {
           "index": 0,
           "text": "テレビでもみることができました。",
-          "start_ms": 22489,
-          "end_ms": 25720,
-          "duration_ms": 3231
+          "start_ms": 23266,
+          "end_ms": 26624,
+          "duration_ms": 3358
         }
       ]
     },
     {
       "index": 5,
       "text": "えいがにもなりました。",
-      "start_ms": 26220,
-      "end_ms": 28731,
-      "duration_ms": 2511,
+      "start_ms": 27124,
+      "end_ms": 29623,
+      "duration_ms": 2499,
       "clauses": [
         {
           "index": 0,
           "text": "えいがにもなりました。",
-          "start_ms": 26220,
-          "end_ms": 28731,
-          "duration_ms": 2511
+          "start_ms": 27124,
+          "end_ms": 29623,
+          "duration_ms": 2499
         }
       ]
     },
     {
       "index": 6,
       "text": "そして、せかいじゅうでゆうめいになりました。",
-      "start_ms": 29231,
-      "end_ms": 34596,
-      "duration_ms": 5365,
+      "start_ms": 30123,
+      "end_ms": 35314,
+      "duration_ms": 5191,
       "clauses": [
         {
           "index": 0,
           "text": "そして、",
-          "start_ms": 29231,
-          "end_ms": 30767,
-          "duration_ms": 1536
+          "start_ms": 30123,
+          "end_ms": 31647,
+          "duration_ms": 1524
         },
         {
           "index": 1,
           "text": "せかいじゅうでゆうめいになりました。",
-          "start_ms": 31017,
-          "end_ms": 34596,
-          "duration_ms": 3579
+          "start_ms": 31897,
+          "end_ms": 35314,
+          "duration_ms": 3417
         }
       ]
     },
     {
       "index": 7,
       "text": "男の人は22歳で、オタクです。",
-      "start_ms": 35096,
-      "end_ms": 40589,
+      "start_ms": 35814,
+      "end_ms": 41307,
       "duration_ms": 5493,
       "clauses": [
         {
           "index": 0,
           "text": "男の人は22歳で、",
-          "start_ms": 35096,
-          "end_ms": 38571,
-          "duration_ms": 3475
+          "start_ms": 35814,
+          "end_ms": 39231,
+          "duration_ms": 3417
         },
         {
           "index": 1,
           "text": "オタクです。",
-          "start_ms": 38821,
-          "end_ms": 40589,
-          "duration_ms": 1768
+          "start_ms": 39481,
+          "end_ms": 41307,
+          "duration_ms": 1826
         }
       ]
     },
     {
       "index": 8,
       "text": "とてもしんせつな人です。",
-      "start_ms": 41089,
-      "end_ms": 43937,
-      "duration_ms": 2848,
+      "start_ms": 41807,
+      "end_ms": 44736,
+      "duration_ms": 2929,
       "clauses": [
         {
           "index": 0,
           "text": "とてもしんせつな人です。",
-          "start_ms": 41089,
-          "end_ms": 43937,
-          "duration_ms": 2848
+          "start_ms": 41807,
+          "end_ms": 44736,
+          "duration_ms": 2929
         }
       ]
     },
     {
       "index": 9,
       "text": "かれのしゅみはアニメとまんがとゲームでした。",
-      "start_ms": 44437,
-      "end_ms": 48933,
-      "duration_ms": 4496,
+      "start_ms": 45236,
+      "end_ms": 49697,
+      "duration_ms": 4461,
       "clauses": [
         {
           "index": 0,
           "text": "かれのしゅみはアニメとまんがとゲームでした。",
-          "start_ms": 44437,
-          "end_ms": 48933,
-          "duration_ms": 4496
+          "start_ms": 45236,
+          "end_ms": 49697,
+          "duration_ms": 4461
         }
       ]
     },
     {
       "index": 10,
-      "text": "おんなのこと付き合ったことがありませんでした。",
-      "start_ms": 49433,
-      "end_ms": 53616,
-      "duration_ms": 4183,
+      "text": "おんなのことつきあったことがありませんでした。",
+      "start_ms": 50197,
+      "end_ms": 54322,
+      "duration_ms": 4125,
       "clauses": [
         {
           "index": 0,
-          "text": "おんなのこと付き合ったことがありませんでした。",
-          "start_ms": 49433,
-          "end_ms": 53616,
-          "duration_ms": 4183
+          "text": "おんなのことつきあったことがありませんでした。",
+          "start_ms": 50197,
+          "end_ms": 54322,
+          "duration_ms": 4125
         }
       ]
     },
     {
       "index": 11,
-      "text": "あるひ / にち、かれはでんしゃのなかにいました。",
-      "start_ms": 54116,
-      "end_ms": 59481,
-      "duration_ms": 5365,
+      "text": "あるひ、かれはでんしゃのなかにいました。",
+      "start_ms": 54822,
+      "end_ms": 59839,
+      "duration_ms": 5017,
       "clauses": [
         {
           "index": 0,
-          "text": "あるひ / にち、",
-          "start_ms": 54116,
-          "end_ms": 55954,
-          "duration_ms": 1838
+          "text": "あるひ、",
+          "start_ms": 54822,
+          "end_ms": 56265,
+          "duration_ms": 1443
         },
         {
           "index": 1,
           "text": "かれはでんしゃのなかにいました。",
-          "start_ms": 56204,
-          "end_ms": 59481,
-          "duration_ms": 3277
+          "start_ms": 56515,
+          "end_ms": 59839,
+          "duration_ms": 3324
         }
       ]
     },
     {
       "index": 12,
-      "text": "そのとき、おさけを飲んだ男の人が、わかいおんなのこにわるいことをしていました。",
-      "start_ms": 59981,
-      "end_ms": 69430,
-      "duration_ms": 9449,
+      "text": "そのとき、おさけをのんだ男の人が、わかいおんなのこにわるいことをしていました。",
+      "start_ms": 60339,
+      "end_ms": 69824,
+      "duration_ms": 9485,
       "clauses": [
         {
           "index": 0,
           "text": "そのとき、",
-          "start_ms": 59981,
-          "end_ms": 61784,
+          "start_ms": 60339,
+          "end_ms": 62142,
           "duration_ms": 1803
         },
         {
           "index": 1,
-          "text": "おさけを飲んだ男の人が、",
-          "start_ms": 62034,
-          "end_ms": 65137,
-          "duration_ms": 3103
+          "text": "おさけをのんだ男の人が、",
+          "start_ms": 62392,
+          "end_ms": 65507,
+          "duration_ms": 3115
         },
         {
           "index": 2,
           "text": "わかいおんなのこにわるいことをしていました。",
-          "start_ms": 65387,
-          "end_ms": 69430,
-          "duration_ms": 4043
+          "start_ms": 65757,
+          "end_ms": 69824,
+          "duration_ms": 4067
         }
       ]
     },
     {
       "index": 13,
-      "text": "おんなのこはとても困っていました。",
-      "start_ms": 69930,
-      "end_ms": 73788,
-      "duration_ms": 3858,
+      "text": "おんなのこはとてもこまっていました。",
+      "start_ms": 70324,
+      "end_ms": 74147,
+      "duration_ms": 3823,
       "clauses": [
         {
           "index": 0,
-          "text": "おんなのこはとても困っていました。",
-          "start_ms": 69930,
-          "end_ms": 73788,
-          "duration_ms": 3858
+          "text": "おんなのこはとてもこまっていました。",
+          "start_ms": 70324,
+          "end_ms": 74147,
+          "duration_ms": 3823
         }
       ]
     },
     {
       "index": 14,
-      "text": "かれはちょっと怖かったですが、立って、おんなのこのまえに行きました。",
-      "start_ms": 74288,
-      "end_ms": 82634,
-      "duration_ms": 8346,
+      "text": "かれはちょっと怖かったですが、たって、おんなのこのまえに行きました。",
+      "start_ms": 74647,
+      "end_ms": 82947,
+      "duration_ms": 8300,
       "clauses": [
         {
           "index": 0,
           "text": "かれはちょっと怖かったですが、",
-          "start_ms": 74288,
-          "end_ms": 77646,
-          "duration_ms": 3358
+          "start_ms": 74647,
+          "end_ms": 77936,
+          "duration_ms": 3289
         },
         {
           "index": 1,
-          "text": "立って、",
-          "start_ms": 77896,
-          "end_ms": 79327,
+          "text": "たって、",
+          "start_ms": 78186,
+          "end_ms": 79617,
           "duration_ms": 1431
         },
         {
           "index": 2,
           "text": "おんなのこのまえに行きました。",
-          "start_ms": 79577,
-          "end_ms": 82634,
-          "duration_ms": 3057
+          "start_ms": 79867,
+          "end_ms": 82947,
+          "duration_ms": 3080
         }
       ]
     },
     {
       "index": 15,
       "text": "おんなのこを助けました。",
-      "start_ms": 83134,
-      "end_ms": 85935,
-      "duration_ms": 2801,
+      "start_ms": 83447,
+      "end_ms": 86144,
+      "duration_ms": 2697,
       "clauses": [
         {
           "index": 0,
           "text": "おんなのこを助けました。",
-          "start_ms": 83134,
-          "end_ms": 85935,
-          "duration_ms": 2801
+          "start_ms": 83447,
+          "end_ms": 86144,
+          "duration_ms": 2697
         }
       ]
     },
     {
       "index": 16,
-      "text": "おんなのこはとてもおれいを言いました。",
-      "start_ms": 86435,
-      "end_ms": 90084,
-      "duration_ms": 3649,
+      "text": "インターネットのみんなは、かれを「でんしゃおとこ」とよびました。",
+      "start_ms": 86644,
+      "end_ms": 92845,
+      "duration_ms": 6201,
       "clauses": [
         {
           "index": 0,
-          "text": "おんなのこはとてもおれいを言いました。",
-          "start_ms": 86435,
-          "end_ms": 90084,
-          "duration_ms": 3649
+          "text": "インターネットのみんなは、",
+          "start_ms": 86644,
+          "end_ms": 89213,
+          "duration_ms": 2569
+        },
+        {
+          "index": 1,
+          "text": "かれを「でんしゃおとこ」とよびました。",
+          "start_ms": 89463,
+          "end_ms": 92845,
+          "duration_ms": 3382
         }
       ]
     },
     {
       "index": 17,
-      "text": "あとで、おれいに、エルメスのとてもたかいおちゃのコップをかれにあげました。",
-      "start_ms": 90584,
-      "end_ms": 99185,
-      "duration_ms": 8601,
+      "text": "おんなのこは何度もおれいをいいました。",
+      "start_ms": 93345,
+      "end_ms": 97261,
+      "duration_ms": 3916,
       "clauses": [
         {
           "index": 0,
-          "text": "あとで、",
-          "start_ms": 90584,
-          "end_ms": 91864,
-          "duration_ms": 1280
-        },
-        {
-          "index": 1,
-          "text": "おれいに、",
-          "start_ms": 92114,
-          "end_ms": 93510,
-          "duration_ms": 1396
-        },
-        {
-          "index": 2,
-          "text": "エルメスのとてもたかいおちゃのコップをかれにあげました。",
-          "start_ms": 93760,
-          "end_ms": 99185,
-          "duration_ms": 5425
+          "text": "おんなのこは何度もおれいをいいました。",
+          "start_ms": 93345,
+          "end_ms": 97261,
+          "duration_ms": 3916
         }
       ]
     },
     {
       "index": 18,
-      "text": "おんなのこのなまえはエルメスです。",
-      "start_ms": 99685,
-      "end_ms": 103531,
-      "duration_ms": 3846,
+      "text": "あとで、おれいに、エルメスのとてもたかいティーカップをかれにあげました。",
+      "start_ms": 97761,
+      "end_ms": 106107,
+      "duration_ms": 8346,
       "clauses": [
         {
           "index": 0,
-          "text": "おんなのこのなまえはエルメスです。",
-          "start_ms": 99685,
-          "end_ms": 103531,
-          "duration_ms": 3846
+          "text": "あとで、",
+          "start_ms": 97761,
+          "end_ms": 99064,
+          "duration_ms": 1303
+        },
+        {
+          "index": 1,
+          "text": "おれいに、",
+          "start_ms": 99314,
+          "end_ms": 100722,
+          "duration_ms": 1408
+        },
+        {
+          "index": 2,
+          "text": "エルメスのとてもたかいティーカップをかれにあげました。",
+          "start_ms": 100972,
+          "end_ms": 106107,
+          "duration_ms": 5135
         }
       ]
     },
     {
       "index": 19,
-      "text": "男の人はどうしようかと思いました。",
-      "start_ms": 104031,
-      "end_ms": 108318,
-      "duration_ms": 4287,
+      "text": "それで、インターネットのみんなは、おんなのこを「エルメス」とよびました。",
+      "start_ms": 106607,
+      "end_ms": 114477,
+      "duration_ms": 7870,
       "clauses": [
         {
           "index": 0,
-          "text": "男の人はどうしようかと思いました。",
-          "start_ms": 104031,
-          "end_ms": 108318,
-          "duration_ms": 4287
+          "text": "それで、",
+          "start_ms": 106607,
+          "end_ms": 107980,
+          "duration_ms": 1373
+        },
+        {
+          "index": 1,
+          "text": "インターネットのみんなは、",
+          "start_ms": 108230,
+          "end_ms": 110799,
+          "duration_ms": 2569
+        },
+        {
+          "index": 2,
+          "text": "おんなのこを「エルメス」とよびました。",
+          "start_ms": 111049,
+          "end_ms": 114477,
+          "duration_ms": 3428
         }
       ]
     },
     {
       "index": 20,
-      "text": "そこで、かれはなやみをインターネットのばしょに書きました。",
-      "start_ms": 108818,
-      "end_ms": 115007,
-      "duration_ms": 6189,
+      "text": "男の人はどうしようかとおもいました。",
+      "start_ms": 114977,
+      "end_ms": 119427,
+      "duration_ms": 4450,
       "clauses": [
         {
           "index": 0,
-          "text": "そこで、",
-          "start_ms": 108818,
-          "end_ms": 110133,
-          "duration_ms": 1315
-        },
-        {
-          "index": 1,
-          "text": "かれはなやみをインターネットのばしょに書きました。",
-          "start_ms": 110383,
-          "end_ms": 115007,
-          "duration_ms": 4624
+          "text": "男の人はどうしようかとおもいました。",
+          "start_ms": 114977,
+          "end_ms": 119427,
+          "duration_ms": 4450
         }
       ]
     },
     {
       "index": 21,
-      "text": "すると、かおもなまえも知らない人が、かれを応援しました。",
-      "start_ms": 115507,
-      "end_ms": 123064,
-      "duration_ms": 7557,
+      "text": "そこで、かれはなやみをインターネットのけいじばんにかきました。",
+      "start_ms": 119927,
+      "end_ms": 126522,
+      "duration_ms": 6595,
       "clauses": [
         {
           "index": 0,
-          "text": "すると、",
-          "start_ms": 115507,
-          "end_ms": 116892,
-          "duration_ms": 1385
+          "text": "そこで、",
+          "start_ms": 119927,
+          "end_ms": 121265,
+          "duration_ms": 1338
         },
         {
           "index": 1,
-          "text": "かおもなまえも知らない人が、",
-          "start_ms": 117142,
-          "end_ms": 120245,
-          "duration_ms": 3103
-        },
-        {
-          "index": 2,
-          "text": "かれを応援しました。",
-          "start_ms": 120495,
-          "end_ms": 123064,
-          "duration_ms": 2569
-        }
-      ]
-    },
-    {
-      "index": 22,
-      "text": "みんなで「かみを切ってください」と言いました。",
-      "start_ms": 123564,
-      "end_ms": 127619,
-      "duration_ms": 4055,
-      "clauses": [
-        {
-          "index": 0,
-          "text": "みんなで「かみを切ってください」と言いました。",
-          "start_ms": 123564,
-          "end_ms": 127619,
-          "duration_ms": 4055
-        }
-      ]
-    },
-    {
-      "index": 23,
-      "text": "「ふくを買いに行ってください」とも言いました。",
-      "start_ms": 128119,
-      "end_ms": 131814,
-      "duration_ms": 3695,
-      "clauses": [
-        {
-          "index": 0,
-          "text": "「ふくを買いに行ってください」とも言いました。",
-          "start_ms": 128119,
-          "end_ms": 131814,
-          "duration_ms": 3695
-        }
-      ]
-    },
-    {
-      "index": 24,
-      "text": "そして、ふたりでいるときのことも教えました。",
-      "start_ms": 132314,
-      "end_ms": 137818,
-      "duration_ms": 5504,
-      "clauses": [
-        {
-          "index": 0,
-          "text": "そして、",
-          "start_ms": 132314,
-          "end_ms": 133803,
-          "duration_ms": 1489
-        },
-        {
-          "index": 1,
-          "text": "ふたりでいるときのことも教えました。",
-          "start_ms": 134053,
-          "end_ms": 137818,
-          "duration_ms": 3765
-        }
-      ]
-    },
-    {
-      "index": 25,
-      "text": "ともだちがしんせつなことばを言ったから、男の人は自信をもつようになりました。",
-      "start_ms": 138318,
-      "end_ms": 146980,
-      "duration_ms": 8662,
-      "clauses": [
-        {
-          "index": 0,
-          "text": "ともだちがしんせつなことばを言ったから、",
-          "start_ms": 138318,
-          "end_ms": 142245,
-          "duration_ms": 3927
-        },
-        {
-          "index": 1,
-          "text": "男の人は自信をもつようになりました。",
-          "start_ms": 142495,
-          "end_ms": 146980,
-          "duration_ms": 4485
-        }
-      ]
-    },
-    {
-      "index": 26,
-      "text": "おんなのことあうときは、いつも緊張していました。",
-      "start_ms": 147480,
-      "end_ms": 153495,
-      "duration_ms": 6015,
-      "clauses": [
-        {
-          "index": 0,
-          "text": "おんなのことあうときは、",
-          "start_ms": 147480,
-          "end_ms": 150212,
-          "duration_ms": 2732
-        },
-        {
-          "index": 1,
-          "text": "いつも緊張していました。",
-          "start_ms": 150462,
-          "end_ms": 153495,
-          "duration_ms": 3033
-        }
-      ]
-    },
-    {
-      "index": 27,
-      "text": "でも、かれはまじめに、よくおんなのこに会いました。",
-      "start_ms": 153995,
-      "end_ms": 160646,
-      "duration_ms": 6651,
-      "clauses": [
-        {
-          "index": 0,
-          "text": "でも、",
-          "start_ms": 153995,
-          "end_ms": 155101,
-          "duration_ms": 1106
-        },
-        {
-          "index": 1,
-          "text": "かれはまじめに、",
-          "start_ms": 155351,
-          "end_ms": 157432,
-          "duration_ms": 2081
-        },
-        {
-          "index": 2,
-          "text": "よくおんなのこに会いました。",
-          "start_ms": 157682,
-          "end_ms": 160646,
-          "duration_ms": 2964
-        }
-      ]
-    },
-    {
-      "index": 28,
-      "text": "おんなのこはかれがまじめでしんせつだとわかりました。",
-      "start_ms": 161146,
-      "end_ms": 166374,
-      "duration_ms": 5228,
-      "clauses": [
-        {
-          "index": 0,
-          "text": "おんなのこはかれがまじめでしんせつだとわかりました。",
-          "start_ms": 161146,
-          "end_ms": 166374,
-          "duration_ms": 5228
-        }
-      ]
-    },
-    {
-      "index": 29,
-      "text": "そして、おんなのこもかれのことが好きになりました。",
-      "start_ms": 166874,
-      "end_ms": 173029,
-      "duration_ms": 6155,
-      "clauses": [
-        {
-          "index": 0,
-          "text": "そして、",
-          "start_ms": 166874,
-          "end_ms": 168352,
-          "duration_ms": 1478
-        },
-        {
-          "index": 1,
-          "text": "おんなのこもかれのことが好きになりました。",
-          "start_ms": 168602,
-          "end_ms": 173029,
-          "duration_ms": 4427
-        }
-      ]
-    },
-    {
-      "index": 30,
-      "text": "ともだちもしんぱいして、ふたりのことをまいにち見ていました。",
-      "start_ms": 173529,
-      "end_ms": 180333,
-      "duration_ms": 6804,
-      "clauses": [
-        {
-          "index": 0,
-          "text": "ともだちもしんぱいして、",
-          "start_ms": 173529,
-          "end_ms": 176202,
-          "duration_ms": 2673
-        },
-        {
-          "index": 1,
-          "text": "ふたりのことをまいにち見ていました。",
-          "start_ms": 176452,
-          "end_ms": 180333,
-          "duration_ms": 3881
-        }
-      ]
-    },
-    {
-      "index": 31,
-      "text": "男の人はおんなのこに「あなたのことが好きです」と言いました。",
-      "start_ms": 180833,
-      "end_ms": 186897,
-      "duration_ms": 6064,
-      "clauses": [
-        {
-          "index": 0,
-          "text": "男の人はおんなのこに「あなたのことが好きです」と言いました。",
-          "start_ms": 180833,
-          "end_ms": 186897,
-          "duration_ms": 6064
-        }
-      ]
-    },
-    {
-      "index": 32,
-      "text": "おんなのこは笑って、うれしそうでした。",
-      "start_ms": 187397,
-      "end_ms": 192298,
-      "duration_ms": 4901,
-      "clauses": [
-        {
-          "index": 0,
-          "text": "おんなのこは笑って、",
-          "start_ms": 187397,
-          "end_ms": 189885,
-          "duration_ms": 2488
-        },
-        {
-          "index": 1,
-          "text": "うれしそうでした。",
-          "start_ms": 190135,
-          "end_ms": 192298,
-          "duration_ms": 2163
-        }
-      ]
-    },
-    {
-      "index": 33,
-      "text": "ふたりは恋人になりました。",
-      "start_ms": 192798,
-      "end_ms": 196098,
-      "duration_ms": 3300,
-      "clauses": [
-        {
-          "index": 0,
-          "text": "ふたりは恋人になりました。",
-          "start_ms": 192798,
-          "end_ms": 196098,
-          "duration_ms": 3300
-        }
-      ]
-    },
-    {
-      "index": 34,
-      "text": "男の人は今までしゅみのことをしていました。",
-      "start_ms": 196598,
-      "end_ms": 201605,
-      "duration_ms": 5007,
-      "clauses": [
-        {
-          "index": 0,
-          "text": "男の人は今までしゅみのことをしていました。",
-          "start_ms": 196598,
-          "end_ms": 201605,
+          "text": "かれはなやみをインターネットのけいじばんにかきました。",
+          "start_ms": 121515,
+          "end_ms": 126522,
           "duration_ms": 5007
         }
       ]
     },
     {
-      "index": 35,
-      "text": "そして、あたらしいせかいへはじめて出ました。",
-      "start_ms": 202105,
-      "end_ms": 207586,
-      "duration_ms": 5481,
+      "index": 22,
+      "text": "すると、かおもなまえも知らない人が、かれをおうえんしました。",
+      "start_ms": 127022,
+      "end_ms": 134579,
+      "duration_ms": 7557,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "すると、",
+          "start_ms": 127022,
+          "end_ms": 128430,
+          "duration_ms": 1408
+        },
+        {
+          "index": 1,
+          "text": "かおもなまえも知らない人が、",
+          "start_ms": 128680,
+          "end_ms": 131737,
+          "duration_ms": 3057
+        },
+        {
+          "index": 2,
+          "text": "かれをおうえんしました。",
+          "start_ms": 131987,
+          "end_ms": 134579,
+          "duration_ms": 2592
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "text": "みんなで「かみをきってください」といいました。",
+      "start_ms": 135079,
+      "end_ms": 139192,
+      "duration_ms": 4113,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "みんなで「かみをきってください」といいました。",
+          "start_ms": 135079,
+          "end_ms": 139192,
+          "duration_ms": 4113
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "text": "「ふくをかいにいってください」ともいいました。",
+      "start_ms": 139692,
+      "end_ms": 143503,
+      "duration_ms": 3811,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "「ふくをかいにいってください」ともいいました。",
+          "start_ms": 139692,
+          "end_ms": 143503,
+          "duration_ms": 3811
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "text": "そして、ふたりでいるときのこともおしえました。",
+      "start_ms": 144003,
+      "end_ms": 149495,
+      "duration_ms": 5492,
       "clauses": [
         {
           "index": 0,
           "text": "そして、",
-          "start_ms": 202105,
-          "end_ms": 203629,
-          "duration_ms": 1524
+          "start_ms": 144003,
+          "end_ms": 145515,
+          "duration_ms": 1512
         },
         {
           "index": 1,
-          "text": "あたらしいせかいへはじめて出ました。",
-          "start_ms": 203879,
-          "end_ms": 207586,
-          "duration_ms": 3707
+          "text": "ふたりでいるときのこともおしえました。",
+          "start_ms": 145765,
+          "end_ms": 149495,
+          "duration_ms": 3730
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "text": "インターネットのみんながしんせつなことばを言ったから、男の人はじしんをもつようになりました。",
+      "start_ms": 149995,
+      "end_ms": 159400,
+      "duration_ms": 9405,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "インターネットのみんながしんせつなことばを言ったから、",
+          "start_ms": 149995,
+          "end_ms": 154631,
+          "duration_ms": 4636
+        },
+        {
+          "index": 1,
+          "text": "男の人はじしんをもつようになりました。",
+          "start_ms": 154881,
+          "end_ms": 159400,
+          "duration_ms": 4519
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "text": "おんなのことあうときは、いつもきんちょうしていました。",
+      "start_ms": 159900,
+      "end_ms": 165764,
+      "duration_ms": 5864,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "おんなのことあうときは、",
+          "start_ms": 159900,
+          "end_ms": 162597,
+          "duration_ms": 2697
+        },
+        {
+          "index": 1,
+          "text": "いつもきんちょうしていました。",
+          "start_ms": 162847,
+          "end_ms": 165764,
+          "duration_ms": 2917
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "text": "でも、かれはまじめに、よくおんなのこにあいました。",
+      "start_ms": 166264,
+      "end_ms": 172892,
+      "duration_ms": 6628,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "でも、",
+          "start_ms": 166264,
+          "end_ms": 167370,
+          "duration_ms": 1106
+        },
+        {
+          "index": 1,
+          "text": "かれはまじめに、",
+          "start_ms": 167620,
+          "end_ms": 169690,
+          "duration_ms": 2070
+        },
+        {
+          "index": 2,
+          "text": "よくおんなのこにあいました。",
+          "start_ms": 169940,
+          "end_ms": 172892,
+          "duration_ms": 2952
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "text": "おんなのこはかれがまじめでしんせつだとわかりました。",
+      "start_ms": 173392,
+      "end_ms": 178492,
+      "duration_ms": 5100,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "おんなのこはかれがまじめでしんせつだとわかりました。",
+          "start_ms": 173392,
+          "end_ms": 178492,
+          "duration_ms": 5100
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "text": "そして、おんなのこもかれのことが好きになりました。",
+      "start_ms": 178992,
+      "end_ms": 185123,
+      "duration_ms": 6131,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "そして、",
+          "start_ms": 178992,
+          "end_ms": 180493,
+          "duration_ms": 1501
+        },
+        {
+          "index": 1,
+          "text": "おんなのこもかれのことが好きになりました。",
+          "start_ms": 180743,
+          "end_ms": 185123,
+          "duration_ms": 4380
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "text": "インターネットのみんなもしんぱいして、ふたりのことをまいにちみていました。",
+      "start_ms": 185623,
+      "end_ms": 193170,
+      "duration_ms": 7547,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "インターネットのみんなもしんぱいして、",
+          "start_ms": 185623,
+          "end_ms": 189051,
+          "duration_ms": 3428
+        },
+        {
+          "index": 1,
+          "text": "ふたりのことをまいにちみていました。",
+          "start_ms": 189301,
+          "end_ms": 193170,
+          "duration_ms": 3869
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "text": "男の人はおんなのこに「あなたのことが好きです」といいました。",
+      "start_ms": 193670,
+      "end_ms": 199757,
+      "duration_ms": 6087,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "男の人はおんなのこに「あなたのことが好きです」といいました。",
+          "start_ms": 193670,
+          "end_ms": 199757,
+          "duration_ms": 6087
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "text": "おんなのこはわらって、うれしそうでした。",
+      "start_ms": 200257,
+      "end_ms": 205123,
+      "duration_ms": 4866,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "おんなのこはわらって、",
+          "start_ms": 200257,
+          "end_ms": 202768,
+          "duration_ms": 2511
+        },
+        {
+          "index": 1,
+          "text": "うれしそうでした。",
+          "start_ms": 203018,
+          "end_ms": 205123,
+          "duration_ms": 2105
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "text": "ふたりはこいびとになりました。",
+      "start_ms": 205623,
+      "end_ms": 208981,
+      "duration_ms": 3358,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "ふたりはこいびとになりました。",
+          "start_ms": 205623,
+          "end_ms": 208981,
+          "duration_ms": 3358
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "text": "男の人は今までしゅみのことばかりしていましたが、はじめてあたらしいせかいへでました。",
+      "start_ms": 209481,
+      "end_ms": 219269,
+      "duration_ms": 9788,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "男の人は今までしゅみのことばかりしていましたが、",
+          "start_ms": 209481,
+          "end_ms": 215045,
+          "duration_ms": 5564
+        },
+        {
+          "index": 1,
+          "text": "はじめてあたらしいせかいへでました。",
+          "start_ms": 215295,
+          "end_ms": 219269,
+          "duration_ms": 3974
         }
       ]
     },
     {
       "index": 36,
       "text": "ふたりはとても楽しくなりました。",
-      "start_ms": 208086,
-      "end_ms": 211723,
+      "start_ms": 219769,
+      "end_ms": 223406,
       "duration_ms": 3637,
       "clauses": [
         {
           "index": 0,
           "text": "ふたりはとても楽しくなりました。",
-          "start_ms": 208086,
-          "end_ms": 211723,
+          "start_ms": 219769,
+          "end_ms": 223406,
           "duration_ms": 3637
         }
       ]
     },
     {
       "index": 37,
-      "text": "これはとてもすてきな物語です。",
-      "start_ms": 212223,
-      "end_ms": 216057,
-      "duration_ms": 3834,
+      "text": "これはとてもすてきなものがたりです。",
+      "start_ms": 223906,
+      "end_ms": 227706,
+      "duration_ms": 3800,
       "clauses": [
         {
           "index": 0,
-          "text": "これはとてもすてきな物語です。",
-          "start_ms": 212223,
-          "end_ms": 216057,
-          "duration_ms": 3834
+          "text": "これはとてもすてきなものがたりです。",
+          "start_ms": 223906,
+          "end_ms": 227706,
+          "duration_ms": 3800
         }
       ]
     }

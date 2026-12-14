@@ -2,353 +2,300 @@
   "audio_file": "a2.2-s8-chocolate-c03.wav",
   "sample_rate": 44100,
   "pause_ms": 500,
-  "total_duration_ms": 109183,
+  "total_duration_ms": 94443,
   "sentences": [
     {
       "index": 0,
       "text": "マシュマロからホワイトデーへ",
       "start_ms": 0,
-      "end_ms": 2691,
-      "duration_ms": 2691,
+      "end_ms": 2760,
+      "duration_ms": 2760,
       "clauses": [
         {
           "index": 0,
           "text": "マシュマロからホワイトデーへ",
           "start_ms": 0,
-          "end_ms": 2691,
-          "duration_ms": 2691
+          "end_ms": 2760,
+          "duration_ms": 2760
         }
       ]
     },
     {
       "index": 1,
-      "text": "チョコレートをもらった男の人は、おかえしに何がほしいですか。",
-      "start_ms": 3191,
-      "end_ms": 9693,
-      "duration_ms": 6502,
+      "text": "チョコレートをもらった男の人は、おかえしに何をあげたらいいでしょう。",
+      "start_ms": 3260,
+      "end_ms": 9889,
+      "duration_ms": 6629,
       "clauses": [
         {
           "index": 0,
           "text": "チョコレートをもらった男の人は、",
-          "start_ms": 3191,
-          "end_ms": 6230,
-          "duration_ms": 3039
+          "start_ms": 3260,
+          "end_ms": 6368,
+          "duration_ms": 3108
         },
         {
           "index": 1,
-          "text": "おかえしに何がほしいですか。",
-          "start_ms": 6480,
-          "end_ms": 9693,
-          "duration_ms": 3213
+          "text": "おかえしに何をあげたらいいでしょう。",
+          "start_ms": 6618,
+          "end_ms": 9889,
+          "duration_ms": 3271
         }
       ]
     },
     {
       "index": 2,
       "text": "そこで、ふくおかしのおかしのみせ、いしむらまんせいどうが、せんきゅうひゃくななじゅうはち年に「マシュマロデー」を始めました。",
-      "start_ms": 10193,
-      "end_ms": 22123,
-      "duration_ms": 11930,
+      "start_ms": 10389,
+      "end_ms": 22180,
+      "duration_ms": 11791,
       "clauses": [
         {
           "index": 0,
           "text": "そこで、",
-          "start_ms": 10193,
-          "end_ms": 11409,
+          "start_ms": 10389,
+          "end_ms": 11605,
           "duration_ms": 1216
         },
         {
           "index": 1,
           "text": "ふくおかしのおかしのみせ、",
-          "start_ms": 11659,
-          "end_ms": 14152,
+          "start_ms": 11855,
+          "end_ms": 14348,
           "duration_ms": 2493
         },
         {
           "index": 2,
           "text": "いしむらまんせいどうが、",
-          "start_ms": 14402,
-          "end_ms": 16779,
-          "duration_ms": 2377
+          "start_ms": 14598,
+          "end_ms": 16894,
+          "duration_ms": 2296
         },
         {
           "index": 3,
           "text": "せんきゅうひゃくななじゅうはち年に「マシュマロデー」を始めました。",
-          "start_ms": 17029,
-          "end_ms": 22123,
-          "duration_ms": 5094
+          "start_ms": 17144,
+          "end_ms": 22180,
+          "duration_ms": 5036
         }
       ]
     },
     {
       "index": 3,
       "text": "そして、「おかえしにマシュマロをあげましょう」と言いました。",
-      "start_ms": 22623,
-      "end_ms": 27964,
-      "duration_ms": 5341,
+      "start_ms": 22680,
+      "end_ms": 28044,
+      "duration_ms": 5364,
       "clauses": [
         {
           "index": 0,
           "text": "そして、",
-          "start_ms": 22623,
-          "end_ms": 24025,
-          "duration_ms": 1402
+          "start_ms": 22680,
+          "end_ms": 23989,
+          "duration_ms": 1309
         },
         {
           "index": 1,
           "text": "「おかえしにマシュマロをあげましょう」と言いました。",
-          "start_ms": 24275,
-          "end_ms": 27964,
-          "duration_ms": 3689
+          "start_ms": 24239,
+          "end_ms": 28044,
+          "duration_ms": 3805
         }
       ]
     },
     {
       "index": 4,
-      "text": "その後も、いちねんに一回、あたらしいこうこくやしゃしんを作りました。",
-      "start_ms": 28464,
-      "end_ms": 36606,
-      "duration_ms": 8142,
+      "text": "「マシュマロデー」が「ホワイトデー」というなまえになったときも、みせは「ホワイトデーはマシュマロデー」と言って、「おかえしにマシュマロをあげましょう」と言いました。",
+      "start_ms": 28544,
+      "end_ms": 41006,
+      "duration_ms": 12462,
       "clauses": [
         {
           "index": 0,
-          "text": "その後も、",
-          "start_ms": 28464,
-          "end_ms": 30237,
-          "duration_ms": 1773
+          "text": "「マシュマロデー」が「ホワイトデー」というなまえになったときも、",
+          "start_ms": 28544,
+          "end_ms": 32988,
+          "duration_ms": 4444
         },
         {
           "index": 1,
-          "text": "いちねんに一回、",
-          "start_ms": 30487,
-          "end_ms": 32504,
-          "duration_ms": 2017
+          "text": "みせは「ホワイトデーはマシュマロデー」と言って、",
+          "start_ms": 33238,
+          "end_ms": 36939,
+          "duration_ms": 3701
         },
         {
           "index": 2,
-          "text": "あたらしいこうこくやしゃしんを作りました。",
-          "start_ms": 32754,
-          "end_ms": 36606,
-          "duration_ms": 3852
+          "text": "「おかえしにマシュマロをあげましょう」と言いました。",
+          "start_ms": 37189,
+          "end_ms": 41006,
+          "duration_ms": 3817
         }
       ]
     },
     {
       "index": 5,
-      "text": "「マシュマロデー」が「ホワイトデー」というなまえになったときも、みせは「ホワイトデーはマシュマロデー」と言って、「おかえしにマシュマロをあげましょう」と言いました。",
-      "start_ms": 37106,
-      "end_ms": 49428,
-      "duration_ms": 12322,
+      "text": "でも、とうきょうの「ぜんこくあめがしこうぎょうきょうどうくみあい」は、せんきゅうひゃくはちじゅう年に「ホワイトデー」というぎょうじを作りました。",
+      "start_ms": 41506,
+      "end_ms": 53107,
+      "duration_ms": 11601,
       "clauses": [
         {
           "index": 0,
-          "text": "「マシュマロデー」が「ホワイトデー」というなまえになったときも、",
-          "start_ms": 37106,
-          "end_ms": 41492,
-          "duration_ms": 4386
+          "text": "でも、",
+          "start_ms": 41506,
+          "end_ms": 42513,
+          "duration_ms": 1007
         },
         {
           "index": 1,
-          "text": "みせは「ホワイトデーはマシュマロデー」と言って、",
-          "start_ms": 41742,
-          "end_ms": 45466,
-          "duration_ms": 3724
+          "text": "とうきょうの「ぜんこくあめがしこうぎょうきょうどうくみあい」は、",
+          "start_ms": 42763,
+          "end_ms": 47392,
+          "duration_ms": 4629
         },
         {
           "index": 2,
-          "text": "「おかえしにマシュマロをあげましょう」と言いました。",
-          "start_ms": 45716,
-          "end_ms": 49428,
-          "duration_ms": 3712
+          "text": "せんきゅうひゃくはちじゅう年に「ホワイトデー」というぎょうじを作りました。",
+          "start_ms": 47642,
+          "end_ms": 53107,
+          "duration_ms": 5465
         }
       ]
     },
     {
       "index": 6,
-      "text": "ながいれきしの中で作ったこうこくやしゃしんには、ふるいじだいのものもおおいです。",
-      "start_ms": 49928,
-      "end_ms": 57521,
-      "duration_ms": 7593,
+      "text": "ただ、その前から、いろいろなみせやかいしゃがおかえしのおかしを売っていたそうです。",
+      "start_ms": 53607,
+      "end_ms": 62643,
+      "duration_ms": 9036,
       "clauses": [
         {
           "index": 0,
-          "text": "ながいれきしの中で作ったこうこくやしゃしんには、",
-          "start_ms": 49928,
-          "end_ms": 54302,
-          "duration_ms": 4374
+          "text": "ただ、",
+          "start_ms": 53607,
+          "end_ms": 54823,
+          "duration_ms": 1216
         },
         {
           "index": 1,
-          "text": "ふるいじだいのものもおおいです。",
-          "start_ms": 54552,
-          "end_ms": 57521,
-          "duration_ms": 2969
+          "text": "その前から、",
+          "start_ms": 55073,
+          "end_ms": 56800,
+          "duration_ms": 1727
+        },
+        {
+          "index": 2,
+          "text": "いろいろなみせやかいしゃがおかえしのおかしを売っていたそうです。",
+          "start_ms": 57050,
+          "end_ms": 62643,
+          "duration_ms": 5593
         }
       ]
     },
     {
       "index": 7,
-      "text": "でも、とうきょうの「ぜんこくあめがしこうぎょうきょうどうくみあい」は、せんきゅうひゃくはちじゅう年に「ホワイトデー」というぎょうじを作りました。",
-      "start_ms": 58021,
-      "end_ms": 69507,
-      "duration_ms": 11486,
+      "text": "だから、始まりにはいろいろな話があります。",
+      "start_ms": 63143,
+      "end_ms": 68426,
+      "duration_ms": 5283,
       "clauses": [
         {
           "index": 0,
-          "text": "でも、",
-          "start_ms": 58021,
-          "end_ms": 59005,
-          "duration_ms": 984
+          "text": "だから、",
+          "start_ms": 63143,
+          "end_ms": 64324,
+          "duration_ms": 1181
         },
         {
           "index": 1,
-          "text": "とうきょうの「ぜんこくあめがしこうぎょうきょうどうくみあい」は、",
-          "start_ms": 59255,
-          "end_ms": 63861,
-          "duration_ms": 4606
-        },
-        {
-          "index": 2,
-          "text": "せんきゅうひゃくはちじゅう年に「ホワイトデー」というぎょうじを作りました。",
-          "start_ms": 64111,
-          "end_ms": 69507,
-          "duration_ms": 5396
+          "text": "始まりにはいろいろな話があります。",
+          "start_ms": 64574,
+          "end_ms": 68426,
+          "duration_ms": 3852
         }
       ]
     },
     {
       "index": 8,
-      "text": "ただ、その前から、いろいろなみせやかいしゃが売っていたそうです。",
-      "start_ms": 70007,
-      "end_ms": 77546,
-      "duration_ms": 7539,
+      "text": "てんぷるだいがくにほんこうのほりぐち先生は、ホワイトデーもおかしのかいしゃが作ったぶんかだと言っています。",
+      "start_ms": 68926,
+      "end_ms": 78110,
+      "duration_ms": 9184,
       "clauses": [
         {
           "index": 0,
-          "text": "ただ、",
-          "start_ms": 70007,
-          "end_ms": 71235,
-          "duration_ms": 1228
+          "text": "てんぷるだいがくにほんこうのほりぐち先生は、",
+          "start_ms": 68926,
+          "end_ms": 72940,
+          "duration_ms": 4014
         },
         {
           "index": 1,
-          "text": "その前から、",
-          "start_ms": 71485,
-          "end_ms": 73224,
-          "duration_ms": 1739
-        },
-        {
-          "index": 2,
-          "text": "いろいろなみせやかいしゃが売っていたそうです。",
-          "start_ms": 73474,
-          "end_ms": 77546,
-          "duration_ms": 4072
+          "text": "ホワイトデーもおかしのかいしゃが作ったぶんかだと言っています。",
+          "start_ms": 73190,
+          "end_ms": 78110,
+          "duration_ms": 4920
         }
       ]
     },
     {
       "index": 9,
-      "text": "だから、始まりにはいろいろな話があります。",
-      "start_ms": 78046,
-      "end_ms": 83248,
-      "duration_ms": 5202,
+      "text": "ホワイトデーは日本のぶんかで、かんこくやちゅうごく、たいわんなどでもぎょうじになっています。",
+      "start_ms": 78610,
+      "end_ms": 87983,
+      "duration_ms": 9373,
       "clauses": [
         {
           "index": 0,
-          "text": "だから、",
-          "start_ms": 78046,
-          "end_ms": 79216,
-          "duration_ms": 1170
+          "text": "ホワイトデーは日本のぶんかで、",
+          "start_ms": 78610,
+          "end_ms": 81823,
+          "duration_ms": 3213
         },
         {
           "index": 1,
-          "text": "始まりにはいろいろな話があります。",
-          "start_ms": 79466,
-          "end_ms": 83248,
-          "duration_ms": 3782
+          "text": "かんこくやちゅうごく、",
+          "start_ms": 82073,
+          "end_ms": 84299,
+          "duration_ms": 2226
+        },
+        {
+          "index": 2,
+          "text": "たいわんなどでもぎょうじになっています。",
+          "start_ms": 84549,
+          "end_ms": 87983,
+          "duration_ms": 3434
         }
       ]
     },
     {
       "index": 10,
-      "text": "てんぷるだいがくにほんこうのほりぐち先生は、ホワイトデーもおかしのかいしゃが作ったぶんかだと言っています。",
-      "start_ms": 83748,
-      "end_ms": 92897,
-      "duration_ms": 9149,
-      "clauses": [
-        {
-          "index": 0,
-          "text": "てんぷるだいがくにほんこうのほりぐち先生は、",
-          "start_ms": 83748,
-          "end_ms": 87681,
-          "duration_ms": 3933
-        },
-        {
-          "index": 1,
-          "text": "ホワイトデーもおかしのかいしゃが作ったぶんかだと言っています。",
-          "start_ms": 87931,
-          "end_ms": 92897,
-          "duration_ms": 4966
-        }
-      ]
-    },
-    {
-      "index": 11,
-      "text": "ホワイトデーは日本のぶんかで、かんこくやちゅうごく、たいわんなどでもぎょうじになっています。",
-      "start_ms": 93397,
-      "end_ms": 102689,
-      "duration_ms": 9292,
-      "clauses": [
-        {
-          "index": 0,
-          "text": "ホワイトデーは日本のぶんかで、",
-          "start_ms": 93397,
-          "end_ms": 96587,
-          "duration_ms": 3190
-        },
-        {
-          "index": 1,
-          "text": "かんこくやちゅうごく、",
-          "start_ms": 96837,
-          "end_ms": 98947,
-          "duration_ms": 2110
-        },
-        {
-          "index": 2,
-          "text": "たいわんなどでもぎょうじになっています。",
-          "start_ms": 99197,
-          "end_ms": 102689,
-          "duration_ms": 3492
-        }
-      ]
-    },
-    {
-      "index": 12,
       "text": "でも、アメリカやヨーロッパでは、あまりありません。",
-      "start_ms": 103189,
-      "end_ms": 109183,
-      "duration_ms": 5994,
+      "start_ms": 88483,
+      "end_ms": 94443,
+      "duration_ms": 5960,
       "clauses": [
         {
           "index": 0,
           "text": "でも、",
-          "start_ms": 103189,
-          "end_ms": 104173,
+          "start_ms": 88483,
+          "end_ms": 89467,
           "duration_ms": 984
         },
         {
           "index": 1,
           "text": "アメリカやヨーロッパでは、",
-          "start_ms": 104423,
-          "end_ms": 106997,
-          "duration_ms": 2574
+          "start_ms": 89717,
+          "end_ms": 92280,
+          "duration_ms": 2563
         },
         {
           "index": 2,
           "text": "あまりありません。",
-          "start_ms": 107247,
-          "end_ms": 109183,
-          "duration_ms": 1936
+          "start_ms": 92530,
+          "end_ms": 94443,
+          "duration_ms": 1913
         }
       ]
     }

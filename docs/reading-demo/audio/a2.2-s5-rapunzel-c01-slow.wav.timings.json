@@ -2,36 +2,36 @@
   "audio_file": "a2.2-s5-rapunzel-c01-slow.wav",
   "sample_rate": 44100,
   "pause_ms": 500,
-  "total_duration_ms": 220185,
+  "total_duration_ms": 219886,
   "sentences": [
     {
       "index": 0,
       "text": "まじょとあかちゃん",
       "start_ms": 0,
-      "end_ms": 2244,
-      "duration_ms": 2244,
+      "end_ms": 2290,
+      "duration_ms": 2290,
       "clauses": [
         {
           "index": 0,
           "text": "まじょとあかちゃん",
           "start_ms": 0,
-          "end_ms": 2244,
-          "duration_ms": 2244
+          "end_ms": 2290,
+          "duration_ms": 2290
         }
       ]
     },
     {
       "index": 1,
       "text": "むかし、とてもなかのいいおとことおんながいました。",
-      "start_ms": 2744,
-      "end_ms": 7623,
+      "start_ms": 2790,
+      "end_ms": 7669,
       "duration_ms": 4879,
       "clauses": [
         {
           "index": 0,
           "text": "むかし、とてもなかのいいおとことおんながいました。",
-          "start_ms": 2744,
-          "end_ms": 7623,
+          "start_ms": 2790,
+          "end_ms": 7669,
           "duration_ms": 4879
         }
       ]
@@ -39,70 +39,70 @@
     {
       "index": 2,
       "text": "ふたりはふうふでした。",
-      "start_ms": 8123,
-      "end_ms": 10646,
-      "duration_ms": 2523,
+      "start_ms": 8169,
+      "end_ms": 10680,
+      "duration_ms": 2511,
       "clauses": [
         {
           "index": 0,
           "text": "ふたりはふうふでした。",
-          "start_ms": 8123,
-          "end_ms": 10646,
-          "duration_ms": 2523
+          "start_ms": 8169,
+          "end_ms": 10680,
+          "duration_ms": 2511
         }
       ]
     },
     {
       "index": 3,
       "text": "でも、ふたりにはあかちゃんがいませんでした。",
-      "start_ms": 11146,
-      "end_ms": 16337,
-      "duration_ms": 5191,
+      "start_ms": 11180,
+      "end_ms": 16289,
+      "duration_ms": 5109,
       "clauses": [
         {
           "index": 0,
           "text": "でも、",
-          "start_ms": 11146,
-          "end_ms": 12241,
-          "duration_ms": 1095
+          "start_ms": 11180,
+          "end_ms": 12251,
+          "duration_ms": 1071
         },
         {
           "index": 1,
           "text": "ふたりにはあかちゃんがいませんでした。",
-          "start_ms": 12491,
-          "end_ms": 16337,
-          "duration_ms": 3846
+          "start_ms": 12501,
+          "end_ms": 16289,
+          "duration_ms": 3788
         }
       ]
     },
     {
       "index": 4,
       "text": "おんなはいつもあかちゃんがほしいとおもっていました。",
-      "start_ms": 16837,
-      "end_ms": 21322,
-      "duration_ms": 4485,
+      "start_ms": 16789,
+      "end_ms": 21343,
+      "duration_ms": 4554,
       "clauses": [
         {
           "index": 0,
           "text": "おんなはいつもあかちゃんがほしいとおもっていました。",
-          "start_ms": 16837,
-          "end_ms": 21322,
-          "duration_ms": 4485
+          "start_ms": 16789,
+          "end_ms": 21343,
+          "duration_ms": 4554
         }
       ]
     },
     {
       "index": 5,
       "text": "いえのおくにちいさなまどがありました。",
-      "start_ms": 21822,
-      "end_ms": 25749,
+      "start_ms": 21843,
+      "end_ms": 25770,
       "duration_ms": 3927,
       "clauses": [
         {
           "index": 0,
           "text": "いえのおくにちいさなまどがありました。",
-          "start_ms": 21822,
-          "end_ms": 25749,
+          "start_ms": 21843,
+          "end_ms": 25770,
           "duration_ms": 3927
         }
       ]
@@ -110,15 +110,15 @@
     {
       "index": 6,
       "text": "そこからにわをみました。",
-      "start_ms": 26249,
-      "end_ms": 29027,
+      "start_ms": 26270,
+      "end_ms": 29048,
       "duration_ms": 2778,
       "clauses": [
         {
           "index": 0,
           "text": "そこからにわをみました。",
-          "start_ms": 26249,
-          "end_ms": 29027,
+          "start_ms": 26270,
+          "end_ms": 29048,
           "duration_ms": 2778
         }
       ]
@@ -126,93 +126,93 @@
     {
       "index": 7,
       "text": "にわにはたくさんのやさいがありました。",
-      "start_ms": 29527,
-      "end_ms": 33512,
-      "duration_ms": 3985,
+      "start_ms": 29548,
+      "end_ms": 33557,
+      "duration_ms": 4009,
       "clauses": [
         {
           "index": 0,
           "text": "にわにはたくさんのやさいがありました。",
-          "start_ms": 29527,
-          "end_ms": 33512,
-          "duration_ms": 3985
+          "start_ms": 29548,
+          "end_ms": 33557,
+          "duration_ms": 4009
         }
       ]
     },
     {
       "index": 8,
       "text": "そのにわはすごくすてきでした。",
-      "start_ms": 34012,
-      "end_ms": 37591,
-      "duration_ms": 3579,
+      "start_ms": 34057,
+      "end_ms": 37474,
+      "duration_ms": 3417,
       "clauses": [
         {
           "index": 0,
           "text": "そのにわはすごくすてきでした。",
-          "start_ms": 34012,
-          "end_ms": 37591,
-          "duration_ms": 3579
+          "start_ms": 34057,
+          "end_ms": 37474,
+          "duration_ms": 3417
         }
       ]
     },
     {
       "index": 9,
       "text": "でも、そのにわはまじょのものでした。",
-      "start_ms": 38091,
-      "end_ms": 42910,
-      "duration_ms": 4819,
+      "start_ms": 37974,
+      "end_ms": 42816,
+      "duration_ms": 4842,
       "clauses": [
         {
           "index": 0,
           "text": "でも、",
-          "start_ms": 38091,
-          "end_ms": 39174,
-          "duration_ms": 1083
+          "start_ms": 37974,
+          "end_ms": 39045,
+          "duration_ms": 1071
         },
         {
           "index": 1,
           "text": "そのにわはまじょのものでした。",
-          "start_ms": 39424,
-          "end_ms": 42910,
-          "duration_ms": 3486
+          "start_ms": 39295,
+          "end_ms": 42816,
+          "duration_ms": 3521
         }
       ]
     },
     {
       "index": 10,
       "text": "だから、だれもにわにはいりませんでした。",
-      "start_ms": 43410,
-      "end_ms": 48206,
-      "duration_ms": 4796,
+      "start_ms": 43316,
+      "end_ms": 48135,
+      "duration_ms": 4819,
       "clauses": [
         {
           "index": 0,
           "text": "だから、",
-          "start_ms": 43410,
-          "end_ms": 44679,
-          "duration_ms": 1269
+          "start_ms": 43316,
+          "end_ms": 44619,
+          "duration_ms": 1303
         },
         {
           "index": 1,
           "text": "だれもにわにはいりませんでした。",
-          "start_ms": 44929,
-          "end_ms": 48206,
-          "duration_ms": 3277
+          "start_ms": 44869,
+          "end_ms": 48135,
+          "duration_ms": 3266
         }
       ]
     },
     {
       "index": 11,
       "text": "まじょはとてもつよいひとでした。",
-      "start_ms": 48706,
-      "end_ms": 52273,
+      "start_ms": 48635,
+      "end_ms": 52202,
       "duration_ms": 3567,
       "clauses": [
         {
           "index": 0,
           "text": "まじょはとてもつよいひとでした。",
-          "start_ms": 48706,
-          "end_ms": 52273,
+          "start_ms": 48635,
+          "end_ms": 52202,
           "duration_ms": 3567
         }
       ]
@@ -220,45 +220,45 @@
     {
       "index": 12,
       "text": "せかいのひとはみんなまじょをこわがっていました。",
-      "start_ms": 52773,
-      "end_ms": 57455,
-      "duration_ms": 4682,
+      "start_ms": 52702,
+      "end_ms": 57396,
+      "duration_ms": 4694,
       "clauses": [
         {
           "index": 0,
           "text": "せかいのひとはみんなまじょをこわがっていました。",
-          "start_ms": 52773,
-          "end_ms": 57455,
-          "duration_ms": 4682
+          "start_ms": 52702,
+          "end_ms": 57396,
+          "duration_ms": 4694
         }
       ]
     },
     {
       "index": 13,
       "text": "あるひ、おんなはまどからにわのやさいをみて、「あのやさいをたべたいです。",
-      "start_ms": 57955,
-      "end_ms": 66742,
-      "duration_ms": 8787,
+      "start_ms": 57896,
+      "end_ms": 66649,
+      "duration_ms": 8753,
       "clauses": [
         {
           "index": 0,
           "text": "あるひ、",
-          "start_ms": 57955,
-          "end_ms": 59421,
-          "duration_ms": 1466
+          "start_ms": 57896,
+          "end_ms": 59397,
+          "duration_ms": 1501
         },
         {
           "index": 1,
           "text": "おんなはまどからにわのやさいをみて、",
-          "start_ms": 59671,
-          "end_ms": 63505,
-          "duration_ms": 3834
+          "start_ms": 59647,
+          "end_ms": 63412,
+          "duration_ms": 3765
         },
         {
           "index": 2,
           "text": "「あのやさいをたべたいです。",
-          "start_ms": 63755,
-          "end_ms": 66742,
+          "start_ms": 63662,
+          "end_ms": 66649,
           "duration_ms": 2987
         }
       ]
@@ -266,169 +266,169 @@
     {
       "index": 14,
       "text": "すごくたべたいです」といいました。",
-      "start_ms": 67242,
-      "end_ms": 70438,
-      "duration_ms": 3196,
+      "start_ms": 67149,
+      "end_ms": 70368,
+      "duration_ms": 3219,
       "clauses": [
         {
           "index": 0,
           "text": "すごくたべたいです」といいました。",
-          "start_ms": 67242,
-          "end_ms": 70438,
-          "duration_ms": 3196
+          "start_ms": 67149,
+          "end_ms": 70368,
+          "duration_ms": 3219
         }
       ]
     },
     {
       "index": 15,
       "text": "でも、にわはまじょのものでした。",
-      "start_ms": 70938,
-      "end_ms": 75362,
+      "start_ms": 70868,
+      "end_ms": 75292,
       "duration_ms": 4424,
       "clauses": [
         {
           "index": 0,
           "text": "でも、",
-          "start_ms": 70938,
-          "end_ms": 72021,
+          "start_ms": 70868,
+          "end_ms": 71951,
           "duration_ms": 1083
         },
         {
           "index": 1,
           "text": "にわはまじょのものでした。",
-          "start_ms": 72271,
-          "end_ms": 75362,
+          "start_ms": 72201,
+          "end_ms": 75292,
           "duration_ms": 3091
         }
       ]
     },
     {
       "index": 16,
-      "text": "だから、おんなはにわにはいることができませんでした。",
-      "start_ms": 75862,
-      "end_ms": 81482,
-      "duration_ms": 5620,
+      "text": "だから、おんなはにわにはいれませんでした。",
+      "start_ms": 75792,
+      "end_ms": 80727,
+      "duration_ms": 4935,
       "clauses": [
         {
           "index": 0,
           "text": "だから、",
-          "start_ms": 75862,
-          "end_ms": 77131,
-          "duration_ms": 1269
+          "start_ms": 75792,
+          "end_ms": 77084,
+          "duration_ms": 1292
         },
         {
           "index": 1,
-          "text": "おんなはにわにはいることができませんでした。",
-          "start_ms": 77381,
-          "end_ms": 81482,
-          "duration_ms": 4101
+          "text": "おんなはにわにはいれませんでした。",
+          "start_ms": 77334,
+          "end_ms": 80727,
+          "duration_ms": 3393
         }
       ]
     },
     {
       "index": 17,
       "text": "おんなはまいにちそうおもっていたので、きぶんがとてもわるくなりました。",
-      "start_ms": 81982,
-      "end_ms": 89262,
-      "duration_ms": 7280,
+      "start_ms": 81227,
+      "end_ms": 88438,
+      "duration_ms": 7211,
       "clauses": [
         {
           "index": 0,
           "text": "おんなはまいにちそうおもっていたので、",
-          "start_ms": 81982,
-          "end_ms": 85642,
-          "duration_ms": 3660
+          "start_ms": 81227,
+          "end_ms": 84864,
+          "duration_ms": 3637
         },
         {
           "index": 1,
           "text": "きぶんがとてもわるくなりました。",
-          "start_ms": 85892,
-          "end_ms": 89262,
-          "duration_ms": 3370
+          "start_ms": 85114,
+          "end_ms": 88438,
+          "duration_ms": 3324
         }
       ]
     },
     {
       "index": 18,
       "text": "おとこはおんなをとてもあいしていました。",
-      "start_ms": 89762,
-      "end_ms": 93771,
-      "duration_ms": 4009,
+      "start_ms": 88938,
+      "end_ms": 92958,
+      "duration_ms": 4020,
       "clauses": [
         {
           "index": 0,
           "text": "おとこはおんなをとてもあいしていました。",
-          "start_ms": 89762,
-          "end_ms": 93771,
-          "duration_ms": 4009
+          "start_ms": 88938,
+          "end_ms": 92958,
+          "duration_ms": 4020
         }
       ]
     },
     {
       "index": 19,
       "text": "だから、おとこはゆうがたになったとき、まじょのにわにはいりました。",
-      "start_ms": 94271,
-      "end_ms": 102478,
+      "start_ms": 93458,
+      "end_ms": 101665,
       "duration_ms": 8207,
       "clauses": [
         {
           "index": 0,
           "text": "だから、",
-          "start_ms": 94271,
-          "end_ms": 95586,
-          "duration_ms": 1315
+          "start_ms": 93458,
+          "end_ms": 94761,
+          "duration_ms": 1303
         },
         {
           "index": 1,
           "text": "おとこはゆうがたになったとき、",
-          "start_ms": 95836,
-          "end_ms": 99299,
-          "duration_ms": 3463
+          "start_ms": 95011,
+          "end_ms": 98428,
+          "duration_ms": 3417
         },
         {
           "index": 2,
           "text": "まじょのにわにはいりました。",
-          "start_ms": 99549,
-          "end_ms": 102478,
-          "duration_ms": 2929
+          "start_ms": 98678,
+          "end_ms": 101665,
+          "duration_ms": 2987
         }
       ]
     },
     {
       "index": 20,
       "text": "おとこはやさいをたくさんとりました。",
-      "start_ms": 102978,
-      "end_ms": 106638,
-      "duration_ms": 3660,
+      "start_ms": 102165,
+      "end_ms": 105883,
+      "duration_ms": 3718,
       "clauses": [
         {
           "index": 0,
           "text": "おとこはやさいをたくさんとりました。",
-          "start_ms": 102978,
-          "end_ms": 106638,
-          "duration_ms": 3660
+          "start_ms": 102165,
+          "end_ms": 105883,
+          "duration_ms": 3718
         }
       ]
     },
     {
       "index": 21,
       "text": "そして、おんなにあげました。",
-      "start_ms": 107138,
-      "end_ms": 111156,
-      "duration_ms": 4018,
+      "start_ms": 106383,
+      "end_ms": 110459,
+      "duration_ms": 4076,
       "clauses": [
         {
           "index": 0,
           "text": "そして、",
-          "start_ms": 107138,
-          "end_ms": 108592,
-          "duration_ms": 1454
+          "start_ms": 106383,
+          "end_ms": 107895,
+          "duration_ms": 1512
         },
         {
           "index": 1,
           "text": "おんなにあげました。",
-          "start_ms": 108842,
-          "end_ms": 111156,
+          "start_ms": 108145,
+          "end_ms": 110459,
           "duration_ms": 2314
         }
       ]
@@ -436,436 +436,436 @@
     {
       "index": 22,
       "text": "おんなはすぐにやさいをたべました。",
-      "start_ms": 111656,
-      "end_ms": 115189,
-      "duration_ms": 3533,
+      "start_ms": 110959,
+      "end_ms": 114503,
+      "duration_ms": 3544,
       "clauses": [
         {
           "index": 0,
           "text": "おんなはすぐにやさいをたべました。",
-          "start_ms": 111656,
-          "end_ms": 115189,
-          "duration_ms": 3533
+          "start_ms": 110959,
+          "end_ms": 114503,
+          "duration_ms": 3544
         }
       ]
     },
     {
       "index": 23,
       "text": "すごくおいしかったです。",
-      "start_ms": 115689,
-      "end_ms": 118409,
-      "duration_ms": 2720,
+      "start_ms": 115003,
+      "end_ms": 117746,
+      "duration_ms": 2743,
       "clauses": [
         {
           "index": 0,
           "text": "すごくおいしかったです。",
-          "start_ms": 115689,
-          "end_ms": 118409,
-          "duration_ms": 2720
+          "start_ms": 115003,
+          "end_ms": 117746,
+          "duration_ms": 2743
         }
       ]
     },
     {
       "index": 24,
       "text": "つぎのひ、おんなは「もっとたべたいです」といいました。",
-      "start_ms": 118909,
-      "end_ms": 124714,
-      "duration_ms": 5805,
+      "start_ms": 118246,
+      "end_ms": 123994,
+      "duration_ms": 5748,
       "clauses": [
         {
           "index": 0,
           "text": "つぎのひ、",
-          "start_ms": 118909,
-          "end_ms": 120630,
-          "duration_ms": 1721
+          "start_ms": 118246,
+          "end_ms": 119944,
+          "duration_ms": 1698
         },
         {
           "index": 1,
           "text": "おんなは「もっとたべたいです」といいました。",
-          "start_ms": 120880,
-          "end_ms": 124714,
-          "duration_ms": 3834
+          "start_ms": 120194,
+          "end_ms": 123994,
+          "duration_ms": 3800
         }
       ]
     },
     {
       "index": 25,
       "text": "そして、つぎのひも、ゆうがたになったとき、おとこはにわにはいりました。",
-      "start_ms": 125214,
-      "end_ms": 134893,
-      "duration_ms": 9679,
+      "start_ms": 124494,
+      "end_ms": 134161,
+      "duration_ms": 9667,
       "clauses": [
         {
           "index": 0,
           "text": "そして、",
-          "start_ms": 125214,
-          "end_ms": 126703,
-          "duration_ms": 1489
+          "start_ms": 124494,
+          "end_ms": 125960,
+          "duration_ms": 1466
         },
         {
           "index": 1,
           "text": "つぎのひも、",
-          "start_ms": 126953,
-          "end_ms": 128756,
-          "duration_ms": 1803
+          "start_ms": 126210,
+          "end_ms": 128094,
+          "duration_ms": 1884
         },
         {
           "index": 2,
           "text": "ゆうがたになったとき、",
-          "start_ms": 129006,
-          "end_ms": 131552,
-          "duration_ms": 2546
+          "start_ms": 128344,
+          "end_ms": 130878,
+          "duration_ms": 2534
         },
         {
           "index": 3,
           "text": "おとこはにわにはいりました。",
-          "start_ms": 131802,
-          "end_ms": 134893,
-          "duration_ms": 3091
+          "start_ms": 131128,
+          "end_ms": 134161,
+          "duration_ms": 3033
         }
       ]
     },
     {
       "index": 26,
       "text": "でも、そのとき、まじょがおとこのまえにたっていました。",
-      "start_ms": 135393,
-      "end_ms": 142555,
-      "duration_ms": 7162,
+      "start_ms": 134661,
+      "end_ms": 141858,
+      "duration_ms": 7197,
       "clauses": [
         {
           "index": 0,
           "text": "でも、",
-          "start_ms": 135393,
-          "end_ms": 136464,
-          "duration_ms": 1071
+          "start_ms": 134661,
+          "end_ms": 135756,
+          "duration_ms": 1095
         },
         {
           "index": 1,
           "text": "そのとき、",
-          "start_ms": 136714,
-          "end_ms": 138459,
-          "duration_ms": 1745
+          "start_ms": 136006,
+          "end_ms": 137797,
+          "duration_ms": 1791
         },
         {
           "index": 2,
           "text": "まじょがおとこのまえにたっていました。",
-          "start_ms": 138709,
-          "end_ms": 142555,
-          "duration_ms": 3846
+          "start_ms": 138047,
+          "end_ms": 141858,
+          "duration_ms": 3811
         }
       ]
     },
     {
       "index": 27,
-      "text": "まじょは「よくもわたしのにわでやさいをとったですね。",
-      "start_ms": 143055,
-      "end_ms": 147969,
-      "duration_ms": 4914,
+      "text": "まじょは「よくもわたしのにわでやさいをとりましたね。",
+      "start_ms": 142358,
+      "end_ms": 147377,
+      "duration_ms": 5019,
       "clauses": [
         {
           "index": 0,
-          "text": "まじょは「よくもわたしのにわでやさいをとったですね。",
-          "start_ms": 143055,
-          "end_ms": 147969,
-          "duration_ms": 4914
+          "text": "まじょは「よくもわたしのにわでやさいをとりましたね。",
+          "start_ms": 142358,
+          "end_ms": 147377,
+          "duration_ms": 5019
         }
       ]
     },
     {
       "index": 28,
       "text": "どろぼうです」とおこりました。",
-      "start_ms": 148469,
-      "end_ms": 151421,
-      "duration_ms": 2952,
+      "start_ms": 147877,
+      "end_ms": 150783,
+      "duration_ms": 2906,
       "clauses": [
         {
           "index": 0,
           "text": "どろぼうです」とおこりました。",
-          "start_ms": 148469,
-          "end_ms": 151421,
-          "duration_ms": 2952
+          "start_ms": 147877,
+          "end_ms": 150783,
+          "duration_ms": 2906
         }
       ]
     },
     {
       "index": 29,
       "text": "おとこはこわくなって、「ごめんなさい。",
-      "start_ms": 151921,
-      "end_ms": 156751,
-      "duration_ms": 4830,
+      "start_ms": 151283,
+      "end_ms": 156068,
+      "duration_ms": 4785,
       "clauses": [
         {
           "index": 0,
           "text": "おとこはこわくなって、",
-          "start_ms": 151921,
-          "end_ms": 154571,
-          "duration_ms": 2650
+          "start_ms": 151283,
+          "end_ms": 153864,
+          "duration_ms": 2581
         },
         {
           "index": 1,
           "text": "「ごめんなさい。",
-          "start_ms": 154821,
-          "end_ms": 156751,
-          "duration_ms": 1930
+          "start_ms": 154114,
+          "end_ms": 156068,
+          "duration_ms": 1954
         }
       ]
     },
     {
       "index": 30,
-      "text": "おんなはとてもびょうきです。",
-      "start_ms": 157251,
-      "end_ms": 160180,
-      "duration_ms": 2929,
+      "text": "おんなはおもいびょうきです。",
+      "start_ms": 156568,
+      "end_ms": 159776,
+      "duration_ms": 3208,
       "clauses": [
         {
           "index": 0,
-          "text": "おんなはとてもびょうきです。",
-          "start_ms": 157251,
-          "end_ms": 160180,
-          "duration_ms": 2929
+          "text": "おんなはおもいびょうきです。",
+          "start_ms": 156568,
+          "end_ms": 159776,
+          "duration_ms": 3208
         }
       ]
     },
     {
       "index": 31,
       "text": "このやさいをたべたいといっています。",
-      "start_ms": 160680,
-      "end_ms": 164398,
-      "duration_ms": 3718,
+      "start_ms": 160276,
+      "end_ms": 164006,
+      "duration_ms": 3730,
       "clauses": [
         {
           "index": 0,
           "text": "このやさいをたべたいといっています。",
-          "start_ms": 160680,
-          "end_ms": 164398,
-          "duration_ms": 3718
+          "start_ms": 160276,
+          "end_ms": 164006,
+          "duration_ms": 3730
         }
       ]
     },
     {
       "index": 32,
       "text": "だから、にわにはいりました」といいました。",
-      "start_ms": 164898,
-      "end_ms": 169555,
-      "duration_ms": 4657,
+      "start_ms": 164506,
+      "end_ms": 169243,
+      "duration_ms": 4737,
       "clauses": [
         {
           "index": 0,
           "text": "だから、",
-          "start_ms": 164898,
-          "end_ms": 166167,
-          "duration_ms": 1269
+          "start_ms": 164506,
+          "end_ms": 165809,
+          "duration_ms": 1303
         },
         {
           "index": 1,
           "text": "にわにはいりました」といいました。",
-          "start_ms": 166417,
-          "end_ms": 169555,
-          "duration_ms": 3138
+          "start_ms": 166059,
+          "end_ms": 169243,
+          "duration_ms": 3184
         }
       ]
     },
     {
       "index": 33,
-      "text": "それで、まじょはいかりをやめました。",
-      "start_ms": 170055,
-      "end_ms": 174955,
-      "duration_ms": 4900,
+      "text": "それで、まじょはおこるのをやめました。",
+      "start_ms": 169743,
+      "end_ms": 174829,
+      "duration_ms": 5086,
       "clauses": [
         {
           "index": 0,
           "text": "それで、",
-          "start_ms": 170055,
-          "end_ms": 171509,
-          "duration_ms": 1454
+          "start_ms": 169743,
+          "end_ms": 171151,
+          "duration_ms": 1408
         },
         {
           "index": 1,
-          "text": "まじょはいかりをやめました。",
-          "start_ms": 171759,
-          "end_ms": 174955,
-          "duration_ms": 3196
+          "text": "まじょはおこるのをやめました。",
+          "start_ms": 171401,
+          "end_ms": 174829,
+          "duration_ms": 3428
         }
       ]
     },
     {
       "index": 34,
       "text": "「にわのやさいをとってもいいですよ。",
-      "start_ms": 175455,
-      "end_ms": 178848,
-      "duration_ms": 3393,
+      "start_ms": 175329,
+      "end_ms": 178664,
+      "duration_ms": 3335,
       "clauses": [
         {
           "index": 0,
           "text": "「にわのやさいをとってもいいですよ。",
-          "start_ms": 175455,
-          "end_ms": 178848,
-          "duration_ms": 3393
+          "start_ms": 175329,
+          "end_ms": 178664,
+          "duration_ms": 3335
         }
       ]
     },
     {
       "index": 35,
       "text": "でも、ひとつだけやくそくがあります。",
-      "start_ms": 179348,
-      "end_ms": 183749,
-      "duration_ms": 4401,
+      "start_ms": 179164,
+      "end_ms": 183612,
+      "duration_ms": 4448,
       "clauses": [
         {
           "index": 0,
           "text": "でも、",
-          "start_ms": 179348,
-          "end_ms": 180431,
-          "duration_ms": 1083
+          "start_ms": 179164,
+          "end_ms": 180259,
+          "duration_ms": 1095
         },
         {
           "index": 1,
           "text": "ひとつだけやくそくがあります。",
-          "start_ms": 180681,
-          "end_ms": 183749,
-          "duration_ms": 3068
+          "start_ms": 180509,
+          "end_ms": 183612,
+          "duration_ms": 3103
         }
       ]
     },
     {
       "index": 36,
       "text": "あかちゃんがいえにくるとき、わたしにください。",
-      "start_ms": 184249,
-      "end_ms": 189800,
-      "duration_ms": 5551,
+      "start_ms": 184112,
+      "end_ms": 189569,
+      "duration_ms": 5457,
       "clauses": [
         {
           "index": 0,
           "text": "あかちゃんがいえにくるとき、",
-          "start_ms": 184249,
-          "end_ms": 187236,
-          "duration_ms": 2987
+          "start_ms": 184112,
+          "end_ms": 187052,
+          "duration_ms": 2940
         },
         {
           "index": 1,
           "text": "わたしにください。",
-          "start_ms": 187486,
-          "end_ms": 189800,
-          "duration_ms": 2314
+          "start_ms": 187302,
+          "end_ms": 189569,
+          "duration_ms": 2267
         }
       ]
     },
     {
       "index": 37,
       "text": "とてもたいせつにします」といいました。",
-      "start_ms": 190300,
-      "end_ms": 193856,
-      "duration_ms": 3556,
+      "start_ms": 190069,
+      "end_ms": 193636,
+      "duration_ms": 3567,
       "clauses": [
         {
           "index": 0,
           "text": "とてもたいせつにします」といいました。",
-          "start_ms": 190300,
-          "end_ms": 193856,
-          "duration_ms": 3556
+          "start_ms": 190069,
+          "end_ms": 193636,
+          "duration_ms": 3567
         }
       ]
     },
     {
       "index": 38,
       "text": "おとこはこわくて、まじょに「はい」といいました。",
-      "start_ms": 194356,
-      "end_ms": 199697,
-      "duration_ms": 5341,
+      "start_ms": 194136,
+      "end_ms": 199304,
+      "duration_ms": 5168,
       "clauses": [
         {
           "index": 0,
           "text": "おとこはこわくて、",
-          "start_ms": 194356,
-          "end_ms": 196762,
-          "duration_ms": 2406
+          "start_ms": 194136,
+          "end_ms": 196392,
+          "duration_ms": 2256
         },
         {
           "index": 1,
           "text": "まじょに「はい」といいました。",
-          "start_ms": 197012,
-          "end_ms": 199697,
-          "duration_ms": 2685
+          "start_ms": 196642,
+          "end_ms": 199304,
+          "duration_ms": 2662
         }
       ]
     },
     {
       "index": 39,
       "text": "それからじかんがたちました。",
-      "start_ms": 200197,
-      "end_ms": 203277,
-      "duration_ms": 3080,
+      "start_ms": 199804,
+      "end_ms": 202919,
+      "duration_ms": 3115,
       "clauses": [
         {
           "index": 0,
           "text": "それからじかんがたちました。",
-          "start_ms": 200197,
-          "end_ms": 203277,
-          "duration_ms": 3080
+          "start_ms": 199804,
+          "end_ms": 202919,
+          "duration_ms": 3115
         }
       ]
     },
     {
       "index": 40,
       "text": "おんなはあかちゃんをうみました。",
-      "start_ms": 203777,
-      "end_ms": 206915,
-      "duration_ms": 3138,
+      "start_ms": 203419,
+      "end_ms": 206534,
+      "duration_ms": 3115,
       "clauses": [
         {
           "index": 0,
           "text": "おんなはあかちゃんをうみました。",
-          "start_ms": 203777,
-          "end_ms": 206915,
-          "duration_ms": 3138
+          "start_ms": 203419,
+          "end_ms": 206534,
+          "duration_ms": 3115
         }
       ]
     },
     {
       "index": 41,
       "text": "まじょはすぐにおとこのいえにきました。",
-      "start_ms": 207415,
-      "end_ms": 211400,
-      "duration_ms": 3985,
+      "start_ms": 207034,
+      "end_ms": 211043,
+      "duration_ms": 4009,
       "clauses": [
         {
           "index": 0,
           "text": "まじょはすぐにおとこのいえにきました。",
-          "start_ms": 207415,
-          "end_ms": 211400,
-          "duration_ms": 3985
+          "start_ms": 207034,
+          "end_ms": 211043,
+          "duration_ms": 4009
         }
       ]
     },
     {
       "index": 42,
       "text": "あかちゃんのなまえはラプンツェルになりました。",
-      "start_ms": 211900,
-      "end_ms": 216060,
-      "duration_ms": 4160,
+      "start_ms": 211543,
+      "end_ms": 215691,
+      "duration_ms": 4148,
       "clauses": [
         {
           "index": 0,
           "text": "あかちゃんのなまえはラプンツェルになりました。",
-          "start_ms": 211900,
-          "end_ms": 216060,
-          "duration_ms": 4160
+          "start_ms": 211543,
+          "end_ms": 215691,
+          "duration_ms": 4148
         }
       ]
     },
     {
       "index": 43,
       "text": "まじょはラプンツェルをつれていきました。",
-      "start_ms": 216560,
-      "end_ms": 220185,
-      "duration_ms": 3625,
+      "start_ms": 216191,
+      "end_ms": 219886,
+      "duration_ms": 3695,
       "clauses": [
         {
           "index": 0,
           "text": "まじょはラプンツェルをつれていきました。",
-          "start_ms": 216560,
-          "end_ms": 220185,
-          "duration_ms": 3625
+          "start_ms": 216191,
+          "end_ms": 219886,
+          "duration_ms": 3695
         }
       ]
     }

@@ -2,7 +2,7 @@
   "audio_file": "a2.2-s12-nobita-c02.wav",
   "sample_rate": 44100,
   "pause_ms": 500,
-  "total_duration_ms": 54568,
+  "total_duration_ms": 54907,
   "sentences": [
     {
       "index": 0,
@@ -24,108 +24,108 @@
       "index": 1,
       "text": "のびたのたんじょうびははちがつなのかです。",
       "start_ms": 2680,
-      "end_ms": 6729,
-      "duration_ms": 4049,
+      "end_ms": 6613,
+      "duration_ms": 3933,
       "clauses": [
         {
           "index": 0,
           "text": "のびたのたんじょうびははちがつなのかです。",
           "start_ms": 2680,
-          "end_ms": 6729,
-          "duration_ms": 4049
+          "end_ms": 6613,
+          "duration_ms": 3933
         }
       ]
     },
     {
       "index": 2,
       "text": "りょうしんは、のびすけとたまこです。",
-      "start_ms": 7229,
-      "end_ms": 11606,
-      "duration_ms": 4377,
+      "start_ms": 7113,
+      "end_ms": 11467,
+      "duration_ms": 4354,
       "clauses": [
         {
           "index": 0,
           "text": "りょうしんは、",
-          "start_ms": 7229,
-          "end_ms": 8863,
+          "start_ms": 7113,
+          "end_ms": 8747,
           "duration_ms": 1634
         },
         {
           "index": 1,
           "text": "のびすけとたまこです。",
-          "start_ms": 9113,
-          "end_ms": 11606,
-          "duration_ms": 2493
+          "start_ms": 8997,
+          "end_ms": 11467,
+          "duration_ms": 2470
         }
       ]
     },
     {
       "index": 3,
-      "text": "のびたはりょうしんといっしょに住んでいます。",
-      "start_ms": 12106,
-      "end_ms": 16201,
-      "duration_ms": 4095,
+      "text": "のびたはりょうしんといっしょにすんでいます。",
+      "start_ms": 11967,
+      "end_ms": 16039,
+      "duration_ms": 4072,
       "clauses": [
         {
           "index": 0,
-          "text": "のびたはりょうしんといっしょに住んでいます。",
-          "start_ms": 12106,
-          "end_ms": 16201,
-          "duration_ms": 4095
+          "text": "のびたはりょうしんといっしょにすんでいます。",
+          "start_ms": 11967,
+          "end_ms": 16039,
+          "duration_ms": 4072
         }
       ]
     },
     {
       "index": 4,
-      "text": "いえには、のびたのへやがあります。",
-      "start_ms": 16701,
-      "end_ms": 20904,
-      "duration_ms": 4203,
+      "text": "のびたには、自分のへやがあります。",
+      "start_ms": 16539,
+      "end_ms": 20800,
+      "duration_ms": 4261,
       "clauses": [
         {
           "index": 0,
-          "text": "いえには、",
-          "start_ms": 16701,
-          "end_ms": 18184,
-          "duration_ms": 1483
+          "text": "のびたには、",
+          "start_ms": 16539,
+          "end_ms": 18219,
+          "duration_ms": 1680
         },
         {
           "index": 1,
-          "text": "のびたのへやがあります。",
-          "start_ms": 18434,
-          "end_ms": 20904,
-          "duration_ms": 2470
+          "text": "自分のへやがあります。",
+          "start_ms": 18469,
+          "end_ms": 20800,
+          "duration_ms": 2331
         }
       ]
     },
     {
       "index": 5,
       "text": "へやにはつくえがあります。",
-      "start_ms": 21404,
-      "end_ms": 23955,
-      "duration_ms": 2551,
+      "start_ms": 21300,
+      "end_ms": 23840,
+      "duration_ms": 2540,
       "clauses": [
         {
           "index": 0,
           "text": "へやにはつくえがあります。",
-          "start_ms": 21404,
-          "end_ms": 23955,
-          "duration_ms": 2551
+          "start_ms": 21300,
+          "end_ms": 23840,
+          "duration_ms": 2540
         }
       ]
     },
     {
       "index": 6,
       "text": "のびたはまいにちがっこうへ行きます。",
-      "start_ms": 24455,
-      "end_ms": 28074,
+      "start_ms": 24340,
+      "end_ms": 27959,
       "duration_ms": 3619,
       "clauses": [
         {
           "index": 0,
           "text": "のびたはまいにちがっこうへ行きます。",
-          "start_ms": 24455,
-          "end_ms": 28074,
+          "start_ms": 24340,
+          "end_ms": 27959,
           "duration_ms": 3619
         }
       ]
@@ -133,108 +133,108 @@
     {
       "index": 7,
       "text": "でも、あさねぼうすることがおおいです。",
-      "start_ms": 28574,
-      "end_ms": 32858,
+      "start_ms": 28459,
+      "end_ms": 32743,
       "duration_ms": 4284,
       "clauses": [
         {
           "index": 0,
           "text": "でも、",
-          "start_ms": 28574,
-          "end_ms": 29581,
-          "duration_ms": 1007
+          "start_ms": 28459,
+          "end_ms": 29454,
+          "duration_ms": 995
         },
         {
           "index": 1,
           "text": "あさねぼうすることがおおいです。",
-          "start_ms": 29831,
-          "end_ms": 32858,
-          "duration_ms": 3027
+          "start_ms": 29704,
+          "end_ms": 32743,
+          "duration_ms": 3039
         }
       ]
     },
     {
       "index": 8,
       "text": "じゅぎょうちゅうにねることもあります。",
-      "start_ms": 33358,
-      "end_ms": 36385,
-      "duration_ms": 3027,
+      "start_ms": 33243,
+      "end_ms": 36247,
+      "duration_ms": 3004,
       "clauses": [
         {
           "index": 0,
           "text": "じゅぎょうちゅうにねることもあります。",
-          "start_ms": 33358,
-          "end_ms": 36385,
-          "duration_ms": 3027
+          "start_ms": 33243,
+          "end_ms": 36247,
+          "duration_ms": 3004
         }
       ]
     },
     {
       "index": 9,
       "text": "しゅくだいはまいにちしなければいけません。",
-      "start_ms": 36885,
-      "end_ms": 40690,
-      "duration_ms": 3805,
+      "start_ms": 36747,
+      "end_ms": 40459,
+      "duration_ms": 3712,
       "clauses": [
         {
           "index": 0,
           "text": "しゅくだいはまいにちしなければいけません。",
-          "start_ms": 36885,
-          "end_ms": 40690,
-          "duration_ms": 3805
+          "start_ms": 36747,
+          "end_ms": 40459,
+          "duration_ms": 3712
         }
       ]
     },
     {
       "index": 10,
-      "text": "でも、のびたはよくしゅくだいを忘れます。",
-      "start_ms": 41190,
-      "end_ms": 46031,
-      "duration_ms": 4841,
+      "text": "でも、のびたはよくしゅくだいをわすれます。",
+      "start_ms": 40959,
+      "end_ms": 45812,
+      "duration_ms": 4853,
       "clauses": [
         {
           "index": 0,
           "text": "でも、",
-          "start_ms": 41190,
-          "end_ms": 42162,
-          "duration_ms": 972
+          "start_ms": 40959,
+          "end_ms": 41954,
+          "duration_ms": 995
         },
         {
           "index": 1,
-          "text": "のびたはよくしゅくだいを忘れます。",
-          "start_ms": 42412,
-          "end_ms": 46031,
-          "duration_ms": 3619
+          "text": "のびたはよくしゅくだいをわすれます。",
+          "start_ms": 42204,
+          "end_ms": 45812,
+          "duration_ms": 3608
         }
       ]
     },
     {
       "index": 11,
-      "text": "そして、せんせいに「しゅくだいを忘れて、すみませんでした」ということがあります。",
-      "start_ms": 46531,
-      "end_ms": 54568,
-      "duration_ms": 8037,
+      "text": "そして、せんせいに「しゅくだいをわすれてしまって、すみませんでした」ということがあります。",
+      "start_ms": 46312,
+      "end_ms": 54907,
+      "duration_ms": 8595,
       "clauses": [
         {
           "index": 0,
           "text": "そして、",
-          "start_ms": 46531,
-          "end_ms": 47886,
-          "duration_ms": 1355
+          "start_ms": 46312,
+          "end_ms": 47656,
+          "duration_ms": 1344
         },
         {
           "index": 1,
-          "text": "せんせいに「しゅくだいを忘れて、",
-          "start_ms": 48136,
-          "end_ms": 50931,
-          "duration_ms": 2795
+          "text": "せんせいに「しゅくだいをわすれてしまって、",
+          "start_ms": 47906,
+          "end_ms": 51258,
+          "duration_ms": 3352
         },
         {
           "index": 2,
           "text": "すみませんでした」ということがあります。",
-          "start_ms": 51181,
-          "end_ms": 54568,
-          "duration_ms": 3387
+          "start_ms": 51508,
+          "end_ms": 54907,
+          "duration_ms": 3399
         }
       ]
     }

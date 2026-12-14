@@ -2,638 +2,645 @@
   "audio_file": "a2.2-s12-nobita.wav",
   "sample_rate": 44100,
   "pause_ms": 500,
-  "total_duration_ms": 265996,
+  "total_duration_ms": 269550,
   "sentences": [
     {
       "index": 0,
       "text": "のびのびたの話",
       "start_ms": 0,
-      "end_ms": 2354,
-      "duration_ms": 2354,
+      "end_ms": 2319,
+      "duration_ms": 2319,
       "clauses": [
         {
           "index": 0,
           "text": "のびのびたの話",
           "start_ms": 0,
-          "end_ms": 2354,
-          "duration_ms": 2354
+          "end_ms": 2319,
+          "duration_ms": 2319
         }
       ]
     },
     {
       "index": 1,
       "text": "のびのびたは、ふじこ・エフ・ふじおのまんが『ドラえもん』のおとこのこです。",
-      "start_ms": 2854,
-      "end_ms": 9403,
-      "duration_ms": 6549,
+      "start_ms": 2819,
+      "end_ms": 9402,
+      "duration_ms": 6583,
       "clauses": [
         {
           "index": 0,
           "text": "のびのびたは、",
-          "start_ms": 2854,
-          "end_ms": 4709,
-          "duration_ms": 1855
+          "start_ms": 2819,
+          "end_ms": 4697,
+          "duration_ms": 1878
         },
         {
           "index": 1,
           "text": "ふじこ・エフ・ふじおのまんが『ドラえもん』のおとこのこです。",
-          "start_ms": 4959,
-          "end_ms": 9403,
-          "duration_ms": 4444
+          "start_ms": 4947,
+          "end_ms": 9402,
+          "duration_ms": 4455
         }
       ]
     },
     {
       "index": 2,
-      "text": "にほんのまちに住んでいます。",
-      "start_ms": 9903,
-      "end_ms": 12570,
-      "duration_ms": 2667,
+      "text": "にほんのまちにすんでいます。",
+      "start_ms": 9902,
+      "end_ms": 12593,
+      "duration_ms": 2691,
       "clauses": [
         {
           "index": 0,
-          "text": "にほんのまちに住んでいます。",
-          "start_ms": 9903,
-          "end_ms": 12570,
-          "duration_ms": 2667
+          "text": "にほんのまちにすんでいます。",
+          "start_ms": 9902,
+          "end_ms": 12593,
+          "duration_ms": 2691
         }
       ]
     },
     {
       "index": 3,
       "text": "しょうがくせいです。",
-      "start_ms": 13070,
-      "end_ms": 15122,
-      "duration_ms": 2052,
+      "start_ms": 13093,
+      "end_ms": 15110,
+      "duration_ms": 2017,
       "clauses": [
         {
           "index": 0,
           "text": "しょうがくせいです。",
-          "start_ms": 13070,
-          "end_ms": 15122,
-          "duration_ms": 2052
+          "start_ms": 13093,
+          "end_ms": 15110,
+          "duration_ms": 2017
         }
       ]
     },
     {
       "index": 4,
       "text": "べんきょうもスポーツもにがてで、せいせきもわるいです。",
-      "start_ms": 15622,
-      "end_ms": 21079,
-      "duration_ms": 5457,
+      "start_ms": 15610,
+      "end_ms": 21078,
+      "duration_ms": 5468,
       "clauses": [
         {
           "index": 0,
           "text": "べんきょうもスポーツもにがてで、",
-          "start_ms": 15622,
-          "end_ms": 18417,
-          "duration_ms": 2795
+          "start_ms": 15610,
+          "end_ms": 18428,
+          "duration_ms": 2818
         },
         {
           "index": 1,
           "text": "せいせきもわるいです。",
-          "start_ms": 18667,
-          "end_ms": 21079,
-          "duration_ms": 2412
+          "start_ms": 18678,
+          "end_ms": 21078,
+          "duration_ms": 2400
         }
       ]
     },
     {
       "index": 5,
       "text": "でも、ともだちがたくさんいます。",
-      "start_ms": 21579,
-      "end_ms": 25411,
-      "duration_ms": 3832,
+      "start_ms": 21578,
+      "end_ms": 25409,
+      "duration_ms": 3831,
       "clauses": [
         {
           "index": 0,
           "text": "でも、",
-          "start_ms": 21579,
-          "end_ms": 22563,
-          "duration_ms": 984
+          "start_ms": 21578,
+          "end_ms": 22550,
+          "duration_ms": 972
         },
         {
           "index": 1,
           "text": "ともだちがたくさんいます。",
-          "start_ms": 22813,
-          "end_ms": 25411,
-          "duration_ms": 2598
+          "start_ms": 22800,
+          "end_ms": 25409,
+          "duration_ms": 2609
         }
       ]
     },
     {
       "index": 6,
-      "text": "ほんとうは、のびたのしょうらいはあまりよくありませんでした。",
-      "start_ms": 25911,
-      "end_ms": 31937,
-      "duration_ms": 6026,
+      "text": "実は、もともとのみらいでは、のびたのせいかつはあまりよくありませんでした。",
+      "start_ms": 25909,
+      "end_ms": 34609,
+      "duration_ms": 8700,
       "clauses": [
         {
           "index": 0,
-          "text": "ほんとうは、",
-          "start_ms": 25911,
-          "end_ms": 27499,
-          "duration_ms": 1588
+          "text": "実は、",
+          "start_ms": 25909,
+          "end_ms": 27346,
+          "duration_ms": 1437
         },
         {
           "index": 1,
-          "text": "のびたのしょうらいはあまりよくありませんでした。",
-          "start_ms": 27749,
-          "end_ms": 31937,
-          "duration_ms": 4188
+          "text": "もともとのみらいでは、",
+          "start_ms": 27596,
+          "end_ms": 29973,
+          "duration_ms": 2377
+        },
+        {
+          "index": 2,
+          "text": "のびたのせいかつはあまりよくありませんでした。",
+          "start_ms": 30223,
+          "end_ms": 34609,
+          "duration_ms": 4386
         }
       ]
     },
     {
       "index": 7,
-      "text": "ですから、みらいに住んでいるまごのまごのセワシは、「のびたさんのせいかつが楽しくなるといいですね」と言って、ドラえもんを送りました。",
-      "start_ms": 32437,
-      "end_ms": 45841,
-      "duration_ms": 13404,
+      "text": "ですから、みらいに住んでいるまごのまごのセワシは、「のびたさんのせいかつが楽しくなるといいですね」と言って、ドラえもんをおくりました。",
+      "start_ms": 35109,
+      "end_ms": 48548,
+      "duration_ms": 13439,
       "clauses": [
         {
           "index": 0,
           "text": "ですから、",
-          "start_ms": 32437,
-          "end_ms": 33897,
-          "duration_ms": 1460
+          "start_ms": 35109,
+          "end_ms": 36604,
+          "duration_ms": 1495
         },
         {
           "index": 1,
           "text": "みらいに住んでいるまごのまごのセワシは、",
-          "start_ms": 34147,
-          "end_ms": 37708,
-          "duration_ms": 3561
+          "start_ms": 36854,
+          "end_ms": 40392,
+          "duration_ms": 3538
         },
         {
           "index": 2,
           "text": "「のびたさんのせいかつが楽しくなるといいですね」と言って、",
-          "start_ms": 37958,
-          "end_ms": 43133,
-          "duration_ms": 5175
+          "start_ms": 40642,
+          "end_ms": 45840,
+          "duration_ms": 5198
         },
         {
           "index": 3,
-          "text": "ドラえもんを送りました。",
-          "start_ms": 43383,
-          "end_ms": 45841,
+          "text": "ドラえもんをおくりました。",
+          "start_ms": 46090,
+          "end_ms": 48548,
           "duration_ms": 2458
         }
       ]
     },
     {
       "index": 8,
-      "text": "ドラえもんはみらいから来ました。",
-      "start_ms": 46341,
-      "end_ms": 49426,
-      "duration_ms": 3085,
+      "text": "ドラえもんはみらいからきました。",
+      "start_ms": 49048,
+      "end_ms": 52087,
+      "duration_ms": 3039,
       "clauses": [
         {
           "index": 0,
-          "text": "ドラえもんはみらいから来ました。",
-          "start_ms": 46341,
-          "end_ms": 49426,
-          "duration_ms": 3085
+          "text": "ドラえもんはみらいからきました。",
+          "start_ms": 49048,
+          "end_ms": 52087,
+          "duration_ms": 3039
         }
       ]
     },
     {
       "index": 9,
-      "text": "そして、のびたのいえに住みました。",
-      "start_ms": 49926,
-      "end_ms": 54175,
-      "duration_ms": 4249,
+      "text": "そして、のびたのいえにすむことになりました。",
+      "start_ms": 52587,
+      "end_ms": 57509,
+      "duration_ms": 4922,
       "clauses": [
         {
           "index": 0,
           "text": "そして、",
-          "start_ms": 49926,
-          "end_ms": 51281,
+          "start_ms": 52587,
+          "end_ms": 53942,
           "duration_ms": 1355
         },
         {
           "index": 1,
-          "text": "のびたのいえに住みました。",
-          "start_ms": 51531,
-          "end_ms": 54175,
-          "duration_ms": 2644
+          "text": "のびたのいえにすむことになりました。",
+          "start_ms": 54192,
+          "end_ms": 57509,
+          "duration_ms": 3317
         }
       ]
     },
     {
       "index": 10,
-      "text": "ドラえもんは、のびたのせいかつをよくしたいと思っていました。",
-      "start_ms": 54675,
-      "end_ms": 60933,
-      "duration_ms": 6258,
+      "text": "ドラえもんは、のびたのせいかつをよくしたいとおもっていました。",
+      "start_ms": 58009,
+      "end_ms": 64348,
+      "duration_ms": 6339,
       "clauses": [
         {
           "index": 0,
           "text": "ドラえもんは、",
-          "start_ms": 54675,
-          "end_ms": 56344,
-          "duration_ms": 1669
+          "start_ms": 58009,
+          "end_ms": 59701,
+          "duration_ms": 1692
         },
         {
           "index": 1,
-          "text": "のびたのせいかつをよくしたいと思っていました。",
-          "start_ms": 56594,
-          "end_ms": 60933,
-          "duration_ms": 4339
+          "text": "のびたのせいかつをよくしたいとおもっていました。",
+          "start_ms": 59951,
+          "end_ms": 64348,
+          "duration_ms": 4397
         }
       ]
     },
     {
       "index": 11,
       "text": "のびたのたんじょうびははちがつなのかです。",
-      "start_ms": 61433,
-      "end_ms": 65389,
-      "duration_ms": 3956,
+      "start_ms": 64848,
+      "end_ms": 68746,
+      "duration_ms": 3898,
       "clauses": [
         {
           "index": 0,
           "text": "のびたのたんじょうびははちがつなのかです。",
-          "start_ms": 61433,
-          "end_ms": 65389,
-          "duration_ms": 3956
+          "start_ms": 64848,
+          "end_ms": 68746,
+          "duration_ms": 3898
         }
       ]
     },
     {
       "index": 12,
       "text": "りょうしんは、のびすけとたまこです。",
-      "start_ms": 65889,
-      "end_ms": 70266,
-      "duration_ms": 4377,
+      "start_ms": 69246,
+      "end_ms": 73566,
+      "duration_ms": 4320,
       "clauses": [
         {
           "index": 0,
           "text": "りょうしんは、",
-          "start_ms": 65889,
-          "end_ms": 67500,
-          "duration_ms": 1611
+          "start_ms": 69246,
+          "end_ms": 70834,
+          "duration_ms": 1588
         },
         {
           "index": 1,
           "text": "のびすけとたまこです。",
-          "start_ms": 67750,
-          "end_ms": 70266,
-          "duration_ms": 2516
+          "start_ms": 71084,
+          "end_ms": 73566,
+          "duration_ms": 2482
         }
       ]
     },
     {
       "index": 13,
-      "text": "のびたはりょうしんといっしょに住んでいます。",
-      "start_ms": 70766,
-      "end_ms": 74885,
-      "duration_ms": 4119,
+      "text": "のびたはりょうしんといっしょにすんでいます。",
+      "start_ms": 74066,
+      "end_ms": 78126,
+      "duration_ms": 4060,
       "clauses": [
         {
           "index": 0,
-          "text": "のびたはりょうしんといっしょに住んでいます。",
-          "start_ms": 70766,
-          "end_ms": 74885,
-          "duration_ms": 4119
+          "text": "のびたはりょうしんといっしょにすんでいます。",
+          "start_ms": 74066,
+          "end_ms": 78126,
+          "duration_ms": 4060
         }
       ]
     },
     {
       "index": 14,
-      "text": "いえには、のびたのへやがあります。",
-      "start_ms": 75385,
-      "end_ms": 79577,
-      "duration_ms": 4192,
+      "text": "のびたには、自分のへやがあります。",
+      "start_ms": 78626,
+      "end_ms": 83015,
+      "duration_ms": 4389,
       "clauses": [
         {
           "index": 0,
-          "text": "いえには、",
-          "start_ms": 75385,
-          "end_ms": 76880,
-          "duration_ms": 1495
+          "text": "のびたには、",
+          "start_ms": 78626,
+          "end_ms": 80365,
+          "duration_ms": 1739
         },
         {
           "index": 1,
-          "text": "のびたのへやがあります。",
-          "start_ms": 77130,
-          "end_ms": 79577,
-          "duration_ms": 2447
+          "text": "自分のへやがあります。",
+          "start_ms": 80615,
+          "end_ms": 83015,
+          "duration_ms": 2400
         }
       ]
     },
     {
       "index": 15,
       "text": "へやにはつくえがあります。",
-      "start_ms": 80077,
-      "end_ms": 82617,
-      "duration_ms": 2540,
+      "start_ms": 83515,
+      "end_ms": 86078,
+      "duration_ms": 2563,
       "clauses": [
         {
           "index": 0,
           "text": "へやにはつくえがあります。",
-          "start_ms": 80077,
-          "end_ms": 82617,
-          "duration_ms": 2540
+          "start_ms": 83515,
+          "end_ms": 86078,
+          "duration_ms": 2563
         }
       ]
     },
     {
       "index": 16,
       "text": "のびたはまいにちがっこうへ行きます。",
-      "start_ms": 83117,
-      "end_ms": 86713,
-      "duration_ms": 3596,
+      "start_ms": 86578,
+      "end_ms": 90139,
+      "duration_ms": 3561,
       "clauses": [
         {
           "index": 0,
           "text": "のびたはまいにちがっこうへ行きます。",
-          "start_ms": 83117,
-          "end_ms": 86713,
-          "duration_ms": 3596
+          "start_ms": 86578,
+          "end_ms": 90139,
+          "duration_ms": 3561
         }
       ]
     },
     {
       "index": 17,
       "text": "でも、あさねぼうすることがおおいです。",
-      "start_ms": 87213,
-      "end_ms": 91369,
-      "duration_ms": 4156,
+      "start_ms": 90639,
+      "end_ms": 94900,
+      "duration_ms": 4261,
       "clauses": [
         {
           "index": 0,
           "text": "でも、",
-          "start_ms": 87213,
-          "end_ms": 88185,
-          "duration_ms": 972
+          "start_ms": 90639,
+          "end_ms": 91646,
+          "duration_ms": 1007
         },
         {
           "index": 1,
           "text": "あさねぼうすることがおおいです。",
-          "start_ms": 88435,
-          "end_ms": 91369,
-          "duration_ms": 2934
+          "start_ms": 91896,
+          "end_ms": 94900,
+          "duration_ms": 3004
         }
       ]
     },
     {
       "index": 18,
       "text": "じゅぎょうちゅうにねることもあります。",
-      "start_ms": 91869,
-      "end_ms": 94885,
-      "duration_ms": 3016,
+      "start_ms": 95400,
+      "end_ms": 98404,
+      "duration_ms": 3004,
       "clauses": [
         {
           "index": 0,
           "text": "じゅぎょうちゅうにねることもあります。",
-          "start_ms": 91869,
-          "end_ms": 94885,
-          "duration_ms": 3016
+          "start_ms": 95400,
+          "end_ms": 98404,
+          "duration_ms": 3004
         }
       ]
     },
     {
       "index": 19,
       "text": "しゅくだいはまいにちしなければいけません。",
-      "start_ms": 95385,
-      "end_ms": 99144,
+      "start_ms": 98904,
+      "end_ms": 102663,
       "duration_ms": 3759,
       "clauses": [
         {
           "index": 0,
           "text": "しゅくだいはまいにちしなければいけません。",
-          "start_ms": 95385,
-          "end_ms": 99144,
+          "start_ms": 98904,
+          "end_ms": 102663,
           "duration_ms": 3759
         }
       ]
     },
     {
       "index": 20,
-      "text": "でも、のびたはよくしゅくだいを忘れます。",
-      "start_ms": 99644,
-      "end_ms": 104485,
-      "duration_ms": 4841,
+      "text": "でも、のびたはよくしゅくだいをわすれます。",
+      "start_ms": 103163,
+      "end_ms": 107981,
+      "duration_ms": 4818,
       "clauses": [
         {
           "index": 0,
           "text": "でも、",
-          "start_ms": 99644,
-          "end_ms": 100639,
-          "duration_ms": 995
+          "start_ms": 103163,
+          "end_ms": 104147,
+          "duration_ms": 984
         },
         {
           "index": 1,
-          "text": "のびたはよくしゅくだいを忘れます。",
-          "start_ms": 100889,
-          "end_ms": 104485,
-          "duration_ms": 3596
+          "text": "のびたはよくしゅくだいをわすれます。",
+          "start_ms": 104397,
+          "end_ms": 107981,
+          "duration_ms": 3584
         }
       ]
     },
     {
       "index": 21,
-      "text": "そして、せんせいに「しゅくだいを忘れて、すみませんでした」ということがあります。",
-      "start_ms": 104985,
-      "end_ms": 113045,
-      "duration_ms": 8060,
+      "text": "そして、せんせいに「しゅくだいをわすれてしまって、すみませんでした」ということがあります。",
+      "start_ms": 108481,
+      "end_ms": 117145,
+      "duration_ms": 8664,
       "clauses": [
         {
           "index": 0,
           "text": "そして、",
-          "start_ms": 104985,
-          "end_ms": 106317,
-          "duration_ms": 1332
+          "start_ms": 108481,
+          "end_ms": 109871,
+          "duration_ms": 1390
         },
         {
           "index": 1,
-          "text": "せんせいに「しゅくだいを忘れて、",
-          "start_ms": 106567,
-          "end_ms": 109443,
-          "duration_ms": 2876
+          "text": "せんせいに「しゅくだいをわすれてしまって、",
+          "start_ms": 110121,
+          "end_ms": 113450,
+          "duration_ms": 3329
         },
         {
           "index": 2,
           "text": "すみませんでした」ということがあります。",
-          "start_ms": 109693,
-          "end_ms": 113045,
-          "duration_ms": 3352
+          "start_ms": 113700,
+          "end_ms": 117145,
+          "duration_ms": 3445
         }
       ]
     },
     {
       "index": 22,
       "text": "のびたはしんせつなひとです。",
-      "start_ms": 113545,
-      "end_ms": 116712,
-      "duration_ms": 3167,
+      "start_ms": 117645,
+      "end_ms": 120800,
+      "duration_ms": 3155,
       "clauses": [
         {
           "index": 0,
           "text": "のびたはしんせつなひとです。",
-          "start_ms": 113545,
-          "end_ms": 116712,
-          "duration_ms": 3167
+          "start_ms": 117645,
+          "end_ms": 120800,
+          "duration_ms": 3155
         }
       ]
     },
     {
       "index": 23,
-      "text": "ひとが困っている時、のびたは「どうしたの？」",
-      "start_ms": 117212,
-      "end_ms": 122158,
-      "duration_ms": 4946,
+      "text": "ひとがこまっている時、のびたは「どうしたの？」",
+      "start_ms": 121300,
+      "end_ms": 126234,
+      "duration_ms": 4934,
       "clauses": [
         {
           "index": 0,
-          "text": "ひとが困っている時、",
-          "start_ms": 117212,
-          "end_ms": 119659,
-          "duration_ms": 2447
+          "text": "ひとがこまっている時、",
+          "start_ms": 121300,
+          "end_ms": 123700,
+          "duration_ms": 2400
         },
         {
           "index": 1,
           "text": "のびたは「どうしたの？」",
-          "start_ms": 119909,
-          "end_ms": 122158,
-          "duration_ms": 2249
+          "start_ms": 123950,
+          "end_ms": 126234,
+          "duration_ms": 2284
         }
       ]
     },
     {
       "index": 24,
-      "text": "と聞いて、そのひとと話します。",
-      "start_ms": 122658,
-      "end_ms": 126885,
-      "duration_ms": 4227,
+      "text": "ときいて、そのひととはなします。",
+      "start_ms": 126734,
+      "end_ms": 130984,
+      "duration_ms": 4250,
       "clauses": [
         {
           "index": 0,
-          "text": "と聞いて、",
-          "start_ms": 122658,
-          "end_ms": 124153,
+          "text": "ときいて、",
+          "start_ms": 126734,
+          "end_ms": 128229,
           "duration_ms": 1495
         },
         {
           "index": 1,
-          "text": "そのひとと話します。",
-          "start_ms": 124403,
-          "end_ms": 126885,
-          "duration_ms": 2482
+          "text": "そのひととはなします。",
+          "start_ms": 128479,
+          "end_ms": 130984,
+          "duration_ms": 2505
         }
       ]
     },
     {
       "index": 25,
-      "text": "こわい時も、ともだちのまえに立ちます。",
-      "start_ms": 127385,
-      "end_ms": 131983,
-      "duration_ms": 4598,
+      "text": "こわい時も、ともだちのまえにたちます。",
+      "start_ms": 131484,
+      "end_ms": 136105,
+      "duration_ms": 4621,
       "clauses": [
         {
           "index": 0,
           "text": "こわい時も、",
-          "start_ms": 127385,
-          "end_ms": 129147,
-          "duration_ms": 1762
+          "start_ms": 131484,
+          "end_ms": 133211,
+          "duration_ms": 1727
         },
         {
           "index": 1,
-          "text": "ともだちのまえに立ちます。",
-          "start_ms": 129397,
-          "end_ms": 131983,
-          "duration_ms": 2586
+          "text": "ともだちのまえにたちます。",
+          "start_ms": 133461,
+          "end_ms": 136105,
+          "duration_ms": 2644
         }
       ]
     },
     {
       "index": 26,
       "text": "しずかのおとうさんは「のびたくんは、ひとのことをたいせつにするひとです」と言いました。",
-      "start_ms": 132483,
-      "end_ms": 140076,
-      "duration_ms": 7593,
+      "start_ms": 136605,
+      "end_ms": 144163,
+      "duration_ms": 7558,
       "clauses": [
         {
           "index": 0,
           "text": "しずかのおとうさんは「のびたくんは、",
-          "start_ms": 132483,
-          "end_ms": 135789,
-          "duration_ms": 3306
+          "start_ms": 136605,
+          "end_ms": 139899,
+          "duration_ms": 3294
         },
         {
           "index": 1,
           "text": "ひとのことをたいせつにするひとです」と言いました。",
-          "start_ms": 136039,
-          "end_ms": 140076,
-          "duration_ms": 4037
+          "start_ms": 140149,
+          "end_ms": 144163,
+          "duration_ms": 4014
         }
       ]
     },
     {
       "index": 27,
       "text": "でも、のびたはつよいひとではありません。",
-      "start_ms": 140576,
-      "end_ms": 145255,
-      "duration_ms": 4679,
+      "start_ms": 144663,
+      "end_ms": 149435,
+      "duration_ms": 4772,
       "clauses": [
         {
           "index": 0,
           "text": "でも、",
-          "start_ms": 140576,
-          "end_ms": 141571,
-          "duration_ms": 995
+          "start_ms": 144663,
+          "end_ms": 145647,
+          "duration_ms": 984
         },
         {
           "index": 1,
           "text": "のびたはつよいひとではありません。",
-          "start_ms": 141821,
-          "end_ms": 145255,
-          "duration_ms": 3434
+          "start_ms": 145897,
+          "end_ms": 149435,
+          "duration_ms": 3538
         }
       ]
     },
     {
       "index": 28,
       "text": "困った時は、「ドラえも〜ん」と言います。",
-      "start_ms": 145755,
-      "end_ms": 150155,
-      "duration_ms": 4400,
+      "start_ms": 149935,
+      "end_ms": 154184,
+      "duration_ms": 4249,
       "clauses": [
         {
           "index": 0,
           "text": "困った時は、",
-          "start_ms": 145755,
-          "end_ms": 147702,
-          "duration_ms": 1947
+          "start_ms": 149935,
+          "end_ms": 151801,
+          "duration_ms": 1866
         },
         {
           "index": 1,
           "text": "「ドラえも〜ん」と言います。",
-          "start_ms": 147952,
-          "end_ms": 150155,
-          "duration_ms": 2203
+          "start_ms": 152051,
+          "end_ms": 154184,
+          "duration_ms": 2133
         }
       ]
     },
     {
       "index": 29,
       "text": "そして、ドラえもんにべんりなどうぐをもらいます。",
-      "start_ms": 150655,
-      "end_ms": 155776,
+      "start_ms": 154684,
+      "end_ms": 159805,
       "duration_ms": 5121,
       "clauses": [
         {
           "index": 0,
           "text": "そして、",
-          "start_ms": 150655,
-          "end_ms": 152034,
+          "start_ms": 154684,
+          "end_ms": 156063,
           "duration_ms": 1379
         },
         {
           "index": 1,
           "text": "ドラえもんにべんりなどうぐをもらいます。",
-          "start_ms": 152284,
-          "end_ms": 155776,
+          "start_ms": 156313,
+          "end_ms": 159805,
           "duration_ms": 3492
         }
       ]
@@ -641,22 +648,22 @@
     {
       "index": 30,
       "text": "ドラえもんは、のびたにたくさんのどうぐをあげます。",
-      "start_ms": 156276,
-      "end_ms": 161466,
-      "duration_ms": 5190,
+      "start_ms": 160305,
+      "end_ms": 165518,
+      "duration_ms": 5213,
       "clauses": [
         {
           "index": 0,
           "text": "ドラえもんは、",
-          "start_ms": 156276,
-          "end_ms": 157945,
-          "duration_ms": 1669
+          "start_ms": 160305,
+          "end_ms": 161997,
+          "duration_ms": 1692
         },
         {
           "index": 1,
           "text": "のびたにたくさんのどうぐをあげます。",
-          "start_ms": 158195,
-          "end_ms": 161466,
+          "start_ms": 162247,
+          "end_ms": 165518,
           "duration_ms": 3271
         }
       ]
@@ -664,236 +671,236 @@
     {
       "index": 31,
       "text": "のびたは、そのどうぐであそぶことがすきです。",
-      "start_ms": 161966,
-      "end_ms": 167028,
-      "duration_ms": 5062,
+      "start_ms": 166018,
+      "end_ms": 171150,
+      "duration_ms": 5132,
       "clauses": [
         {
           "index": 0,
           "text": "のびたは、",
-          "start_ms": 161966,
-          "end_ms": 163565,
-          "duration_ms": 1599
+          "start_ms": 166018,
+          "end_ms": 167664,
+          "duration_ms": 1646
         },
         {
           "index": 1,
           "text": "そのどうぐであそぶことがすきです。",
-          "start_ms": 163815,
-          "end_ms": 167028,
-          "duration_ms": 3213
+          "start_ms": 167914,
+          "end_ms": 171150,
+          "duration_ms": 3236
         }
       ]
     },
     {
       "index": 32,
-      "text": "せいせきがわるい時は落ち込みますが、つぎのひには笑います。",
-      "start_ms": 167528,
-      "end_ms": 174250,
-      "duration_ms": 6722,
+      "text": "せいせきがわるい時はおちこみますが、つぎのひにはわらいます。",
+      "start_ms": 171650,
+      "end_ms": 178303,
+      "duration_ms": 6653,
       "clauses": [
         {
           "index": 0,
-          "text": "せいせきがわるい時は落ち込みますが、",
-          "start_ms": 167528,
-          "end_ms": 171484,
-          "duration_ms": 3956
+          "text": "せいせきがわるい時はおちこみますが、",
+          "start_ms": 171650,
+          "end_ms": 175513,
+          "duration_ms": 3863
         },
         {
           "index": 1,
-          "text": "つぎのひには笑います。",
-          "start_ms": 171734,
-          "end_ms": 174250,
-          "duration_ms": 2516
+          "text": "つぎのひにはわらいます。",
+          "start_ms": 175763,
+          "end_ms": 178303,
+          "duration_ms": 2540
         }
       ]
     },
     {
       "index": 33,
       "text": "のびたは、たのしいことがすきなおとこのこです。",
-      "start_ms": 174750,
-      "end_ms": 180242,
-      "duration_ms": 5492,
+      "start_ms": 178803,
+      "end_ms": 184237,
+      "duration_ms": 5434,
       "clauses": [
         {
           "index": 0,
           "text": "のびたは、",
-          "start_ms": 174750,
-          "end_ms": 176361,
-          "duration_ms": 1611
+          "start_ms": 178803,
+          "end_ms": 180379,
+          "duration_ms": 1576
         },
         {
           "index": 1,
           "text": "たのしいことがすきなおとこのこです。",
-          "start_ms": 176611,
-          "end_ms": 180242,
-          "duration_ms": 3631
+          "start_ms": 180629,
+          "end_ms": 184237,
+          "duration_ms": 3608
         }
       ]
     },
     {
       "index": 34,
       "text": "ドラえもんがくるまえのみらいでは、のびたはだいがくのしけんのせいせきが悪くて、だいがくにはいることができませんでした。",
-      "start_ms": 180742,
-      "end_ms": 192541,
-      "duration_ms": 11799,
+      "start_ms": 184737,
+      "end_ms": 196408,
+      "duration_ms": 11671,
       "clauses": [
         {
           "index": 0,
           "text": "ドラえもんがくるまえのみらいでは、",
-          "start_ms": 180742,
-          "end_ms": 183839,
-          "duration_ms": 3097
+          "start_ms": 184737,
+          "end_ms": 187764,
+          "duration_ms": 3027
         },
         {
           "index": 1,
           "text": "のびたはだいがくのしけんのせいせきが悪くて、",
-          "start_ms": 184089,
-          "end_ms": 188498,
-          "duration_ms": 4409
+          "start_ms": 188014,
+          "end_ms": 192388,
+          "duration_ms": 4374
         },
         {
           "index": 2,
           "text": "だいがくにはいることができませんでした。",
-          "start_ms": 188748,
-          "end_ms": 192541,
-          "duration_ms": 3793
+          "start_ms": 192638,
+          "end_ms": 196408,
+          "duration_ms": 3770
         }
       ]
     },
     {
       "index": 35,
-      "text": "そして、かいしゃを作りましたが、いちねんでだめになりました。",
-      "start_ms": 193041,
-      "end_ms": 200079,
-      "duration_ms": 7038,
+      "text": "そして、かいしゃをつくりましたが、いちねんでだめになりました。",
+      "start_ms": 196908,
+      "end_ms": 203889,
+      "duration_ms": 6981,
       "clauses": [
         {
           "index": 0,
           "text": "そして、",
-          "start_ms": 193041,
-          "end_ms": 194373,
-          "duration_ms": 1332
+          "start_ms": 196908,
+          "end_ms": 198252,
+          "duration_ms": 1344
         },
         {
           "index": 1,
-          "text": "かいしゃを作りましたが、",
-          "start_ms": 194623,
-          "end_ms": 197046,
-          "duration_ms": 2423
+          "text": "かいしゃをつくりましたが、",
+          "start_ms": 198502,
+          "end_ms": 200867,
+          "duration_ms": 2365
         },
         {
           "index": 2,
           "text": "いちねんでだめになりました。",
-          "start_ms": 197296,
-          "end_ms": 200079,
-          "duration_ms": 2783
+          "start_ms": 201117,
+          "end_ms": 203889,
+          "duration_ms": 2772
         }
       ]
     },
     {
       "index": 36,
-      "text": "じゃいこと結婚しましたが、せいかつは楽ではありませんでした。",
-      "start_ms": 200579,
-      "end_ms": 206860,
-      "duration_ms": 6281,
+      "text": "じゃいことけっこんしましたが、せいかつは楽ではありませんでした。",
+      "start_ms": 204389,
+      "end_ms": 210647,
+      "duration_ms": 6258,
       "clauses": [
         {
           "index": 0,
-          "text": "じゃいこと結婚しましたが、",
-          "start_ms": 200579,
-          "end_ms": 203351,
+          "text": "じゃいことけっこんしましたが、",
+          "start_ms": 204389,
+          "end_ms": 207161,
           "duration_ms": 2772
         },
         {
           "index": 1,
           "text": "せいかつは楽ではありませんでした。",
-          "start_ms": 203601,
-          "end_ms": 206860,
-          "duration_ms": 3259
+          "start_ms": 207411,
+          "end_ms": 210647,
+          "duration_ms": 3236
         }
       ]
     },
     {
       "index": 37,
-      "text": "でも、ドラえもんが来た後で、のびたはあたらしいせいかつを始めました。",
-      "start_ms": 207360,
-      "end_ms": 215362,
-      "duration_ms": 8002,
+      "text": "でも、ドラえもんが来た後で、のびたはあたらしいせいかつをはじめました。",
+      "start_ms": 211147,
+      "end_ms": 219091,
+      "duration_ms": 7944,
       "clauses": [
         {
           "index": 0,
           "text": "でも、",
-          "start_ms": 207360,
-          "end_ms": 208332,
+          "start_ms": 211147,
+          "end_ms": 212119,
           "duration_ms": 972
         },
         {
           "index": 1,
           "text": "ドラえもんが来た後で、",
-          "start_ms": 208582,
-          "end_ms": 210901,
+          "start_ms": 212369,
+          "end_ms": 214688,
           "duration_ms": 2319
         },
         {
           "index": 2,
-          "text": "のびたはあたらしいせいかつを始めました。",
-          "start_ms": 211151,
-          "end_ms": 215362,
-          "duration_ms": 4211
+          "text": "のびたはあたらしいせいかつをはじめました。",
+          "start_ms": 214938,
+          "end_ms": 219091,
+          "duration_ms": 4153
         }
       ]
     },
     {
       "index": 38,
       "text": "ドラえもんは「まいにち、じぶんでべんきょうしたほうがいいですよ。",
-      "start_ms": 215862,
-      "end_ms": 221830,
-      "duration_ms": 5968,
+      "start_ms": 219591,
+      "end_ms": 225512,
+      "duration_ms": 5921,
       "clauses": [
         {
           "index": 0,
           "text": "ドラえもんは「まいにち、",
-          "start_ms": 215862,
-          "end_ms": 218274,
-          "duration_ms": 2412
+          "start_ms": 219591,
+          "end_ms": 222014,
+          "duration_ms": 2423
         },
         {
           "index": 1,
           "text": "じぶんでべんきょうしたほうがいいですよ。",
-          "start_ms": 218524,
-          "end_ms": 221830,
-          "duration_ms": 3306
+          "start_ms": 222264,
+          "end_ms": 225512,
+          "duration_ms": 3248
         }
       ]
     },
     {
       "index": 39,
       "text": "きょうから始めたらどうですか」と言いました。",
-      "start_ms": 222330,
-      "end_ms": 225914,
-      "duration_ms": 3584,
+      "start_ms": 226012,
+      "end_ms": 229655,
+      "duration_ms": 3643,
       "clauses": [
         {
           "index": 0,
           "text": "きょうから始めたらどうですか」と言いました。",
-          "start_ms": 222330,
-          "end_ms": 225914,
-          "duration_ms": 3584
+          "start_ms": 226012,
+          "end_ms": 229655,
+          "duration_ms": 3643
         }
       ]
     },
     {
       "index": 40,
       "text": "のびたはまいにちべんきょうしました。",
-      "start_ms": 226414,
-      "end_ms": 229987,
+      "start_ms": 230155,
+      "end_ms": 233728,
       "duration_ms": 3573,
       "clauses": [
         {
           "index": 0,
           "text": "のびたはまいにちべんきょうしました。",
-          "start_ms": 226414,
-          "end_ms": 229987,
+          "start_ms": 230155,
+          "end_ms": 233728,
           "duration_ms": 3573
         }
       ]
@@ -901,138 +908,138 @@
     {
       "index": 41,
       "text": "そして、だいがくにはいることができました。",
-      "start_ms": 230487,
-      "end_ms": 235271,
-      "duration_ms": 4784,
+      "start_ms": 234228,
+      "end_ms": 239024,
+      "duration_ms": 4796,
       "clauses": [
         {
           "index": 0,
           "text": "そして、",
-          "start_ms": 230487,
-          "end_ms": 231866,
+          "start_ms": 234228,
+          "end_ms": 235607,
           "duration_ms": 1379
         },
         {
           "index": 1,
           "text": "だいがくにはいることができました。",
-          "start_ms": 232116,
-          "end_ms": 235271,
-          "duration_ms": 3155
+          "start_ms": 235857,
+          "end_ms": 239024,
+          "duration_ms": 3167
         }
       ]
     },
     {
       "index": 42,
-      "text": "わからない時は、せんせいに「教えていただけませんか」と聞きました。",
-      "start_ms": 235771,
-      "end_ms": 242470,
-      "duration_ms": 6699,
+      "text": "わからない時は、せんせいに「おしえていただけませんか」とききました。",
+      "start_ms": 239524,
+      "end_ms": 246072,
+      "duration_ms": 6548,
       "clauses": [
         {
           "index": 0,
           "text": "わからない時は、",
-          "start_ms": 235771,
-          "end_ms": 237718,
-          "duration_ms": 1947
+          "start_ms": 239524,
+          "end_ms": 241506,
+          "duration_ms": 1982
         },
         {
           "index": 1,
-          "text": "せんせいに「教えていただけませんか」と聞きました。",
-          "start_ms": 237968,
-          "end_ms": 242470,
-          "duration_ms": 4502
+          "text": "せんせいに「おしえていただけませんか」とききました。",
+          "start_ms": 241756,
+          "end_ms": 246072,
+          "duration_ms": 4316
         }
       ]
     },
     {
       "index": 43,
-      "text": "ドラえもんは、いつもしんせつに手伝ってくれました。",
-      "start_ms": 242970,
-      "end_ms": 248474,
-      "duration_ms": 5504,
+      "text": "ドラえもんは、いつもしんせつにてつだってくれました。",
+      "start_ms": 246572,
+      "end_ms": 252017,
+      "duration_ms": 5445,
       "clauses": [
         {
           "index": 0,
           "text": "ドラえもんは、",
-          "start_ms": 242970,
-          "end_ms": 244709,
-          "duration_ms": 1739
+          "start_ms": 246572,
+          "end_ms": 248241,
+          "duration_ms": 1669
         },
         {
           "index": 1,
-          "text": "いつもしんせつに手伝ってくれました。",
-          "start_ms": 244959,
-          "end_ms": 248474,
-          "duration_ms": 3515
+          "text": "いつもしんせつにてつだってくれました。",
+          "start_ms": 248491,
+          "end_ms": 252017,
+          "duration_ms": 3526
         }
       ]
     },
     {
       "index": 44,
       "text": "そして、のびたのしょうらいはよくなりました。",
-      "start_ms": 248974,
-      "end_ms": 254117,
-      "duration_ms": 5143,
+      "start_ms": 252517,
+      "end_ms": 257613,
+      "duration_ms": 5096,
       "clauses": [
         {
           "index": 0,
           "text": "そして、",
-          "start_ms": 248974,
-          "end_ms": 250329,
-          "duration_ms": 1355
+          "start_ms": 252517,
+          "end_ms": 253779,
+          "duration_ms": 1262
         },
         {
           "index": 1,
           "text": "のびたのしょうらいはよくなりました。",
-          "start_ms": 250579,
-          "end_ms": 254117,
-          "duration_ms": 3538
+          "start_ms": 254029,
+          "end_ms": 257613,
+          "duration_ms": 3584
         }
       ]
     },
     {
       "index": 45,
-      "text": "しずかと結婚して、ノビスケというおとこのこが生まれました。",
-      "start_ms": 254617,
-      "end_ms": 260782,
-      "duration_ms": 6165,
+      "text": "しずかとけっこんして、ノビスケというおとこのこがうまれました。",
+      "start_ms": 258113,
+      "end_ms": 264313,
+      "duration_ms": 6200,
       "clauses": [
         {
           "index": 0,
-          "text": "しずかと結婚して、",
-          "start_ms": 254617,
-          "end_ms": 257006,
+          "text": "しずかとけっこんして、",
+          "start_ms": 258113,
+          "end_ms": 260502,
           "duration_ms": 2389
         },
         {
           "index": 1,
-          "text": "ノビスケというおとこのこが生まれました。",
-          "start_ms": 257256,
-          "end_ms": 260782,
-          "duration_ms": 3526
+          "text": "ノビスケというおとこのこがうまれました。",
+          "start_ms": 260752,
+          "end_ms": 264313,
+          "duration_ms": 3561
         }
       ]
     },
     {
       "index": 46,
       "text": "のびたのせいかつは、楽しくなりました。",
-      "start_ms": 261282,
-      "end_ms": 265996,
-      "duration_ms": 4714,
+      "start_ms": 264813,
+      "end_ms": 269550,
+      "duration_ms": 4737,
       "clauses": [
         {
           "index": 0,
           "text": "のびたのせいかつは、",
-          "start_ms": 261282,
-          "end_ms": 263578,
-          "duration_ms": 2296
+          "start_ms": 264813,
+          "end_ms": 267120,
+          "duration_ms": 2307
         },
         {
           "index": 1,
           "text": "楽しくなりました。",
-          "start_ms": 263828,
-          "end_ms": 265996,
-          "duration_ms": 2168
+          "start_ms": 267370,
+          "end_ms": 269550,
+          "duration_ms": 2180
         }
       ]
     }

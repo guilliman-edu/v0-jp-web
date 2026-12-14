@@ -2,251 +2,244 @@
   "audio_file": "b2.1-s11-kurosawa-akira-c01.wav",
   "sample_rate": 44100,
   "pause_ms": 500,
-  "total_duration_ms": 66231,
+  "total_duration_ms": 64665,
   "sentences": [
     {
       "index": 0,
       "text": "一、かいがから映画へ",
       "start_ms": 0,
-      "end_ms": 2892,
-      "duration_ms": 2892,
+      "end_ms": 2035,
+      "duration_ms": 2035,
       "clauses": [
         {
           "index": 0,
-          "text": "一、",
+          "text": "一、かいがから映画へ",
           "start_ms": 0,
-          "end_ms": 723,
-          "duration_ms": 723
-        },
-        {
-          "index": 1,
-          "text": "かいがから映画へ",
-          "start_ms": 973,
-          "end_ms": 2892,
-          "duration_ms": 1919
+          "end_ms": 2035,
+          "duration_ms": 2035
         }
       ]
     },
     {
       "index": 1,
-      "text": "くろさわあきらは1910年、とうきょうに生まれた。",
-      "start_ms": 3392,
-      "end_ms": 9000,
-      "duration_ms": 5608,
+      "text": "くろさわあきらはせんきゅうひゃくじゅう年、とうきょうに生まれた。",
+      "start_ms": 2535,
+      "end_ms": 8166,
+      "duration_ms": 5631,
       "clauses": [
         {
           "index": 0,
-          "text": "くろさわあきらは1910年、",
-          "start_ms": 3392,
-          "end_ms": 6808,
-          "duration_ms": 3416
+          "text": "くろさわあきらはせんきゅうひゃくじゅう年、",
+          "start_ms": 2535,
+          "end_ms": 6021,
+          "duration_ms": 3486
         },
         {
           "index": 1,
           "text": "とうきょうに生まれた。",
-          "start_ms": 7058,
-          "end_ms": 9000,
-          "duration_ms": 1942
+          "start_ms": 6271,
+          "end_ms": 8166,
+          "duration_ms": 1895
         }
       ]
     },
     {
       "index": 2,
-      "text": "八人のきょうだいがいた。",
-      "start_ms": 9500,
-      "end_ms": 11790,
-      "duration_ms": 2290,
+      "text": "八人きょうだいのすえっこだった。",
+      "start_ms": 8666,
+      "end_ms": 11421,
+      "duration_ms": 2755,
       "clauses": [
         {
           "index": 0,
-          "text": "八人のきょうだいがいた。",
-          "start_ms": 9500,
-          "end_ms": 11790,
-          "duration_ms": 2290
+          "text": "八人きょうだいのすえっこだった。",
+          "start_ms": 8666,
+          "end_ms": 11421,
+          "duration_ms": 2755
         }
       ]
     },
     {
       "index": 3,
       "text": "ちちは厳しかったが、映画に興味があり、よくきょうだいをえいがかんに連れて行った。",
-      "start_ms": 12290,
-      "end_ms": 20369,
-      "duration_ms": 8079,
+      "start_ms": 11921,
+      "end_ms": 19988,
+      "duration_ms": 8067,
       "clauses": [
         {
           "index": 0,
           "text": "ちちは厳しかったが、",
-          "start_ms": 12290,
-          "end_ms": 14476,
-          "duration_ms": 2186
+          "start_ms": 11921,
+          "end_ms": 14153,
+          "duration_ms": 2232
         },
         {
           "index": 1,
           "text": "映画に興味があり、",
-          "start_ms": 14726,
-          "end_ms": 16761,
-          "duration_ms": 2035
+          "start_ms": 14403,
+          "end_ms": 16461,
+          "duration_ms": 2058
         },
         {
           "index": 2,
           "text": "よくきょうだいをえいがかんに連れて行った。",
-          "start_ms": 17011,
-          "end_ms": 20369,
-          "duration_ms": 3358
+          "start_ms": 16711,
+          "end_ms": 19988,
+          "duration_ms": 3277
         }
       ]
     },
     {
       "index": 4,
-      "text": "黒澤は若いときから映画を見ながら育った。",
-      "start_ms": 20869,
-      "end_ms": 24785,
-      "duration_ms": 3916,
+      "text": "黒澤は子どものころから映画を見て育った。",
+      "start_ms": 20488,
+      "end_ms": 24415,
+      "duration_ms": 3927,
       "clauses": [
         {
           "index": 0,
-          "text": "黒澤は若いときから映画を見ながら育った。",
-          "start_ms": 20869,
-          "end_ms": 24785,
-          "duration_ms": 3916
+          "text": "黒澤は子どものころから映画を見て育った。",
+          "start_ms": 20488,
+          "end_ms": 24415,
+          "duration_ms": 3927
         }
       ]
     },
     {
       "index": 5,
-      "text": "小学校の先生は、黒澤のかいがを「とてもいい」と言ってくれた。",
-      "start_ms": 25285,
-      "end_ms": 31590,
-      "duration_ms": 6305,
+      "text": "小学校の先生は、黒澤のえを「とてもいい」と言ってくれた。",
+      "start_ms": 24915,
+      "end_ms": 30907,
+      "duration_ms": 5992,
       "clauses": [
         {
           "index": 0,
           "text": "小学校の先生は、",
-          "start_ms": 25285,
-          "end_ms": 27622,
-          "duration_ms": 2337
+          "start_ms": 24915,
+          "end_ms": 27275,
+          "duration_ms": 2360
         },
         {
           "index": 1,
-          "text": "黒澤のかいがを「とてもいい」と言ってくれた。",
-          "start_ms": 27872,
-          "end_ms": 31590,
-          "duration_ms": 3718
+          "text": "黒澤のえを「とてもいい」と言ってくれた。",
+          "start_ms": 27525,
+          "end_ms": 30907,
+          "duration_ms": 3382
         }
       ]
     },
     {
       "index": 6,
-      "text": "それから、黒澤はかいがを描くことにむちゅうになった。",
-      "start_ms": 32090,
-      "end_ms": 37792,
-      "duration_ms": 5702,
+      "text": "それから、黒澤はえを描くことにむちゅうになった。",
+      "start_ms": 31407,
+      "end_ms": 36760,
+      "duration_ms": 5353,
       "clauses": [
         {
           "index": 0,
           "text": "それから、",
-          "start_ms": 32090,
-          "end_ms": 33533,
-          "duration_ms": 1443
+          "start_ms": 31407,
+          "end_ms": 32815,
+          "duration_ms": 1408
         },
         {
           "index": 1,
-          "text": "黒澤はかいがを描くことにむちゅうになった。",
-          "start_ms": 33783,
-          "end_ms": 37792,
-          "duration_ms": 4009
+          "text": "黒澤はえを描くことにむちゅうになった。",
+          "start_ms": 33065,
+          "end_ms": 36760,
+          "duration_ms": 3695
         }
       ]
     },
     {
       "index": 7,
       "text": "学校ではしょうせつをたくさん読み、じんせいについても勉強した。",
-      "start_ms": 38292,
-      "end_ms": 44260,
-      "duration_ms": 5968,
+      "start_ms": 37260,
+      "end_ms": 43321,
+      "duration_ms": 6061,
       "clauses": [
         {
           "index": 0,
           "text": "学校ではしょうせつをたくさん読み、",
-          "start_ms": 38292,
-          "end_ms": 41290,
+          "start_ms": 37260,
+          "end_ms": 40258,
           "duration_ms": 2998
         },
         {
           "index": 1,
           "text": "じんせいについても勉強した。",
-          "start_ms": 41540,
-          "end_ms": 44260,
-          "duration_ms": 2720
+          "start_ms": 40508,
+          "end_ms": 43321,
+          "duration_ms": 2813
         }
       ]
     },
     {
       "index": 8,
-      "text": "はじめはかいがの仕事をしたいと思っていた。",
-      "start_ms": 44760,
-      "end_ms": 48664,
-      "duration_ms": 3904,
+      "text": "はじめはえの仕事をしたいと思っていた。",
+      "start_ms": 43821,
+      "end_ms": 47203,
+      "duration_ms": 3382,
       "clauses": [
         {
           "index": 0,
-          "text": "はじめはかいがの仕事をしたいと思っていた。",
-          "start_ms": 44760,
-          "end_ms": 48664,
-          "duration_ms": 3904
+          "text": "はじめはえの仕事をしたいと思っていた。",
+          "start_ms": 43821,
+          "end_ms": 47203,
+          "duration_ms": 3382
         }
       ]
     },
     {
       "index": 9,
-      "text": "しかし、1936年に映画のかいしゃに入り、映画を作る人のそばで作り方を習った。",
-      "start_ms": 49164,
-      "end_ms": 58764,
-      "duration_ms": 9600,
+      "text": "しかし、せんきゅうひゃくさんじゅうろく年に映画のかいしゃに入り、映画を作る人のそばで作り方を習った。",
+      "start_ms": 47703,
+      "end_ms": 57268,
+      "duration_ms": 9565,
       "clauses": [
         {
           "index": 0,
           "text": "しかし、",
-          "start_ms": 49164,
-          "end_ms": 50502,
-          "duration_ms": 1338
+          "start_ms": 47703,
+          "end_ms": 49018,
+          "duration_ms": 1315
         },
         {
           "index": 1,
-          "text": "1936年に映画のかいしゃに入り、",
-          "start_ms": 50752,
-          "end_ms": 54807,
-          "duration_ms": 4055
+          "text": "せんきゅうひゃくさんじゅうろく年に映画のかいしゃに入り、",
+          "start_ms": 49268,
+          "end_ms": 53335,
+          "duration_ms": 4067
         },
         {
           "index": 2,
           "text": "映画を作る人のそばで作り方を習った。",
-          "start_ms": 55057,
-          "end_ms": 58764,
-          "duration_ms": 3707
+          "start_ms": 53585,
+          "end_ms": 57268,
+          "duration_ms": 3683
         }
       ]
     },
     {
       "index": 10,
-      "text": "1943年、『姿三四郎』で初めて自分で映画を作った。",
-      "start_ms": 59264,
-      "end_ms": 66231,
-      "duration_ms": 6967,
+      "text": "せんきゅうひゃくよんじゅうさん年、『すがたさんしろう』で初めて自分で映画を作った。",
+      "start_ms": 57768,
+      "end_ms": 64665,
+      "duration_ms": 6897,
       "clauses": [
         {
           "index": 0,
-          "text": "1943年、",
-          "start_ms": 59264,
-          "end_ms": 61856,
-          "duration_ms": 2592
+          "text": "せんきゅうひゃくよんじゅうさん年、",
+          "start_ms": 57768,
+          "end_ms": 60302,
+          "duration_ms": 2534
         },
         {
           "index": 1,
-          "text": "『姿三四郎』で初めて自分で映画を作った。",
-          "start_ms": 62106,
-          "end_ms": 66231,
-          "duration_ms": 4125
+          "text": "『すがたさんしろう』で初めて自分で映画を作った。",
+          "start_ms": 60552,
+          "end_ms": 64665,
+          "duration_ms": 4113
         }
       ]
     }

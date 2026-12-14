@@ -2,43 +2,43 @@
   "audio_file": "a2.2-s5-rapunzel-c03.wav",
   "sample_rate": 44100,
   "pause_ms": 500,
-  "total_duration_ms": 164522,
+  "total_duration_ms": 163469,
   "sentences": [
     {
       "index": 0,
       "text": "またあったふたり",
       "start_ms": 0,
-      "end_ms": 2006,
-      "duration_ms": 2006,
+      "end_ms": 1959,
+      "duration_ms": 1959,
       "clauses": [
         {
           "index": 0,
           "text": "またあったふたり",
           "start_ms": 0,
-          "end_ms": 2006,
-          "duration_ms": 2006
+          "end_ms": 1959,
+          "duration_ms": 1959
         }
       ]
     },
     {
       "index": 1,
       "text": "それから、おうじはまいばんラプンツェルにあいました。",
-      "start_ms": 2506,
-      "end_ms": 8032,
-      "duration_ms": 5526,
+      "start_ms": 2459,
+      "end_ms": 7997,
+      "duration_ms": 5538,
       "clauses": [
         {
           "index": 0,
           "text": "それから、",
-          "start_ms": 2506,
-          "end_ms": 4070,
-          "duration_ms": 1564
+          "start_ms": 2459,
+          "end_ms": 4035,
+          "duration_ms": 1576
         },
         {
           "index": 1,
           "text": "おうじはまいばんラプンツェルにあいました。",
-          "start_ms": 4320,
-          "end_ms": 8032,
+          "start_ms": 4285,
+          "end_ms": 7997,
           "duration_ms": 3712
         }
       ]
@@ -46,107 +46,107 @@
     {
       "index": 2,
       "text": "まじょはなにもきがつきませんでした。",
-      "start_ms": 8532,
-      "end_ms": 11896,
-      "duration_ms": 3364,
+      "start_ms": 8497,
+      "end_ms": 11791,
+      "duration_ms": 3294,
       "clauses": [
         {
           "index": 0,
           "text": "まじょはなにもきがつきませんでした。",
-          "start_ms": 8532,
-          "end_ms": 11896,
-          "duration_ms": 3364
+          "start_ms": 8497,
+          "end_ms": 11791,
+          "duration_ms": 3294
         }
       ]
     },
     {
       "index": 3,
       "text": "あるひ、ラプンツェルはまじょにいいました。",
-      "start_ms": 12396,
-      "end_ms": 17249,
-      "duration_ms": 4853,
+      "start_ms": 12291,
+      "end_ms": 17109,
+      "duration_ms": 4818,
       "clauses": [
         {
           "index": 0,
           "text": "あるひ、",
-          "start_ms": 12396,
-          "end_ms": 13751,
+          "start_ms": 12291,
+          "end_ms": 13646,
           "duration_ms": 1355
         },
         {
           "index": 1,
           "text": "ラプンツェルはまじょにいいました。",
-          "start_ms": 14001,
-          "end_ms": 17249,
-          "duration_ms": 3248
+          "start_ms": 13896,
+          "end_ms": 17109,
+          "duration_ms": 3213
         }
       ]
     },
     {
       "index": 4,
       "text": "「おばさん、あなたはおもいです。",
-      "start_ms": 17749,
-      "end_ms": 21487,
-      "duration_ms": 3738,
+      "start_ms": 17609,
+      "end_ms": 21301,
+      "duration_ms": 3692,
       "clauses": [
         {
           "index": 0,
           "text": "「おばさん、",
-          "start_ms": 17749,
-          "end_ms": 19011,
-          "duration_ms": 1262
+          "start_ms": 17609,
+          "end_ms": 18825,
+          "duration_ms": 1216
         },
         {
           "index": 1,
           "text": "あなたはおもいです。",
-          "start_ms": 19261,
-          "end_ms": 21487,
+          "start_ms": 19075,
+          "end_ms": 21301,
           "duration_ms": 2226
         }
       ]
     },
     {
       "index": 5,
-      "text": "だから、うえにのぼるとき、かみがすごくおもかったです」。",
-      "start_ms": 21987,
-      "end_ms": 28469,
-      "duration_ms": 6482,
+      "text": "だから、うえにのぼるとき、わたしのかみがすごくおもいです」。",
+      "start_ms": 21801,
+      "end_ms": 28597,
+      "duration_ms": 6796,
       "clauses": [
         {
           "index": 0,
           "text": "だから、",
-          "start_ms": 21987,
-          "end_ms": 23168,
-          "duration_ms": 1181
+          "start_ms": 21801,
+          "end_ms": 22971,
+          "duration_ms": 1170
         },
         {
           "index": 1,
           "text": "うえにのぼるとき、",
-          "start_ms": 23418,
-          "end_ms": 25470,
-          "duration_ms": 2052
+          "start_ms": 23221,
+          "end_ms": 25308,
+          "duration_ms": 2087
         },
         {
           "index": 2,
-          "text": "かみがすごくおもかったです」。",
-          "start_ms": 25720,
-          "end_ms": 28469,
-          "duration_ms": 2749
+          "text": "わたしのかみがすごくおもいです」。",
+          "start_ms": 25558,
+          "end_ms": 28597,
+          "duration_ms": 3039
         }
       ]
     },
     {
       "index": 6,
       "text": "まじょは「あなたはおうじとはなしたのでしょう。",
-      "start_ms": 28969,
-      "end_ms": 32925,
+      "start_ms": 29097,
+      "end_ms": 33053,
       "duration_ms": 3956,
       "clauses": [
         {
           "index": 0,
           "text": "まじょは「あなたはおうじとはなしたのでしょう。",
-          "start_ms": 28969,
-          "end_ms": 32925,
+          "start_ms": 29097,
+          "end_ms": 33053,
           "duration_ms": 3956
         }
       ]
@@ -154,155 +154,155 @@
     {
       "index": 7,
       "text": "わるいこですね」とおこりました。",
-      "start_ms": 33425,
-      "end_ms": 36290,
-      "duration_ms": 2865,
+      "start_ms": 33553,
+      "end_ms": 36441,
+      "duration_ms": 2888,
       "clauses": [
         {
           "index": 0,
           "text": "わるいこですね」とおこりました。",
-          "start_ms": 33425,
-          "end_ms": 36290,
-          "duration_ms": 2865
+          "start_ms": 33553,
+          "end_ms": 36441,
+          "duration_ms": 2888
         }
       ]
     },
     {
       "index": 8,
       "text": "まじょはラプンツェルのながいかみをきりました。",
-      "start_ms": 36790,
-      "end_ms": 40618,
-      "duration_ms": 3828,
+      "start_ms": 36941,
+      "end_ms": 40793,
+      "duration_ms": 3852,
       "clauses": [
         {
           "index": 0,
           "text": "まじょはラプンツェルのながいかみをきりました。",
-          "start_ms": 36790,
-          "end_ms": 40618,
-          "duration_ms": 3828
+          "start_ms": 36941,
+          "end_ms": 40793,
+          "duration_ms": 3852
         }
       ]
     },
     {
       "index": 9,
       "text": "そして、ラプンツェルをとおいやまにつれていきました。",
-      "start_ms": 41118,
-      "end_ms": 46354,
-      "duration_ms": 5236,
+      "start_ms": 41293,
+      "end_ms": 46495,
+      "duration_ms": 5202,
       "clauses": [
         {
           "index": 0,
           "text": "そして、",
-          "start_ms": 41118,
-          "end_ms": 42485,
-          "duration_ms": 1367
+          "start_ms": 41293,
+          "end_ms": 42602,
+          "duration_ms": 1309
         },
         {
           "index": 1,
           "text": "ラプンツェルをとおいやまにつれていきました。",
-          "start_ms": 42735,
-          "end_ms": 46354,
-          "duration_ms": 3619
+          "start_ms": 42852,
+          "end_ms": 46495,
+          "duration_ms": 3643
         }
       ]
     },
     {
       "index": 10,
       "text": "ラプンツェルはそこでひとりでせいかつしました。",
-      "start_ms": 46854,
-      "end_ms": 50856,
-      "duration_ms": 4002,
+      "start_ms": 46995,
+      "end_ms": 51090,
+      "duration_ms": 4095,
       "clauses": [
         {
           "index": 0,
           "text": "ラプンツェルはそこでひとりでせいかつしました。",
-          "start_ms": 46854,
-          "end_ms": 50856,
-          "duration_ms": 4002
+          "start_ms": 46995,
+          "end_ms": 51090,
+          "duration_ms": 4095
         }
       ]
     },
     {
       "index": 11,
       "text": "すごくかなしかったです。",
-      "start_ms": 51356,
-      "end_ms": 53872,
+      "start_ms": 51590,
+      "end_ms": 54106,
       "duration_ms": 2516,
       "clauses": [
         {
           "index": 0,
           "text": "すごくかなしかったです。",
-          "start_ms": 51356,
-          "end_ms": 53872,
+          "start_ms": 51590,
+          "end_ms": 54106,
           "duration_ms": 2516
         }
       ]
     },
     {
       "index": 12,
-      "text": "そのひ、まじょはきったかみをまどのそばにおくきました。",
-      "start_ms": 54372,
-      "end_ms": 60142,
-      "duration_ms": 5770,
+      "text": "そのひ、まじょはきったかみをまどのそばにおきました。",
+      "start_ms": 54606,
+      "end_ms": 60190,
+      "duration_ms": 5584,
       "clauses": [
         {
           "index": 0,
           "text": "そのひ、",
-          "start_ms": 54372,
-          "end_ms": 55797,
-          "duration_ms": 1425
+          "start_ms": 54606,
+          "end_ms": 56019,
+          "duration_ms": 1413
         },
         {
           "index": 1,
-          "text": "まじょはきったかみをまどのそばにおくきました。",
-          "start_ms": 56047,
-          "end_ms": 60142,
-          "duration_ms": 4095
+          "text": "まじょはきったかみをまどのそばにおきました。",
+          "start_ms": 56269,
+          "end_ms": 60190,
+          "duration_ms": 3921
         }
       ]
     },
     {
       "index": 13,
       "text": "よる、おうじがきました。",
-      "start_ms": 60642,
-      "end_ms": 63916,
-      "duration_ms": 3274,
+      "start_ms": 60690,
+      "end_ms": 63953,
+      "duration_ms": 3263,
       "clauses": [
         {
           "index": 0,
           "text": "よる、",
-          "start_ms": 60642,
-          "end_ms": 61591,
-          "duration_ms": 949
+          "start_ms": 60690,
+          "end_ms": 61616,
+          "duration_ms": 926
         },
         {
           "index": 1,
           "text": "おうじがきました。",
-          "start_ms": 61841,
-          "end_ms": 63916,
-          "duration_ms": 2075
+          "start_ms": 61866,
+          "end_ms": 63953,
+          "duration_ms": 2087
         }
       ]
     },
     {
       "index": 14,
       "text": "「ラプンツェル、かみをおろしてください」といいました。",
-      "start_ms": 64416,
-      "end_ms": 69595,
+      "start_ms": 64453,
+      "end_ms": 69632,
       "duration_ms": 5179,
       "clauses": [
         {
           "index": 0,
           "text": "「ラプンツェル、",
-          "start_ms": 64416,
-          "end_ms": 66155,
+          "start_ms": 64453,
+          "end_ms": 66192,
           "duration_ms": 1739
         },
         {
           "index": 1,
           "text": "かみをおろしてください」といいました。",
-          "start_ms": 66405,
-          "end_ms": 69595,
+          "start_ms": 66442,
+          "end_ms": 69632,
           "duration_ms": 3190
         }
       ]
@@ -310,286 +310,286 @@
     {
       "index": 15,
       "text": "かみをおろしたので、おうじはうえにのぼりました。",
-      "start_ms": 70095,
-      "end_ms": 75551,
-      "duration_ms": 5456,
+      "start_ms": 70132,
+      "end_ms": 75554,
+      "duration_ms": 5422,
       "clauses": [
         {
           "index": 0,
           "text": "かみをおろしたので、",
-          "start_ms": 70095,
-          "end_ms": 72251,
-          "duration_ms": 2156
+          "start_ms": 70132,
+          "end_ms": 72242,
+          "duration_ms": 2110
         },
         {
           "index": 1,
           "text": "おうじはうえにのぼりました。",
-          "start_ms": 72501,
-          "end_ms": 75551,
-          "duration_ms": 3050
+          "start_ms": 72492,
+          "end_ms": 75554,
+          "duration_ms": 3062
         }
       ]
     },
     {
       "index": 16,
       "text": "でも、そこにはまじょがいました。",
-      "start_ms": 76051,
-      "end_ms": 80161,
-      "duration_ms": 4110,
+      "start_ms": 76054,
+      "end_ms": 80118,
+      "duration_ms": 4064,
       "clauses": [
         {
           "index": 0,
           "text": "でも、",
-          "start_ms": 76051,
-          "end_ms": 77035,
+          "start_ms": 76054,
+          "end_ms": 77038,
           "duration_ms": 984
         },
         {
           "index": 1,
           "text": "そこにはまじょがいました。",
-          "start_ms": 77285,
-          "end_ms": 80161,
-          "duration_ms": 2876
+          "start_ms": 77288,
+          "end_ms": 80118,
+          "duration_ms": 2830
         }
       ]
     },
     {
       "index": 17,
       "text": "「もうラプンツェルはここにいません。",
-      "start_ms": 80661,
-      "end_ms": 83711,
-      "duration_ms": 3050,
+      "start_ms": 80618,
+      "end_ms": 83634,
+      "duration_ms": 3016,
       "clauses": [
         {
           "index": 0,
           "text": "「もうラプンツェルはここにいません。",
-          "start_ms": 80661,
-          "end_ms": 83711,
-          "duration_ms": 3050
+          "start_ms": 80618,
+          "end_ms": 83634,
+          "duration_ms": 3016
         }
       ]
     },
     {
       "index": 18,
-      "text": "あなたはもうラプンツェルにあいません」といいました。",
-      "start_ms": 84211,
-      "end_ms": 88248,
-      "duration_ms": 4037,
+      "text": "あなたはもうラプンツェルにあえません」といいました。",
+      "start_ms": 84134,
+      "end_ms": 88229,
+      "duration_ms": 4095,
       "clauses": [
         {
           "index": 0,
-          "text": "あなたはもうラプンツェルにあいません」といいました。",
-          "start_ms": 84211,
-          "end_ms": 88248,
-          "duration_ms": 4037
+          "text": "あなたはもうラプンツェルにあえません」といいました。",
+          "start_ms": 84134,
+          "end_ms": 88229,
+          "duration_ms": 4095
         }
       ]
     },
     {
       "index": 19,
       "text": "おうじはすごくかなしくて、とうのうえからおちました。",
-      "start_ms": 88748,
-      "end_ms": 94425,
-      "duration_ms": 5677,
+      "start_ms": 88729,
+      "end_ms": 94372,
+      "duration_ms": 5643,
       "clauses": [
         {
           "index": 0,
           "text": "おうじはすごくかなしくて、",
-          "start_ms": 88748,
-          "end_ms": 91601,
-          "duration_ms": 2853
+          "start_ms": 88729,
+          "end_ms": 91536,
+          "duration_ms": 2807
         },
         {
           "index": 1,
           "text": "とうのうえからおちました。",
-          "start_ms": 91851,
-          "end_ms": 94425,
-          "duration_ms": 2574
+          "start_ms": 91786,
+          "end_ms": 94372,
+          "duration_ms": 2586
         }
       ]
     },
     {
       "index": 20,
       "text": "おうじはたすかりました。",
-      "start_ms": 94925,
-      "end_ms": 97534,
-      "duration_ms": 2609,
+      "start_ms": 94872,
+      "end_ms": 97388,
+      "duration_ms": 2516,
       "clauses": [
         {
           "index": 0,
           "text": "おうじはたすかりました。",
-          "start_ms": 94925,
-          "end_ms": 97534,
-          "duration_ms": 2609
+          "start_ms": 94872,
+          "end_ms": 97388,
+          "duration_ms": 2516
         }
       ]
     },
     {
       "index": 21,
-      "text": "でも、おうじのめは、もうなにもみることができなくなりました。",
-      "start_ms": 98034,
-      "end_ms": 104852,
-      "duration_ms": 6818,
+      "text": "でも、おうじのめは、もうなにもみえなくなりました。",
+      "start_ms": 97888,
+      "end_ms": 104045,
+      "duration_ms": 6157,
       "clauses": [
         {
           "index": 0,
           "text": "でも、",
-          "start_ms": 98034,
-          "end_ms": 99029,
-          "duration_ms": 995
+          "start_ms": 97888,
+          "end_ms": 98872,
+          "duration_ms": 984
         },
         {
           "index": 1,
           "text": "おうじのめは、",
-          "start_ms": 99279,
-          "end_ms": 101064,
-          "duration_ms": 1785
+          "start_ms": 99122,
+          "end_ms": 100895,
+          "duration_ms": 1773
         },
         {
           "index": 2,
-          "text": "もうなにもみることができなくなりました。",
-          "start_ms": 101314,
-          "end_ms": 104852,
-          "duration_ms": 3538
+          "text": "もうなにもみえなくなりました。",
+          "start_ms": 101145,
+          "end_ms": 104045,
+          "duration_ms": 2900
         }
       ]
     },
     {
       "index": 22,
       "text": "おうじはまいにち、やまのなかをあるきました。",
-      "start_ms": 105352,
-      "end_ms": 110670,
-      "duration_ms": 5318,
+      "start_ms": 104545,
+      "end_ms": 109665,
+      "duration_ms": 5120,
       "clauses": [
         {
           "index": 0,
           "text": "おうじはまいにち、",
-          "start_ms": 105352,
-          "end_ms": 107532,
-          "duration_ms": 2180
+          "start_ms": 104545,
+          "end_ms": 106620,
+          "duration_ms": 2075
         },
         {
           "index": 1,
           "text": "やまのなかをあるきました。",
-          "start_ms": 107782,
-          "end_ms": 110670,
-          "duration_ms": 2888
+          "start_ms": 106870,
+          "end_ms": 109665,
+          "duration_ms": 2795
         }
       ]
     },
     {
       "index": 23,
       "text": "ラプンツェルのことを、いつもおもいでしていました。",
-      "start_ms": 111170,
-      "end_ms": 116267,
-      "duration_ms": 5097,
+      "start_ms": 110165,
+      "end_ms": 115296,
+      "duration_ms": 5131,
       "clauses": [
         {
           "index": 0,
           "text": "ラプンツェルのことを、",
-          "start_ms": 111170,
-          "end_ms": 113443,
-          "duration_ms": 2273
+          "start_ms": 110165,
+          "end_ms": 112414,
+          "duration_ms": 2249
         },
         {
           "index": 1,
           "text": "いつもおもいでしていました。",
-          "start_ms": 113693,
-          "end_ms": 116267,
-          "duration_ms": 2574
+          "start_ms": 112664,
+          "end_ms": 115296,
+          "duration_ms": 2632
         }
       ]
     },
     {
       "index": 24,
       "text": "ながいじかんがたちました。",
-      "start_ms": 116767,
-      "end_ms": 119411,
-      "duration_ms": 2644,
+      "start_ms": 115796,
+      "end_ms": 118405,
+      "duration_ms": 2609,
       "clauses": [
         {
           "index": 0,
           "text": "ながいじかんがたちました。",
-          "start_ms": 116767,
-          "end_ms": 119411,
-          "duration_ms": 2644
+          "start_ms": 115796,
+          "end_ms": 118405,
+          "duration_ms": 2609
         }
       ]
     },
     {
       "index": 25,
       "text": "あるひ、おうじはとおいやまでうたがきこえました。",
-      "start_ms": 119911,
-      "end_ms": 125136,
-      "duration_ms": 5225,
+      "start_ms": 118905,
+      "end_ms": 124235,
+      "duration_ms": 5330,
       "clauses": [
         {
           "index": 0,
           "text": "あるひ、",
-          "start_ms": 119911,
-          "end_ms": 121139,
-          "duration_ms": 1228
+          "start_ms": 118905,
+          "end_ms": 120284,
+          "duration_ms": 1379
         },
         {
           "index": 1,
           "text": "おうじはとおいやまでうたがきこえました。",
-          "start_ms": 121389,
-          "end_ms": 125136,
-          "duration_ms": 3747
+          "start_ms": 120534,
+          "end_ms": 124235,
+          "duration_ms": 3701
         }
       ]
     },
     {
       "index": 26,
       "text": "それはラプンツェルのうたでした。",
-      "start_ms": 125636,
-      "end_ms": 128721,
-      "duration_ms": 3085,
+      "start_ms": 124735,
+      "end_ms": 127960,
+      "duration_ms": 3225,
       "clauses": [
         {
           "index": 0,
           "text": "それはラプンツェルのうたでした。",
-          "start_ms": 125636,
-          "end_ms": 128721,
-          "duration_ms": 3085
+          "start_ms": 124735,
+          "end_ms": 127960,
+          "duration_ms": 3225
         }
       ]
     },
     {
       "index": 27,
       "text": "おうじはうたのばしょにいきました。",
-      "start_ms": 129221,
-      "end_ms": 132562,
-      "duration_ms": 3341,
+      "start_ms": 128460,
+      "end_ms": 131836,
+      "duration_ms": 3376,
       "clauses": [
         {
           "index": 0,
           "text": "おうじはうたのばしょにいきました。",
-          "start_ms": 129221,
-          "end_ms": 132562,
-          "duration_ms": 3341
+          "start_ms": 128460,
+          "end_ms": 131836,
+          "duration_ms": 3376
         }
       ]
     },
     {
       "index": 28,
       "text": "ラプンツェルには、おとこのことおんなのこのあかちゃんがいました。",
-      "start_ms": 133062,
-      "end_ms": 139367,
-      "duration_ms": 6305,
+      "start_ms": 132336,
+      "end_ms": 138548,
+      "duration_ms": 6212,
       "clauses": [
         {
           "index": 0,
           "text": "ラプンツェルには、",
-          "start_ms": 133062,
-          "end_ms": 135126,
-          "duration_ms": 2064
+          "start_ms": 132336,
+          "end_ms": 134307,
+          "duration_ms": 1971
         },
         {
           "index": 1,
           "text": "おとこのことおんなのこのあかちゃんがいました。",
-          "start_ms": 135376,
-          "end_ms": 139367,
+          "start_ms": 134557,
+          "end_ms": 138548,
           "duration_ms": 3991
         }
       ]
@@ -597,94 +597,94 @@
     {
       "index": 29,
       "text": "ラプンツェルはおうじのなまえをいいました。",
-      "start_ms": 139867,
-      "end_ms": 143742,
-      "duration_ms": 3875,
+      "start_ms": 139048,
+      "end_ms": 142992,
+      "duration_ms": 3944,
       "clauses": [
         {
           "index": 0,
           "text": "ラプンツェルはおうじのなまえをいいました。",
-          "start_ms": 139867,
-          "end_ms": 143742,
-          "duration_ms": 3875
+          "start_ms": 139048,
+          "end_ms": 142992,
+          "duration_ms": 3944
         }
       ]
     },
     {
       "index": 30,
       "text": "ラプンツェルがおうじのかおにさわったとき、おうじのめはなおりました。",
-      "start_ms": 144242,
-      "end_ms": 150999,
-      "duration_ms": 6757,
+      "start_ms": 143492,
+      "end_ms": 150098,
+      "duration_ms": 6606,
       "clauses": [
         {
           "index": 0,
           "text": "ラプンツェルがおうじのかおにさわったとき、",
-          "start_ms": 144242,
-          "end_ms": 148186,
-          "duration_ms": 3944
+          "start_ms": 143492,
+          "end_ms": 147332,
+          "duration_ms": 3840
         },
         {
           "index": 1,
           "text": "おうじのめはなおりました。",
-          "start_ms": 148436,
-          "end_ms": 150999,
-          "duration_ms": 2563
+          "start_ms": 147582,
+          "end_ms": 150098,
+          "duration_ms": 2516
         }
       ]
     },
     {
       "index": 31,
       "text": "ふたりはすごくうれしかったです。",
-      "start_ms": 151499,
-      "end_ms": 154631,
-      "duration_ms": 3132,
+      "start_ms": 150598,
+      "end_ms": 153695,
+      "duration_ms": 3097,
       "clauses": [
         {
           "index": 0,
           "text": "ふたりはすごくうれしかったです。",
-          "start_ms": 151499,
-          "end_ms": 154631,
-          "duration_ms": 3132
+          "start_ms": 150598,
+          "end_ms": 153695,
+          "duration_ms": 3097
         }
       ]
     },
     {
       "index": 32,
       "text": "ふたりはおうじのくににかえりました。",
-      "start_ms": 155131,
-      "end_ms": 158774,
-      "duration_ms": 3643,
+      "start_ms": 154195,
+      "end_ms": 157779,
+      "duration_ms": 3584,
       "clauses": [
         {
           "index": 0,
           "text": "ふたりはおうじのくににかえりました。",
-          "start_ms": 155131,
-          "end_ms": 158774,
-          "duration_ms": 3643
+          "start_ms": 154195,
+          "end_ms": 157779,
+          "duration_ms": 3584
         }
       ]
     },
     {
       "index": 33,
       "text": "ふたりはなかよく、すごくたのしくすみました。",
-      "start_ms": 159274,
-      "end_ms": 164522,
-      "duration_ms": 5248,
+      "start_ms": 158279,
+      "end_ms": 163469,
+      "duration_ms": 5190,
       "clauses": [
         {
           "index": 0,
           "text": "ふたりはなかよく、",
-          "start_ms": 159274,
-          "end_ms": 161442,
+          "start_ms": 158279,
+          "end_ms": 160447,
           "duration_ms": 2168
         },
         {
           "index": 1,
           "text": "すごくたのしくすみました。",
-          "start_ms": 161692,
-          "end_ms": 164522,
-          "duration_ms": 2830
+          "start_ms": 160697,
+          "end_ms": 163469,
+          "duration_ms": 2772
         }
       ]
     }

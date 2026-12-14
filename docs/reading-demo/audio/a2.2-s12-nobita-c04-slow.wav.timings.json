@@ -2,188 +2,188 @@
   "audio_file": "a2.2-s12-nobita-c04-slow.wav",
   "sample_rate": 44100,
   "pause_ms": 500,
-  "total_duration_ms": 94552,
+  "total_duration_ms": 95398,
   "sentences": [
     {
       "index": 0,
       "text": "のびたのしょうらい",
       "start_ms": 0,
-      "end_ms": 2128,
-      "duration_ms": 2128,
+      "end_ms": 2197,
+      "duration_ms": 2197,
       "clauses": [
         {
           "index": 0,
           "text": "のびたのしょうらい",
           "start_ms": 0,
-          "end_ms": 2128,
-          "duration_ms": 2128
+          "end_ms": 2197,
+          "duration_ms": 2197
         }
       ]
     },
     {
       "index": 1,
       "text": "ドラえもんがくるまえのみらいでは、のびたはだいがくのしけんのせいせきが悪くて、だいがくにはいることができませんでした。",
-      "start_ms": 2628,
-      "end_ms": 15281,
-      "duration_ms": 12653,
+      "start_ms": 2697,
+      "end_ms": 15466,
+      "duration_ms": 12769,
       "clauses": [
         {
           "index": 0,
           "text": "ドラえもんがくるまえのみらいでは、",
-          "start_ms": 2628,
-          "end_ms": 5847,
-          "duration_ms": 3219
+          "start_ms": 2697,
+          "end_ms": 6032,
+          "duration_ms": 3335
         },
         {
           "index": 1,
           "text": "のびたはだいがくのしけんのせいせきが悪くて、",
-          "start_ms": 6097,
-          "end_ms": 10895,
-          "duration_ms": 4798
+          "start_ms": 6282,
+          "end_ms": 11045,
+          "duration_ms": 4763
         },
         {
           "index": 2,
           "text": "だいがくにはいることができませんでした。",
-          "start_ms": 11145,
-          "end_ms": 15281,
-          "duration_ms": 4136
+          "start_ms": 11295,
+          "end_ms": 15466,
+          "duration_ms": 4171
         }
       ]
     },
     {
       "index": 2,
-      "text": "そして、かいしゃを作りましたが、いちねんでだめになりました。",
-      "start_ms": 15781,
-      "end_ms": 23523,
-      "duration_ms": 7742,
+      "text": "そして、かいしゃをつくりましたが、いちねんでだめになりました。",
+      "start_ms": 15966,
+      "end_ms": 23662,
+      "duration_ms": 7696,
       "clauses": [
         {
           "index": 0,
           "text": "そして、",
-          "start_ms": 15781,
-          "end_ms": 17305,
-          "duration_ms": 1524
+          "start_ms": 15966,
+          "end_ms": 17467,
+          "duration_ms": 1501
         },
         {
           "index": 1,
-          "text": "かいしゃを作りましたが、",
-          "start_ms": 17555,
-          "end_ms": 20205,
-          "duration_ms": 2650
+          "text": "かいしゃをつくりましたが、",
+          "start_ms": 17717,
+          "end_ms": 20344,
+          "duration_ms": 2627
         },
         {
           "index": 2,
           "text": "いちねんでだめになりました。",
-          "start_ms": 20455,
-          "end_ms": 23523,
+          "start_ms": 20594,
+          "end_ms": 23662,
           "duration_ms": 3068
         }
       ]
     },
     {
       "index": 3,
-      "text": "じゃいこと結婚しましたが、せいかつは楽ではありませんでした。",
-      "start_ms": 24023,
-      "end_ms": 30804,
-      "duration_ms": 6781,
+      "text": "じゃいことけっこんしましたが、せいかつは楽ではありませんでした。",
+      "start_ms": 24162,
+      "end_ms": 31036,
+      "duration_ms": 6874,
       "clauses": [
         {
           "index": 0,
-          "text": "じゃいこと結婚しましたが、",
-          "start_ms": 24023,
-          "end_ms": 27010,
-          "duration_ms": 2987
+          "text": "じゃいことけっこんしましたが、",
+          "start_ms": 24162,
+          "end_ms": 27207,
+          "duration_ms": 3045
         },
         {
           "index": 1,
           "text": "せいかつは楽ではありませんでした。",
-          "start_ms": 27260,
-          "end_ms": 30804,
-          "duration_ms": 3544
+          "start_ms": 27457,
+          "end_ms": 31036,
+          "duration_ms": 3579
         }
       ]
     },
     {
       "index": 4,
-      "text": "でも、ドラえもんが来た後で、のびたはあたらしいせいかつを始めました。",
-      "start_ms": 31304,
-      "end_ms": 39917,
-      "duration_ms": 8613,
+      "text": "でも、ドラえもんが来た後で、のびたはあたらしいせいかつをはじめました。",
+      "start_ms": 31536,
+      "end_ms": 40254,
+      "duration_ms": 8718,
       "clauses": [
         {
           "index": 0,
           "text": "でも、",
-          "start_ms": 31304,
-          "end_ms": 32387,
+          "start_ms": 31536,
+          "end_ms": 32619,
           "duration_ms": 1083
         },
         {
           "index": 1,
           "text": "ドラえもんが来た後で、",
-          "start_ms": 32637,
-          "end_ms": 35136,
-          "duration_ms": 2499
+          "start_ms": 32869,
+          "end_ms": 35357,
+          "duration_ms": 2488
         },
         {
           "index": 2,
-          "text": "のびたはあたらしいせいかつを始めました。",
-          "start_ms": 35386,
-          "end_ms": 39917,
-          "duration_ms": 4531
+          "text": "のびたはあたらしいせいかつをはじめました。",
+          "start_ms": 35607,
+          "end_ms": 40254,
+          "duration_ms": 4647
         }
       ]
     },
     {
       "index": 5,
       "text": "ドラえもんは「まいにち、じぶんでべんきょうしたほうがいいですよ。",
-      "start_ms": 40417,
-      "end_ms": 46780,
-      "duration_ms": 6363,
+      "start_ms": 40754,
+      "end_ms": 47257,
+      "duration_ms": 6503,
       "clauses": [
         {
           "index": 0,
           "text": "ドラえもんは「まいにち、",
-          "start_ms": 40417,
-          "end_ms": 43009,
-          "duration_ms": 2592
+          "start_ms": 40754,
+          "end_ms": 43393,
+          "duration_ms": 2639
         },
         {
           "index": 1,
           "text": "じぶんでべんきょうしたほうがいいですよ。",
-          "start_ms": 43259,
-          "end_ms": 46780,
-          "duration_ms": 3521
+          "start_ms": 43643,
+          "end_ms": 47257,
+          "duration_ms": 3614
         }
       ]
     },
     {
       "index": 6,
       "text": "きょうから始めたらどうですか」と言いました。",
-      "start_ms": 47280,
-      "end_ms": 51277,
-      "duration_ms": 3997,
+      "start_ms": 47757,
+      "end_ms": 51742,
+      "duration_ms": 3985,
       "clauses": [
         {
           "index": 0,
           "text": "きょうから始めたらどうですか」と言いました。",
-          "start_ms": 47280,
-          "end_ms": 51277,
-          "duration_ms": 3997
+          "start_ms": 47757,
+          "end_ms": 51742,
+          "duration_ms": 3985
         }
       ]
     },
     {
       "index": 7,
       "text": "のびたはまいにちべんきょうしました。",
-      "start_ms": 51777,
-      "end_ms": 55728,
+      "start_ms": 52242,
+      "end_ms": 56193,
       "duration_ms": 3951,
       "clauses": [
         {
           "index": 0,
           "text": "のびたはまいにちべんきょうしました。",
-          "start_ms": 51777,
-          "end_ms": 55728,
+          "start_ms": 52242,
+          "end_ms": 56193,
           "duration_ms": 3951
         }
       ]
@@ -191,138 +191,138 @@
     {
       "index": 8,
       "text": "そして、だいがくにはいることができました。",
-      "start_ms": 56228,
-      "end_ms": 61396,
-      "duration_ms": 5168,
+      "start_ms": 56693,
+      "end_ms": 61919,
+      "duration_ms": 5226,
       "clauses": [
         {
           "index": 0,
           "text": "そして、",
-          "start_ms": 56228,
-          "end_ms": 57671,
-          "duration_ms": 1443
+          "start_ms": 56693,
+          "end_ms": 58194,
+          "duration_ms": 1501
         },
         {
           "index": 1,
           "text": "だいがくにはいることができました。",
-          "start_ms": 57921,
-          "end_ms": 61396,
+          "start_ms": 58444,
+          "end_ms": 61919,
           "duration_ms": 3475
         }
       ]
     },
     {
       "index": 9,
-      "text": "わからない時は、せんせいに「教えていただけませんか」と聞きました。",
-      "start_ms": 61896,
-      "end_ms": 69247,
-      "duration_ms": 7351,
+      "text": "わからない時は、せんせいに「おしえていただけませんか」とききました。",
+      "start_ms": 62419,
+      "end_ms": 69769,
+      "duration_ms": 7350,
       "clauses": [
         {
           "index": 0,
           "text": "わからない時は、",
-          "start_ms": 61896,
-          "end_ms": 64152,
-          "duration_ms": 2256
+          "start_ms": 62419,
+          "end_ms": 64640,
+          "duration_ms": 2221
         },
         {
           "index": 1,
-          "text": "せんせいに「教えていただけませんか」と聞きました。",
-          "start_ms": 64402,
-          "end_ms": 69247,
-          "duration_ms": 4845
+          "text": "せんせいに「おしえていただけませんか」とききました。",
+          "start_ms": 64890,
+          "end_ms": 69769,
+          "duration_ms": 4879
         }
       ]
     },
     {
       "index": 10,
-      "text": "ドラえもんは、いつもしんせつに手伝ってくれました。",
-      "start_ms": 69747,
-      "end_ms": 75588,
-      "duration_ms": 5841,
+      "text": "ドラえもんは、いつもしんせつにてつだってくれました。",
+      "start_ms": 70269,
+      "end_ms": 76237,
+      "duration_ms": 5968,
       "clauses": [
         {
           "index": 0,
           "text": "ドラえもんは、",
-          "start_ms": 69747,
-          "end_ms": 71527,
-          "duration_ms": 1780
+          "start_ms": 70269,
+          "end_ms": 72153,
+          "duration_ms": 1884
         },
         {
           "index": 1,
-          "text": "いつもしんせつに手伝ってくれました。",
-          "start_ms": 71777,
-          "end_ms": 75588,
-          "duration_ms": 3811
+          "text": "いつもしんせつにてつだってくれました。",
+          "start_ms": 72403,
+          "end_ms": 76237,
+          "duration_ms": 3834
         }
       ]
     },
     {
       "index": 11,
       "text": "そして、のびたのしょうらいはよくなりました。",
-      "start_ms": 76088,
-      "end_ms": 81720,
-      "duration_ms": 5632,
+      "start_ms": 76737,
+      "end_ms": 82461,
+      "duration_ms": 5724,
       "clauses": [
         {
           "index": 0,
           "text": "そして、",
-          "start_ms": 76088,
-          "end_ms": 77531,
-          "duration_ms": 1443
+          "start_ms": 76737,
+          "end_ms": 78249,
+          "duration_ms": 1512
         },
         {
           "index": 1,
           "text": "のびたのしょうらいはよくなりました。",
-          "start_ms": 77781,
-          "end_ms": 81720,
-          "duration_ms": 3939
+          "start_ms": 78499,
+          "end_ms": 82461,
+          "duration_ms": 3962
         }
       ]
     },
     {
       "index": 12,
-      "text": "しずかと結婚して、ノビスケというおとこのこが生まれました。",
-      "start_ms": 82220,
-      "end_ms": 88908,
-      "duration_ms": 6688,
+      "text": "しずかとけっこんして、ノビスケというおとこのこがうまれました。",
+      "start_ms": 82961,
+      "end_ms": 89777,
+      "duration_ms": 6816,
       "clauses": [
         {
           "index": 0,
-          "text": "しずかと結婚して、",
-          "start_ms": 82220,
-          "end_ms": 84754,
-          "duration_ms": 2534
+          "text": "しずかとけっこんして、",
+          "start_ms": 82961,
+          "end_ms": 85611,
+          "duration_ms": 2650
         },
         {
           "index": 1,
-          "text": "ノビスケというおとこのこが生まれました。",
-          "start_ms": 85004,
-          "end_ms": 88908,
-          "duration_ms": 3904
+          "text": "ノビスケというおとこのこがうまれました。",
+          "start_ms": 85861,
+          "end_ms": 89777,
+          "duration_ms": 3916
         }
       ]
     },
     {
       "index": 13,
       "text": "のびたのせいかつは、楽しくなりました。",
-      "start_ms": 89408,
-      "end_ms": 94552,
-      "duration_ms": 5144,
+      "start_ms": 90277,
+      "end_ms": 95398,
+      "duration_ms": 5121,
       "clauses": [
         {
           "index": 0,
           "text": "のびたのせいかつは、",
-          "start_ms": 89408,
-          "end_ms": 91954,
-          "duration_ms": 2546
+          "start_ms": 90277,
+          "end_ms": 92846,
+          "duration_ms": 2569
         },
         {
           "index": 1,
           "text": "楽しくなりました。",
-          "start_ms": 92204,
-          "end_ms": 94552,
-          "duration_ms": 2348
+          "start_ms": 93096,
+          "end_ms": 95398,
+          "duration_ms": 2302
         }
       ]
     }
