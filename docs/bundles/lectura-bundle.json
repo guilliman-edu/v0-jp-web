@@ -5916,10 +5916,77 @@
         "鍋",
         "娘",
         "くま",
+        "返さなければ",
+        "返します",
+        "返しました",
+        "返して",
+        "借りても",
+        "借りていた",
+        "借りて",
+        "借りに",
+        "洗っていません",
+        "洗っていない",
+        "洗って",
+        "洗いました",
+        "洗った",
         "とても",
+        "来ました",
+        "来た",
+        "来て",
+        "知りました",
+        "笑いました",
+        "笑って",
+        "悲しくなりました",
         "みんな",
         "1本",
-        "おもしろい"
+        "おもしろい",
+        "嘘をつきました",
+        "困りました",
+        "行きました",
+        "行きます",
+        "待って",
+        "見に",
+        "見ました",
+        "見て",
+        "見た",
+        "見せて",
+        "見せました",
+        "入れて",
+        "飲んでいました",
+        "言って",
+        "言いました",
+        "言っていました",
+        "会って",
+        "会いました",
+        "忘れません",
+        "帰った",
+        "帰りました",
+        "作りました",
+        "食べました",
+        "食べた",
+        "食べて",
+        "食べません",
+        "食べませんでした",
+        "思って",
+        "思いました",
+        "思った",
+        "持って",
+        "登りました",
+        "座って",
+        "死にたい",
+        "聞こえました",
+        "寝ました",
+        "起きて",
+        "取って",
+        "怖かった",
+        "頭が悪い",
+        "使った",
+        "使って",
+        "立っていました",
+        "面白い",
+        "教えて",
+        "始めました",
+        "楽しく"
       ],
       "nombres_propios": [],
       "preguntas": [
@@ -6015,6 +6082,30 @@
           "significado": "devolver"
         },
         {
+          "literal": "返さなければ",
+          "lectura": "かえさなければ",
+          "significado": "devolver (forma 〜なければ)",
+          "exclusion": true
+        },
+        {
+          "literal": "返します",
+          "lectura": "かえします",
+          "significado": "devolver (cortesía)",
+          "exclusion": true
+        },
+        {
+          "literal": "返しました",
+          "lectura": "かえしました",
+          "significado": "devolvió (pasado)",
+          "exclusion": true
+        },
+        {
+          "literal": "返して",
+          "lectura": "かえして",
+          "significado": "devolver (forma -te)",
+          "exclusion": true
+        },
+        {
           "literal": "たくさん",
           "lectura": "たくさん",
           "significado": "muchos, mucho"
@@ -6070,9 +6161,63 @@
           "significado": "pedir prestado"
         },
         {
+          "literal": "借りても",
+          "lectura": "かりても",
+          "significado": "pedir prestado (aunque; 〜てもいい)",
+          "exclusion": true
+        },
+        {
+          "literal": "借りていた",
+          "lectura": "かりていた",
+          "significado": "había pedido prestado (estado pasado)",
+          "exclusion": true
+        },
+        {
+          "literal": "借りて",
+          "lectura": "かりて",
+          "significado": "pedir prestado (forma -te)",
+          "exclusion": true
+        },
+        {
+          "literal": "借りに",
+          "lectura": "かりに",
+          "significado": "ir a pedir prestado",
+          "exclusion": true
+        },
+        {
           "literal": "洗う",
           "lectura": "あらう",
           "significado": "lavar"
+        },
+        {
+          "literal": "洗っていません",
+          "lectura": "あらっていません",
+          "significado": "no haber lavado (cortesía negativa)",
+          "exclusion": true
+        },
+        {
+          "literal": "洗っていない",
+          "lectura": "あらっていない",
+          "significado": "sin lavar (forma negativa)",
+          "exclusion": true
+        },
+        {
+          "literal": "洗って",
+          "lectura": "あらって",
+          "significado": "lavar (forma -te)",
+          "exclusion": true
+        },
+        {
+          "literal": "洗いました",
+          "lectura": "あらいました",
+          "significado": "lavó (pasado cortés)",
+          "exclusion": true
+        },
+        {
+          "literal": "洗った",
+          "lectura": "あらった",
+          "significado": "lavó (pasado)",
+          "exclusion": true
         },
         {
           "literal": "待つ",
@@ -6109,6 +6254,24 @@
           "literal": "来る",
           "lectura": "くる",
           "significado": "venir"
+        },
+        {
+          "literal": "来ました",
+          "lectura": "きました",
+          "significado": "vino (pasado cortés)",
+          "exclusion": true
+        },
+        {
+          "literal": "来た",
+          "lectura": "きた",
+          "significado": "vino (pasado)",
+          "exclusion": true
+        },
+        {
+          "literal": "来て",
+          "lectura": "きて",
+          "significado": "venir (forma -te)",
+          "exclusion": true
         },
         {
           "literal": "見る",
@@ -6151,6 +6314,12 @@
           "significado": "llegar a conocer"
         },
         {
+          "literal": "知りました",
+          "lectura": "しりました",
+          "significado": "se enteró, supo (pasado)",
+          "exclusion": true
+        },
+        {
           "literal": "どの",
           "lectura": "どの",
           "significado": "cuál"
@@ -6176,9 +6345,27 @@
           "significado": "reír, reírse"
         },
         {
+          "literal": "笑いました",
+          "lectura": "わらいました",
+          "significado": "se rio (pasado cortés)",
+          "exclusion": true
+        },
+        {
+          "literal": "笑って",
+          "lectura": "わらって",
+          "significado": "reír (forma -te)",
+          "exclusion": true
+        },
+        {
           "literal": "悲しい",
           "lectura": "かなしい",
           "significado": "triste"
+        },
+        {
+          "literal": "悲しくなりました",
+          "lectura": "かなしくなりました",
+          "significado": "se entristeció",
+          "exclusion": true
         },
         {
           "literal": "会う",
@@ -6527,6 +6714,288 @@
           "literal": "行く",
           "lectura": "いく",
           "significado": "ir"
+        },
+        {
+          "literal": "嘘をつきました",
+          "lectura": "うそをつきました",
+          "significado": "mintió (pasado)",
+          "exclusion": true
+        },
+        {
+          "literal": "困りました",
+          "lectura": "こまりました",
+          "significado": "tuvo problemas",
+          "exclusion": true
+        },
+        {
+          "literal": "行きました",
+          "lectura": "いきました",
+          "significado": "fue (pasado cortés)",
+          "exclusion": true
+        },
+        {
+          "literal": "行きます",
+          "lectura": "いきます",
+          "significado": "va (cortés)",
+          "exclusion": true
+        },
+        {
+          "literal": "待って",
+          "lectura": "まって",
+          "significado": "esperar (forma -te)",
+          "exclusion": true
+        },
+        {
+          "literal": "見に",
+          "lectura": "みに",
+          "significado": "a ver, a visitar (forma 見に)",
+          "exclusion": true
+        },
+        {
+          "literal": "見ました",
+          "lectura": "みました",
+          "significado": "vio (pasado cortés)",
+          "exclusion": true
+        },
+        {
+          "literal": "見て",
+          "lectura": "みて",
+          "significado": "ver (forma -te)",
+          "exclusion": true
+        },
+        {
+          "literal": "見た",
+          "lectura": "みた",
+          "significado": "vio (pasado)",
+          "exclusion": true
+        },
+        {
+          "literal": "見せて",
+          "lectura": "みせて",
+          "significado": "mostrar (forma -te)",
+          "exclusion": true
+        },
+        {
+          "literal": "見せました",
+          "lectura": "みせました",
+          "significado": "mostró (pasado cortés)",
+          "exclusion": true
+        },
+        {
+          "literal": "入れて",
+          "lectura": "いれて",
+          "significado": "meter, echar (forma -te)",
+          "exclusion": true
+        },
+        {
+          "literal": "飲んでいました",
+          "lectura": "のんでいました",
+          "significado": "estaba bebiendo (pasado continuo)",
+          "exclusion": true
+        },
+        {
+          "literal": "言って",
+          "lectura": "いって",
+          "significado": "decir (forma -te)",
+          "exclusion": true
+        },
+        {
+          "literal": "言いました",
+          "lectura": "いいました",
+          "significado": "dijo (pasado cortés)",
+          "exclusion": true
+        },
+        {
+          "literal": "言っていました",
+          "lectura": "いっていました",
+          "significado": "decía, estaba diciendo (pasado continuo)",
+          "exclusion": true
+        },
+        {
+          "literal": "会って",
+          "lectura": "あって",
+          "significado": "encontrarse con (forma -te)",
+          "exclusion": true
+        },
+        {
+          "literal": "会いました",
+          "lectura": "あいました",
+          "significado": "se encontró con (pasado cortés)",
+          "exclusion": true
+        },
+        {
+          "literal": "忘れません",
+          "lectura": "わすれません",
+          "significado": "no olvidar (cortesía negativa)",
+          "exclusion": true
+        },
+        {
+          "literal": "帰った",
+          "lectura": "かえった",
+          "significado": "volvió a casa (pasado)",
+          "exclusion": true
+        },
+        {
+          "literal": "帰りました",
+          "lectura": "かえりました",
+          "significado": "volvió a casa (pasado cortés)",
+          "exclusion": true
+        },
+        {
+          "literal": "作りました",
+          "lectura": "つくりました",
+          "significado": "hizo (pasado cortés)",
+          "exclusion": true
+        },
+        {
+          "literal": "食べました",
+          "lectura": "たべました",
+          "significado": "comió (pasado cortés)",
+          "exclusion": true
+        },
+        {
+          "literal": "食べた",
+          "lectura": "たべた",
+          "significado": "comió (pasado)",
+          "exclusion": true
+        },
+        {
+          "literal": "食べて",
+          "lectura": "たべて",
+          "significado": "comer (forma -te)",
+          "exclusion": true
+        },
+        {
+          "literal": "食べません",
+          "lectura": "たべません",
+          "significado": "no come (cortesía negativa)",
+          "exclusion": true
+        },
+        {
+          "literal": "食べませんでした",
+          "lectura": "たべませんでした",
+          "significado": "no comió (pasado cortés negativo)",
+          "exclusion": true
+        },
+        {
+          "literal": "思って",
+          "lectura": "おもって",
+          "significado": "pensar (forma -te)",
+          "exclusion": true
+        },
+        {
+          "literal": "思いました",
+          "lectura": "おもいました",
+          "significado": "pensó (pasado cortés)",
+          "exclusion": true
+        },
+        {
+          "literal": "思った",
+          "lectura": "おもった",
+          "significado": "pensó (pasado)",
+          "exclusion": true
+        },
+        {
+          "literal": "持って",
+          "lectura": "もって",
+          "significado": "llevar, sostener (forma -te)",
+          "exclusion": true
+        },
+        {
+          "literal": "登りました",
+          "lectura": "のぼりました",
+          "significado": "subió (pasado cortés)",
+          "exclusion": true
+        },
+        {
+          "literal": "座って",
+          "lectura": "すわって",
+          "significado": "sentarse (forma -te)",
+          "exclusion": true
+        },
+        {
+          "literal": "死にたい",
+          "lectura": "しにたい",
+          "significado": "querer morir",
+          "exclusion": true
+        },
+        {
+          "literal": "聞こえました",
+          "lectura": "きこえました",
+          "significado": "se oyó (pasado cortés)",
+          "exclusion": true
+        },
+        {
+          "literal": "寝ました",
+          "lectura": "ねました",
+          "significado": "se durmió (pasado cortés)",
+          "exclusion": true
+        },
+        {
+          "literal": "起きて",
+          "lectura": "おきて",
+          "significado": "levantarse (forma -te)",
+          "exclusion": true
+        },
+        {
+          "literal": "取って",
+          "lectura": "とって",
+          "significado": "quitar, tomar (forma -te)",
+          "exclusion": true
+        },
+        {
+          "literal": "怖かった",
+          "lectura": "こわかった",
+          "significado": "daba miedo (pasado)",
+          "exclusion": true
+        },
+        {
+          "literal": "頭が悪い",
+          "lectura": "あたまがわるい",
+          "significado": "poco inteligente",
+          "exclusion": true
+        },
+        {
+          "literal": "使った",
+          "lectura": "つかった",
+          "significado": "usó (pasado)",
+          "exclusion": true
+        },
+        {
+          "literal": "使って",
+          "lectura": "つかって",
+          "significado": "usar (forma -te)",
+          "exclusion": true
+        },
+        {
+          "literal": "立っていました",
+          "lectura": "たっていました",
+          "significado": "estaba de pie (pasado continuo)",
+          "exclusion": true
+        },
+        {
+          "literal": "面白い",
+          "lectura": "おもしろい",
+          "significado": "interesante, divertido/a",
+          "exclusion": true
+        },
+        {
+          "literal": "教えて",
+          "lectura": "おしえて",
+          "significado": "decir, enseñar (forma -te)",
+          "exclusion": true
+        },
+        {
+          "literal": "始めました",
+          "lectura": "はじめました",
+          "significado": "empezó (pasado cortés)",
+          "exclusion": true
+        },
+        {
+          "literal": "楽しく",
+          "lectura": "たのしく",
+          "significado": "felizmente, de forma divertida",
+          "exclusion": true
         }
       ],
       "referencias": [
