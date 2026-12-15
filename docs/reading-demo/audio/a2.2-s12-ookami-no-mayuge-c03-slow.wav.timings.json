@@ -1,0 +1,895 @@
+{
+  "audio_file": "a2.2-s12-ookami-no-mayuge-c03-slow.wav",
+  "sample_rate": 44100,
+  "pause_ms": 500,
+  "total_duration_ms": 252339,
+  "sentences": [
+    {
+      "index": 0,
+      "text": "まゆげのひみつと長者",
+      "start_ms": 0,
+      "end_ms": 2917,
+      "duration_ms": 2917,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "まゆげのひみつと長者",
+          "start_ms": 0,
+          "end_ms": 2917,
+          "duration_ms": 2917
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "でも、まえのまちへかえるのは怖かったので、ほかのまちへ行きました。",
+      "start_ms": 3417,
+      "end_ms": 11682,
+      "duration_ms": 8265,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "でも、",
+          "start_ms": 3417,
+          "end_ms": 4488,
+          "duration_ms": 1071
+        },
+        {
+          "index": 1,
+          "text": "まえのまちへかえるのは怖かったので、",
+          "start_ms": 4738,
+          "end_ms": 8770,
+          "duration_ms": 4032
+        },
+        {
+          "index": 2,
+          "text": "ほかのまちへ行きました。",
+          "start_ms": 9020,
+          "end_ms": 11682,
+          "duration_ms": 2662
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "おとこはそのまちのみちで、まゆげを持って、みちをいくひとを見ました。",
+      "start_ms": 12182,
+      "end_ms": 20702,
+      "duration_ms": 8520,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "おとこはそのまちのみちで、",
+          "start_ms": 12182,
+          "end_ms": 15320,
+          "duration_ms": 3138
+        },
+        {
+          "index": 1,
+          "text": "まゆげを持って、",
+          "start_ms": 15570,
+          "end_ms": 17709,
+          "duration_ms": 2139
+        },
+        {
+          "index": 2,
+          "text": "みちをいくひとを見ました。",
+          "start_ms": 17959,
+          "end_ms": 20702,
+          "duration_ms": 2743
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "みちをいくひとは、ねこやいぬやさるやくまのかおをしていました。",
+      "start_ms": 21202,
+      "end_ms": 27937,
+      "duration_ms": 6735,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "みちをいくひとは、",
+          "start_ms": 21202,
+          "end_ms": 23446,
+          "duration_ms": 2244
+        },
+        {
+          "index": 1,
+          "text": "ねこやいぬやさるやくまのかおをしていました。",
+          "start_ms": 23696,
+          "end_ms": 27937,
+          "duration_ms": 4241
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "きれいなきもののおんなのひとは、ひとにうそをつくねこのかおをしていました。",
+      "start_ms": 28437,
+      "end_ms": 35984,
+      "duration_ms": 7547,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "きれいなきもののおんなのひとは、",
+          "start_ms": 28437,
+          "end_ms": 31679,
+          "duration_ms": 3242
+        },
+        {
+          "index": 1,
+          "text": "ひとにうそをつくねこのかおをしていました。",
+          "start_ms": 31929,
+          "end_ms": 35984,
+          "duration_ms": 4055
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "みせではたらくひとは、おかねがほしいいぬのかおをしていました。",
+      "start_ms": 36484,
+      "end_ms": 43091,
+      "duration_ms": 6607,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "みせではたらくひとは、",
+          "start_ms": 36484,
+          "end_ms": 39076,
+          "duration_ms": 2592
+        },
+        {
+          "index": 1,
+          "text": "おかねがほしいいぬのかおをしていました。",
+          "start_ms": 39326,
+          "end_ms": 43091,
+          "duration_ms": 3765
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "みちをあるくぶしは、こわいくまのかおをしていました。",
+      "start_ms": 43591,
+      "end_ms": 49606,
+      "duration_ms": 6015,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "みちをあるくぶしは、",
+          "start_ms": 43591,
+          "end_ms": 46114,
+          "duration_ms": 2523
+        },
+        {
+          "index": 1,
+          "text": "こわいくまのかおをしていました。",
+          "start_ms": 46364,
+          "end_ms": 49606,
+          "duration_ms": 3242
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "わかいおとこは、頭がわるいさるのかおをしていました。",
+      "start_ms": 50106,
+      "end_ms": 56365,
+      "duration_ms": 6259,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "わかいおとこは、",
+          "start_ms": 50106,
+          "end_ms": 52269,
+          "duration_ms": 2163
+        },
+        {
+          "index": 1,
+          "text": "頭がわるいさるのかおをしていました。",
+          "start_ms": 52519,
+          "end_ms": 56365,
+          "duration_ms": 3846
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "おとこは、このまゆげを使った時、ひとはねこやいぬやさるやくまのかおをしていると思いました。",
+      "start_ms": 56865,
+      "end_ms": 67011,
+      "duration_ms": 10146,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "おとこは、",
+          "start_ms": 56865,
+          "end_ms": 58296,
+          "duration_ms": 1431
+        },
+        {
+          "index": 1,
+          "text": "このまゆげを使った時、",
+          "start_ms": 58546,
+          "end_ms": 61452,
+          "duration_ms": 2906
+        },
+        {
+          "index": 2,
+          "text": "ひとはねこやいぬやさるやくまのかおをしていると思いました。",
+          "start_ms": 61702,
+          "end_ms": 67011,
+          "duration_ms": 5309
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "おとこがみちに立っていました。",
+      "start_ms": 67511,
+      "end_ms": 70684,
+      "duration_ms": 3173,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "おとこがみちに立っていました。",
+          "start_ms": 67511,
+          "end_ms": 70684,
+          "duration_ms": 3173
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "そこへ、とてもおかねもちのおじいさんが来ました。",
+      "start_ms": 71184,
+      "end_ms": 76897,
+      "duration_ms": 5713,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "そこへ、",
+          "start_ms": 71184,
+          "end_ms": 72708,
+          "duration_ms": 1524
+        },
+        {
+          "index": 1,
+          "text": "とてもおかねもちのおじいさんが来ました。",
+          "start_ms": 72958,
+          "end_ms": 76897,
+          "duration_ms": 3939
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "text": "おとこは、まゆげで見ても、このおじいさんはしんせつなひとだと思いました。",
+      "start_ms": 77397,
+      "end_ms": 86382,
+      "duration_ms": 8985,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "おとこは、",
+          "start_ms": 77397,
+          "end_ms": 78805,
+          "duration_ms": 1408
+        },
+        {
+          "index": 1,
+          "text": "まゆげで見ても、",
+          "start_ms": 79055,
+          "end_ms": 81311,
+          "duration_ms": 2256
+        },
+        {
+          "index": 2,
+          "text": "このおじいさんはしんせつなひとだと思いました。",
+          "start_ms": 81561,
+          "end_ms": 86382,
+          "duration_ms": 4821
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "text": "「それは面白いまゆげですね。",
+      "start_ms": 86882,
+      "end_ms": 90415,
+      "duration_ms": 3533,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "「それは面白いまゆげですね。",
+          "start_ms": 86882,
+          "end_ms": 90415,
+          "duration_ms": 3533
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "text": "どこでもらいましたか。",
+      "start_ms": 90915,
+      "end_ms": 93484,
+      "duration_ms": 2569,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "どこでもらいましたか。",
+          "start_ms": 90915,
+          "end_ms": 93484,
+          "duration_ms": 2569
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "text": "よかったら、教えてください。」",
+      "start_ms": 93984,
+      "end_ms": 98246,
+      "duration_ms": 4262,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "よかったら、",
+          "start_ms": 93984,
+          "end_ms": 95775,
+          "duration_ms": 1791
+        },
+        {
+          "index": 1,
+          "text": "教えてください。」",
+          "start_ms": 96025,
+          "end_ms": 98246,
+          "duration_ms": 2221
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "text": "「はい、これは…」\nおとこはいままでのはなしをしました。",
+      "start_ms": 98746,
+      "end_ms": 104389,
+      "duration_ms": 5643,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "「はい、",
+          "start_ms": 98746,
+          "end_ms": 99469,
+          "duration_ms": 723
+        },
+        {
+          "index": 1,
+          "text": "これは…」\nおとこはいままでのはなしをしました。",
+          "start_ms": 99719,
+          "end_ms": 104389,
+          "duration_ms": 4670
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "text": "そして、おじいさんもおとこにはなしをしました。",
+      "start_ms": 104889,
+      "end_ms": 110521,
+      "duration_ms": 5632,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "そして、",
+          "start_ms": 104889,
+          "end_ms": 106367,
+          "duration_ms": 1478
+        },
+        {
+          "index": 1,
+          "text": "おじいさんもおとこにはなしをしました。",
+          "start_ms": 106617,
+          "end_ms": 110521,
+          "duration_ms": 3904
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "text": "おじいさんもわるいひとに会いました。",
+      "start_ms": 111021,
+      "end_ms": 114449,
+      "duration_ms": 3428,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "おじいさんもわるいひとに会いました。",
+          "start_ms": 111021,
+          "end_ms": 114449,
+          "duration_ms": 3428
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "text": "わるいひとがおじいさんに嘘をつきました。",
+      "start_ms": 114949,
+      "end_ms": 119352,
+      "duration_ms": 4403,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "わるいひとがおじいさんに嘘をつきました。",
+          "start_ms": 114949,
+          "end_ms": 119352,
+          "duration_ms": 4403
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "text": "だから、おじいさんもおかねがぜんぜんありませんでした。",
+      "start_ms": 119852,
+      "end_ms": 125739,
+      "duration_ms": 5887,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "だから、",
+          "start_ms": 119852,
+          "end_ms": 121167,
+          "duration_ms": 1315
+        },
+        {
+          "index": 1,
+          "text": "おじいさんもおかねがぜんぜんありませんでした。",
+          "start_ms": 121417,
+          "end_ms": 125739,
+          "duration_ms": 4322
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "text": "そして、やまでオオカミに食べてもらおうと思った時、オオカミのまゆげをもらいました。",
+      "start_ms": 126239,
+      "end_ms": 135735,
+      "duration_ms": 9496,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "そして、",
+          "start_ms": 126239,
+          "end_ms": 127705,
+          "duration_ms": 1466
+        },
+        {
+          "index": 1,
+          "text": "やまでオオカミに食べてもらおうと思った時、",
+          "start_ms": 127955,
+          "end_ms": 132231,
+          "duration_ms": 4276
+        },
+        {
+          "index": 2,
+          "text": "オオカミのまゆげをもらいました。",
+          "start_ms": 132481,
+          "end_ms": 135735,
+          "duration_ms": 3254
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "text": "おじいさんはこのまちに来て、しごとを始めました。",
+      "start_ms": 136235,
+      "end_ms": 142413,
+      "duration_ms": 6178,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "おじいさんはこのまちに来て、",
+          "start_ms": 136235,
+          "end_ms": 139582,
+          "duration_ms": 3347
+        },
+        {
+          "index": 1,
+          "text": "しごとを始めました。",
+          "start_ms": 139832,
+          "end_ms": 142413,
+          "duration_ms": 2581
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "text": "まゆげがあったので、わるいひとがわかりました。",
+      "start_ms": 142913,
+      "end_ms": 148324,
+      "duration_ms": 5411,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "まゆげがあったので、",
+          "start_ms": 142913,
+          "end_ms": 145273,
+          "duration_ms": 2360
+        },
+        {
+          "index": 1,
+          "text": "わるいひとがわかりました。",
+          "start_ms": 145523,
+          "end_ms": 148324,
+          "duration_ms": 2801
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "text": "そして、しごとでおかねもちになりました。",
+      "start_ms": 148824,
+      "end_ms": 154119,
+      "duration_ms": 5295,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "そして、",
+          "start_ms": 148824,
+          "end_ms": 150278,
+          "duration_ms": 1454
+        },
+        {
+          "index": 1,
+          "text": "しごとでおかねもちになりました。",
+          "start_ms": 150528,
+          "end_ms": 154119,
+          "duration_ms": 3591
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "text": "いまでは、このまちでとてもおかねもちになりました。",
+      "start_ms": 154619,
+      "end_ms": 160553,
+      "duration_ms": 5934,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "いまでは、",
+          "start_ms": 154619,
+          "end_ms": 156097,
+          "duration_ms": 1478
+        },
+        {
+          "index": 1,
+          "text": "このまちでとてもおかねもちになりました。",
+          "start_ms": 156347,
+          "end_ms": 160553,
+          "duration_ms": 4206
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "text": "おじいさんははなしをしたあとで、おとこに言いました。",
+      "start_ms": 161053,
+      "end_ms": 167184,
+      "duration_ms": 6131,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "おじいさんははなしをしたあとで、",
+          "start_ms": 161053,
+          "end_ms": 164620,
+          "duration_ms": 3567
+        },
+        {
+          "index": 1,
+          "text": "おとこに言いました。",
+          "start_ms": 164870,
+          "end_ms": 167184,
+          "duration_ms": 2314
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "text": "「ところで、そのまゆげをちょっと見せていただけませんか。」",
+      "start_ms": 167684,
+      "end_ms": 174314,
+      "duration_ms": 6630,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "「ところで、",
+          "start_ms": 167684,
+          "end_ms": 169266,
+          "duration_ms": 1582
+        },
+        {
+          "index": 1,
+          "text": "そのまゆげをちょっと見せていただけませんか。」",
+          "start_ms": 169516,
+          "end_ms": 174314,
+          "duration_ms": 4798
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "text": "おとこはまゆげをおじいさんに見せました。",
+      "start_ms": 174814,
+      "end_ms": 179148,
+      "duration_ms": 4334,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "おとこはまゆげをおじいさんに見せました。",
+          "start_ms": 174814,
+          "end_ms": 179148,
+          "duration_ms": 4334
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "text": "おじいさんはまゆげを持って、みちをいくひとを見ました。",
+      "start_ms": 179648,
+      "end_ms": 186012,
+      "duration_ms": 6364,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "おじいさんはまゆげを持って、",
+          "start_ms": 179648,
+          "end_ms": 182914,
+          "duration_ms": 3266
+        },
+        {
+          "index": 1,
+          "text": "みちをいくひとを見ました。",
+          "start_ms": 183164,
+          "end_ms": 186012,
+          "duration_ms": 2848
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "text": "「おもしろいですね。",
+      "start_ms": 186512,
+      "end_ms": 188721,
+      "duration_ms": 2209,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "「おもしろいですね。",
+          "start_ms": 186512,
+          "end_ms": 188721,
+          "duration_ms": 2209
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "text": "みちにはねこやいぬやさるやくまがたくさんいますが、あなたはしんせつなひとですね。」",
+      "start_ms": 189221,
+      "end_ms": 197523,
+      "duration_ms": 8302,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "みちにはねこやいぬやさるやくまがたくさんいますが、",
+          "start_ms": 189221,
+          "end_ms": 193996,
+          "duration_ms": 4775
+        },
+        {
+          "index": 1,
+          "text": "あなたはしんせつなひとですね。」",
+          "start_ms": 194246,
+          "end_ms": 197523,
+          "duration_ms": 3277
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "text": "おじいさんはまゆげをおとこに返して、笑って言いました。",
+      "start_ms": 198023,
+      "end_ms": 204549,
+      "duration_ms": 6526,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "おじいさんはまゆげをおとこに返して、",
+          "start_ms": 198023,
+          "end_ms": 202113,
+          "duration_ms": 4090
+        },
+        {
+          "index": 1,
+          "text": "笑って言いました。",
+          "start_ms": 202363,
+          "end_ms": 204549,
+          "duration_ms": 2186
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "text": "「私にはひとりのむすめがいます。",
+      "start_ms": 205049,
+      "end_ms": 208721,
+      "duration_ms": 3672,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "「私にはひとりのむすめがいます。",
+          "start_ms": 205049,
+          "end_ms": 208721,
+          "duration_ms": 3672
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "text": "むすめはしんせつなひととふうふになりたいと言っていました。",
+      "start_ms": 209221,
+      "end_ms": 214646,
+      "duration_ms": 5425,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "むすめはしんせつなひととふうふになりたいと言っていました。",
+          "start_ms": 209221,
+          "end_ms": 214646,
+          "duration_ms": 5425
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "text": "あなたはしんせつです。",
+      "start_ms": 215146,
+      "end_ms": 217854,
+      "duration_ms": 2708,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "あなたはしんせつです。",
+          "start_ms": 215146,
+          "end_ms": 217854,
+          "duration_ms": 2708
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "text": "むすめとふうふになったらどうですか。」",
+      "start_ms": 218354,
+      "end_ms": 221945,
+      "duration_ms": 3591,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "むすめとふうふになったらどうですか。」",
+          "start_ms": 218354,
+          "end_ms": 221945,
+          "duration_ms": 3591
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "text": "そして、おとこはむすめとふうふになりました。",
+      "start_ms": 222445,
+      "end_ms": 227973,
+      "duration_ms": 5528,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "そして、",
+          "start_ms": 222445,
+          "end_ms": 223981,
+          "duration_ms": 1536
+        },
+        {
+          "index": 1,
+          "text": "おとこはむすめとふうふになりました。",
+          "start_ms": 224231,
+          "end_ms": 227973,
+          "duration_ms": 3742
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "text": "そして、おじいさんからしごとをもらいました。",
+      "start_ms": 228473,
+      "end_ms": 233837,
+      "duration_ms": 5364,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "そして、",
+          "start_ms": 228473,
+          "end_ms": 229962,
+          "duration_ms": 1489
+        },
+        {
+          "index": 1,
+          "text": "おじいさんからしごとをもらいました。",
+          "start_ms": 230212,
+          "end_ms": 233837,
+          "duration_ms": 3625
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "text": "おとこはまゆげを使って、わるいひとがわかったので、しごとでおじいさんよりおかねもちになりました。",
+      "start_ms": 234337,
+      "end_ms": 245458,
+      "duration_ms": 11121,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "おとこはまゆげを使って、",
+          "start_ms": 234337,
+          "end_ms": 237428,
+          "duration_ms": 3091
+        },
+        {
+          "index": 1,
+          "text": "わるいひとがわかったので、",
+          "start_ms": 237678,
+          "end_ms": 240375,
+          "duration_ms": 2697
+        },
+        {
+          "index": 2,
+          "text": "しごとでおじいさんよりおかねもちになりました。",
+          "start_ms": 240625,
+          "end_ms": 245458,
+          "duration_ms": 4833
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "text": "おとことむすめは楽しくせいかつしました。",
+      "start_ms": 245958,
+      "end_ms": 250489,
+      "duration_ms": 4531,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "おとことむすめは楽しくせいかつしました。",
+          "start_ms": 245958,
+          "end_ms": 250489,
+          "duration_ms": 4531
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "text": "おしまい。",
+      "start_ms": 250989,
+      "end_ms": 252339,
+      "duration_ms": 1350,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "おしまい。",
+          "start_ms": 250989,
+          "end_ms": 252339,
+          "duration_ms": 1350
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,599 @@
+{
+  "audio_file": "a2.2-s12-ookami-no-mayuge-c01.wav",
+  "sample_rate": 44100,
+  "pause_ms": 500,
+  "total_duration_ms": 149827,
+  "sentences": [
+    {
+      "index": 0,
+      "text": "なべをかりるおとこ",
+      "start_ms": 0,
+      "end_ms": 2191,
+      "duration_ms": 2191,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "なべをかりるおとこ",
+          "start_ms": 0,
+          "end_ms": 2191,
+          "duration_ms": 2191
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "むかし、あるまちに、とてもしんせつなおとこがいました。",
+      "start_ms": 2691,
+      "end_ms": 8195,
+      "duration_ms": 5504,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "むかし、あるまちに、",
+          "start_ms": 2691,
+          "end_ms": 4778,
+          "duration_ms": 2087
+        },
+        {
+          "index": 1,
+          "text": "とてもしんせつなおとこがいました。",
+          "start_ms": 5028,
+          "end_ms": 8195,
+          "duration_ms": 3167
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "わるいひとがおとこに嘘をつきました。",
+      "start_ms": 8695,
+      "end_ms": 12407,
+      "duration_ms": 3712,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "わるいひとがおとこに嘘をつきました。",
+          "start_ms": 8695,
+          "end_ms": 12407,
+          "duration_ms": 3712
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "だから、おとこはたくさんのおかねを返さなければいけませんでした。",
+      "start_ms": 12907,
+      "end_ms": 19478,
+      "duration_ms": 6571,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "だから、",
+          "start_ms": 12907,
+          "end_ms": 14088,
+          "duration_ms": 1181
+        },
+        {
+          "index": 1,
+          "text": "おとこはたくさんのおかねを返さなければいけませんでした。",
+          "start_ms": 14338,
+          "end_ms": 19478,
+          "duration_ms": 5140
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "おとこはおかねがぜんぜんなくて、せいかつに困りました。",
+      "start_ms": 19978,
+      "end_ms": 25668,
+      "duration_ms": 5690,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "おとこはおかねがぜんぜんなくて、",
+          "start_ms": 19978,
+          "end_ms": 22936,
+          "duration_ms": 2958
+        },
+        {
+          "index": 1,
+          "text": "せいかつに困りました。",
+          "start_ms": 23186,
+          "end_ms": 25668,
+          "duration_ms": 2482
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "たべものをかうこともできませんでした。",
+      "start_ms": 26168,
+      "end_ms": 29544,
+      "duration_ms": 3376,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "たべものをかうこともできませんでした。",
+          "start_ms": 26168,
+          "end_ms": 29544,
+          "duration_ms": 3376
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "おとこは、まいにち、ばんごはんの時に、ちかくのいえへ行きました。",
+      "start_ms": 30044,
+      "end_ms": 38560,
+      "duration_ms": 8516,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "おとこは、",
+          "start_ms": 30044,
+          "end_ms": 31423,
+          "duration_ms": 1379
+        },
+        {
+          "index": 1,
+          "text": "まいにち、",
+          "start_ms": 31673,
+          "end_ms": 33388,
+          "duration_ms": 1715
+        },
+        {
+          "index": 2,
+          "text": "ばんごはんの時に、",
+          "start_ms": 33638,
+          "end_ms": 35794,
+          "duration_ms": 2156
+        },
+        {
+          "index": 3,
+          "text": "ちかくのいえへ行きました。",
+          "start_ms": 36044,
+          "end_ms": 38560,
+          "duration_ms": 2516
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "「なべを借りてもいいですか。」",
+      "start_ms": 39060,
+      "end_ms": 41797,
+      "duration_ms": 2737,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "「なべを借りてもいいですか。」",
+          "start_ms": 39060,
+          "end_ms": 41797,
+          "duration_ms": 2737
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "「いいですよ。",
+      "start_ms": 42297,
+      "end_ms": 43838,
+      "duration_ms": 1541,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "「いいですよ。",
+          "start_ms": 42297,
+          "end_ms": 43838,
+          "duration_ms": 1541
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "でも、まだなべを洗っていません。",
+      "start_ms": 44338,
+      "end_ms": 48193,
+      "duration_ms": 3855,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "でも、",
+          "start_ms": 44338,
+          "end_ms": 45322,
+          "duration_ms": 984
+        },
+        {
+          "index": 1,
+          "text": "まだなべを洗っていません。",
+          "start_ms": 45572,
+          "end_ms": 48193,
+          "duration_ms": 2621
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "ちょっと待ってください。」",
+      "start_ms": 48693,
+      "end_ms": 51000,
+      "duration_ms": 2307,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "ちょっと待ってください。」",
+          "start_ms": 48693,
+          "end_ms": 51000,
+          "duration_ms": 2307
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "text": "「いいです。",
+      "start_ms": 51500,
+      "end_ms": 52971,
+      "duration_ms": 1471,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "「いいです。",
+          "start_ms": 51500,
+          "end_ms": 52971,
+          "duration_ms": 1471
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "text": "ここで洗って、返しますから。」",
+      "start_ms": 53471,
+      "end_ms": 57419,
+      "duration_ms": 3948,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "ここで洗って、",
+          "start_ms": 53471,
+          "end_ms": 55314,
+          "duration_ms": 1843
+        },
+        {
+          "index": 1,
+          "text": "返しますから。」",
+          "start_ms": 55564,
+          "end_ms": 57419,
+          "duration_ms": 1855
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "text": "そして、おとこは洗っていないなべを借りて、きれいに洗って返しました。",
+      "start_ms": 57919,
+      "end_ms": 65724,
+      "duration_ms": 7805,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "そして、",
+          "start_ms": 57919,
+          "end_ms": 59321,
+          "duration_ms": 1402
+        },
+        {
+          "index": 1,
+          "text": "おとこは洗っていないなべを借りて、",
+          "start_ms": 59571,
+          "end_ms": 62772,
+          "duration_ms": 3201
+        },
+        {
+          "index": 2,
+          "text": "きれいに洗って返しました。",
+          "start_ms": 63022,
+          "end_ms": 65724,
+          "duration_ms": 2702
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "text": "あるひ、おとこがなんかいもなべを借りに来たので、いえのひとがおとこを見に来ました。",
+      "start_ms": 66224,
+      "end_ms": 74958,
+      "duration_ms": 8734,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "あるひ、",
+          "start_ms": 66224,
+          "end_ms": 67568,
+          "duration_ms": 1344
+        },
+        {
+          "index": 1,
+          "text": "おとこがなんかいもなべを借りに来たので、",
+          "start_ms": 67818,
+          "end_ms": 71356,
+          "duration_ms": 3538
+        },
+        {
+          "index": 2,
+          "text": "いえのひとがおとこを見に来ました。",
+          "start_ms": 71606,
+          "end_ms": 74958,
+          "duration_ms": 3352
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "text": "おとこは洗っていないなべにあついおゆを入れて、なべを洗いました。",
+      "start_ms": 75458,
+      "end_ms": 82169,
+      "duration_ms": 6711,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "おとこは洗っていないなべにあついおゆを入れて、",
+          "start_ms": 75458,
+          "end_ms": 79704,
+          "duration_ms": 4246
+        },
+        {
+          "index": 1,
+          "text": "なべを洗いました。",
+          "start_ms": 79954,
+          "end_ms": 82169,
+          "duration_ms": 2215
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "text": "そして、そのおゆをばんごはんに飲んでいました。",
+      "start_ms": 82669,
+      "end_ms": 87697,
+      "duration_ms": 5028,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "そして、",
+          "start_ms": 82669,
+          "end_ms": 84013,
+          "duration_ms": 1344
+        },
+        {
+          "index": 1,
+          "text": "そのおゆをばんごはんに飲んでいました。",
+          "start_ms": 84263,
+          "end_ms": 87697,
+          "duration_ms": 3434
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "text": "まちのひとはそのはなしを知りました。",
+      "start_ms": 88197,
+      "end_ms": 91956,
+      "duration_ms": 3759,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "まちのひとはそのはなしを知りました。",
+          "start_ms": 88197,
+          "end_ms": 91956,
+          "duration_ms": 3759
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "text": "それから、おとこはどのいえでもなべをかりることができなくなりました。",
+      "start_ms": 92456,
+      "end_ms": 99457,
+      "duration_ms": 7001,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "それから、",
+          "start_ms": 92456,
+          "end_ms": 94020,
+          "duration_ms": 1564
+        },
+        {
+          "index": 1,
+          "text": "おとこはどのいえでもなべをかりることができなくなりました。",
+          "start_ms": 94270,
+          "end_ms": 99457,
+          "duration_ms": 5187
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "text": "まちのおとこのことおんなのこは、「おかねがないひとだ」と言って、笑いました。",
+      "start_ms": 99957,
+      "end_ms": 108018,
+      "duration_ms": 8061,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "まちのおとこのことおんなのこは、",
+          "start_ms": 99957,
+          "end_ms": 103112,
+          "duration_ms": 3155
+        },
+        {
+          "index": 1,
+          "text": "「おかねがないひとだ」と言って、",
+          "start_ms": 103362,
+          "end_ms": 106018,
+          "duration_ms": 2656
+        },
+        {
+          "index": 2,
+          "text": "笑いました。",
+          "start_ms": 106268,
+          "end_ms": 108018,
+          "duration_ms": 1750
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "text": "おとこは、とても悲しくなりました。",
+      "start_ms": 108518,
+      "end_ms": 112768,
+      "duration_ms": 4250,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "おとこは、",
+          "start_ms": 108518,
+          "end_ms": 109862,
+          "duration_ms": 1344
+        },
+        {
+          "index": 1,
+          "text": "とても悲しくなりました。",
+          "start_ms": 110112,
+          "end_ms": 112768,
+          "duration_ms": 2656
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "text": "おとこは、いままでなべを借りていたいえのひとたちに会って、「ありがとうございました。",
+      "start_ms": 113268,
+      "end_ms": 121585,
+      "duration_ms": 8317,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "おとこは、",
+          "start_ms": 113268,
+          "end_ms": 114589,
+          "duration_ms": 1321
+        },
+        {
+          "index": 1,
+          "text": "いままでなべを借りていたいえのひとたちに会って、",
+          "start_ms": 114839,
+          "end_ms": 118946,
+          "duration_ms": 4107
+        },
+        {
+          "index": 2,
+          "text": "「ありがとうございました。",
+          "start_ms": 119196,
+          "end_ms": 121585,
+          "duration_ms": 2389
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "text": "私はほかのまちへ行きます。",
+      "start_ms": 122085,
+      "end_ms": 125310,
+      "duration_ms": 3225,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "私はほかのまちへ行きます。",
+          "start_ms": 122085,
+          "end_ms": 125310,
+          "duration_ms": 3225
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "text": "いままで、みんなのしんせつを忘れません」と言いました。",
+      "start_ms": 125810,
+      "end_ms": 131046,
+      "duration_ms": 5236,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "いままで、",
+          "start_ms": 125810,
+          "end_ms": 127061,
+          "duration_ms": 1251
+        },
+        {
+          "index": 1,
+          "text": "みんなのしんせつを忘れません」と言いました。",
+          "start_ms": 127311,
+          "end_ms": 131046,
+          "duration_ms": 3735
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "text": "まえにおとこを見に来たいえのひとは、おとこに「みんなにあなたのことをはなしして、すみませんでした」と言って、こめをくれました。",
+      "start_ms": 131546,
+      "end_ms": 144021,
+      "duration_ms": 12475,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "まえにおとこを見に来たいえのひとは、",
+          "start_ms": 131546,
+          "end_ms": 134805,
+          "duration_ms": 3259
+        },
+        {
+          "index": 1,
+          "text": "おとこに「みんなにあなたのことをはなしして、",
+          "start_ms": 135055,
+          "end_ms": 138895,
+          "duration_ms": 3840
+        },
+        {
+          "index": 2,
+          "text": "すみませんでした」と言って、",
+          "start_ms": 139145,
+          "end_ms": 141719,
+          "duration_ms": 2574
+        },
+        {
+          "index": 3,
+          "text": "こめをくれました。",
+          "start_ms": 141969,
+          "end_ms": 144021,
+          "duration_ms": 2052
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "text": "おとこはおれいを言って、そのこめをもらいました。",
+      "start_ms": 144521,
+      "end_ms": 149827,
+      "duration_ms": 5306,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "おとこはおれいを言って、",
+          "start_ms": 144521,
+          "end_ms": 147107,
+          "duration_ms": 2586
+        },
+        {
+          "index": 1,
+          "text": "そのこめをもらいました。",
+          "start_ms": 147357,
+          "end_ms": 149827,
+          "duration_ms": 2470
+        }
+      ]
+    }
+  ]
+}

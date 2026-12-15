@@ -5897,6 +5897,703 @@
     "apiVersion": "v1",
     "kind": "ActividadLectura",
     "metadata": {
+      "name": "a2.2-s12-ookami-no-mayuge"
+    },
+    "data": {
+      "genero": "practica",
+      "titulo": "オオカミの眉毛",
+      "tituloEs": "La ceja del lobo",
+      "procedencia": "Adaptación a A2.2 s12 de «オオカミの眉毛» (福娘童話集, https://hukumusume.com/douwa/pc/jap/sonota/027.htm).",
+      "ilustracion": {
+        "escena": "ookami_mayuge",
+        "alt": "Un lobo gris sentado en una ladera nevada, con una ceja visible y la otra ausente, y un hombre de kimono azul arrodillado frente a él; entre ambos flota una ceja oscura dentro de un halo dorado. Al fondo, montañas nevadas, pinos, luna y estrellas, con el rótulo オオカミの眉毛 arriba.",
+        "ruta": "lectura/imagenes/a2.2-s12-ookami-no-mayuge.webp"
+      },
+      "modoFurigana": "templado",
+      "furiganaList": [
+        "オオカミ",
+        "眉毛",
+        "鍋",
+        "娘",
+        "くま",
+        "とても",
+        "みんな",
+        "1本",
+        "おもしろい"
+      ],
+      "nombres_propios": [],
+      "preguntas": [
+        "男はどうして毎日、近くの家へ行きましたか。",
+        "男はどうして山へ登りましたか。",
+        "オオカミはどうして男を食べませんでしたか。",
+        "オオカミの眉毛を持って道を行く人を見た時、人はどんな顔をしていましたか。",
+        "おじいさんは男に何を見せてもらいたいと言いましたか。",
+        "男は娘と夫婦になった後で、どうなりましたか。"
+      ],
+      "preguntasEs": [
+        "¿Por qué iba el hombre todos los días a una casa cercana?",
+        "¿Por qué subió el hombre a la montaña?",
+        "¿Por qué no se comió el lobo al hombre?",
+        "Cuando el hombre miró con la ceja del lobo a la gente que pasaba por el camino, ¿qué cara tenían?",
+        "¿Qué le pidió el anciano al hombre que le mostrara?",
+        "¿Qué ocurrió con el hombre después de casarse con la hija?"
+      ],
+      "vocabulario": [
+        {
+          "literal": "オオカミ",
+          "lectura": "おおかみ",
+          "significado": "lobo",
+          "exclusion": true
+        },
+        {
+          "literal": "眉毛",
+          "lectura": "まゆげ",
+          "significado": "ceja",
+          "exclusion": true
+        },
+        {
+          "literal": "鍋",
+          "lectura": "なべ",
+          "significado": "olla",
+          "exclusion": true
+        },
+        {
+          "literal": "娘",
+          "lectura": "むすめ",
+          "significado": "hija",
+          "exclusion": true
+        },
+        {
+          "literal": "くま",
+          "lectura": "くま",
+          "significado": "oso",
+          "exclusion": true
+        },
+        {
+          "literal": "昔",
+          "lectura": "むかし",
+          "significado": "hace mucho tiempo, tiempos pasados"
+        },
+        {
+          "literal": "町",
+          "lectura": "まち",
+          "significado": "pueblo"
+        },
+        {
+          "literal": "親切",
+          "lectura": "しんせつ",
+          "significado": "amable, bondadoso"
+        },
+        {
+          "literal": "男",
+          "lectura": "おとこ",
+          "significado": "hombre"
+        },
+        {
+          "literal": "悪い",
+          "lectura": "わるい",
+          "significado": "malo"
+        },
+        {
+          "literal": "人",
+          "lectura": "ひと",
+          "significado": "persona"
+        },
+        {
+          "literal": "嘘をつく",
+          "lectura": "うそをつく",
+          "significado": "mentir"
+        },
+        {
+          "literal": "お金",
+          "lectura": "おかね",
+          "significado": "dinero"
+        },
+        {
+          "literal": "返す",
+          "lectura": "かえす",
+          "significado": "devolver"
+        },
+        {
+          "literal": "たくさん",
+          "lectura": "たくさん",
+          "significado": "muchos, mucho"
+        },
+        {
+          "literal": "全然",
+          "lectura": "ぜんぜん",
+          "significado": "(no)... nada"
+        },
+        {
+          "literal": "生活",
+          "lectura": "せいかつ",
+          "significado": "vida diaria"
+        },
+        {
+          "literal": "困る",
+          "lectura": "こまる",
+          "significado": "tener problemas, estar en apuros"
+        },
+        {
+          "literal": "食べ物",
+          "lectura": "たべもの",
+          "significado": "comida"
+        },
+        {
+          "literal": "買う",
+          "lectura": "かう",
+          "significado": "comprar"
+        },
+        {
+          "literal": "毎日",
+          "lectura": "まいにち",
+          "significado": "todos los días"
+        },
+        {
+          "literal": "晩御飯",
+          "lectura": "ばんごはん",
+          "significado": "cena"
+        },
+        {
+          "literal": "近く",
+          "lectura": "ちかく",
+          "significado": "cerca, alrededores"
+        },
+        {
+          "literal": "家",
+          "lectura": "いえ",
+          "significado": "casa"
+        },
+        {
+          "literal": "借りる",
+          "lectura": "かりる",
+          "significado": "pedir prestado"
+        },
+        {
+          "literal": "洗う",
+          "lectura": "あらう",
+          "significado": "lavar"
+        },
+        {
+          "literal": "待つ",
+          "lectura": "まつ",
+          "significado": "esperar"
+        },
+        {
+          "literal": "ここ",
+          "lectura": "ここ",
+          "significado": "aquí"
+        },
+        {
+          "literal": "きれい",
+          "lectura": "きれい",
+          "significado": "bonito, limpio"
+        },
+        {
+          "literal": "とても",
+          "lectura": "とても",
+          "significado": "muy",
+          "exclusion": true
+        },
+        {
+          "literal": "日",
+          "lectura": "ひ",
+          "significado": "día; sol"
+        },
+        {
+          "literal": "何回も",
+          "lectura": "なんかいも",
+          "significado": "muchas veces"
+        },
+        {
+          "literal": "来る",
+          "lectura": "くる",
+          "significado": "venir"
+        },
+        {
+          "literal": "見る",
+          "lectura": "みる",
+          "significado": "ver"
+        },
+        {
+          "literal": "熱い",
+          "lectura": "あつい",
+          "significado": "caliente"
+        },
+        {
+          "literal": "お湯",
+          "lectura": "おゆ",
+          "significado": "agua caliente"
+        },
+        {
+          "literal": "入れる",
+          "lectura": "いれる",
+          "significado": "meter, poner dentro"
+        },
+        {
+          "literal": "水",
+          "lectura": "みず",
+          "significado": "agua"
+        },
+        {
+          "literal": "飲む",
+          "lectura": "のむ",
+          "significado": "beber"
+        },
+        {
+          "literal": "話",
+          "lectura": "はなし",
+          "significado": "historia"
+        },
+        {
+          "literal": "知る",
+          "lectura": "しる",
+          "significado": "llegar a conocer"
+        },
+        {
+          "literal": "どの",
+          "lectura": "どの",
+          "significado": "cuál"
+        },
+        {
+          "literal": "男の子",
+          "lectura": "おとこのこ",
+          "significado": "niño"
+        },
+        {
+          "literal": "女の子",
+          "lectura": "おんなのこ",
+          "significado": "niña"
+        },
+        {
+          "literal": "言う",
+          "lectura": "いう",
+          "significado": "decir"
+        },
+        {
+          "literal": "笑う",
+          "lectura": "わらう",
+          "significado": "reír, reírse"
+        },
+        {
+          "literal": "悲しい",
+          "lectura": "かなしい",
+          "significado": "triste"
+        },
+        {
+          "literal": "会う",
+          "lectura": "あう",
+          "significado": "encontrarse"
+        },
+        {
+          "literal": "お礼",
+          "lectura": "おれい",
+          "significado": "agradecimiento, gratitud"
+        },
+        {
+          "literal": "忘れる",
+          "lectura": "わすれる",
+          "significado": "olvidar"
+        },
+        {
+          "literal": "前",
+          "lectura": "まえ",
+          "significado": "delante"
+        },
+        {
+          "literal": "話す",
+          "lectura": "はなす",
+          "significado": "hablar"
+        },
+        {
+          "literal": "みんな",
+          "lectura": "みんな",
+          "significado": "todos / todo el mundo",
+          "exclusion": true
+        },
+        {
+          "literal": "米",
+          "lectura": "こめ",
+          "significado": "arroz (grano)"
+        },
+        {
+          "literal": "もらう",
+          "lectura": "もらう",
+          "significado": "recibir (de alguien)"
+        },
+        {
+          "literal": "帰る",
+          "lectura": "かえる",
+          "significado": "volver a casa"
+        },
+        {
+          "literal": "作る",
+          "lectura": "つくる",
+          "significado": "hacer"
+        },
+        {
+          "literal": "御飯",
+          "lectura": "ごはん",
+          "significado": "arroz"
+        },
+        {
+          "literal": "山",
+          "lectura": "やま",
+          "significado": "montaña"
+        },
+        {
+          "literal": "食べる",
+          "lectura": "たべる",
+          "significado": "comer"
+        },
+        {
+          "literal": "思う",
+          "lectura": "おもう",
+          "significado": "pensar"
+        },
+        {
+          "literal": "持つ",
+          "lectura": "もつ",
+          "significado": "llevar / sostener"
+        },
+        {
+          "literal": "登る",
+          "lectura": "のぼる",
+          "significado": "escalar, subir"
+        },
+        {
+          "literal": "上",
+          "lectura": "うえ",
+          "significado": "encima"
+        },
+        {
+          "literal": "座る",
+          "lectura": "すわる",
+          "significado": "sentarse"
+        },
+        {
+          "literal": "後",
+          "lectura": "あと",
+          "significado": "después"
+        },
+        {
+          "literal": "死ぬ",
+          "lectura": "しぬ",
+          "significado": "morir"
+        },
+        {
+          "literal": "どこ",
+          "lectura": "どこ",
+          "significado": "dónde"
+        },
+        {
+          "literal": "音",
+          "lectura": "おと",
+          "significado": "sonido"
+        },
+        {
+          "literal": "聞こえる",
+          "lectura": "きこえる",
+          "significado": "oírse, ser audible"
+        },
+        {
+          "literal": "寝る",
+          "lectura": "ねる",
+          "significado": "dormir"
+        },
+        {
+          "literal": "近い",
+          "lectura": "ちかい",
+          "significado": "cerca; cercano"
+        },
+        {
+          "literal": "起きる",
+          "lectura": "おきる",
+          "significado": "levantarse"
+        },
+        {
+          "literal": "大きい",
+          "lectura": "おおきい",
+          "significado": "grande"
+        },
+        {
+          "literal": "ある",
+          "lectura": "ある",
+          "significado": "haber"
+        },
+        {
+          "literal": "います",
+          "lectura": "います",
+          "significado": "haber, existir (seres animados)"
+        },
+        {
+          "literal": "あなた",
+          "lectura": "あなた",
+          "significado": "tú"
+        },
+        {
+          "literal": "顔",
+          "lectura": "かお",
+          "significado": "cara, rostro"
+        },
+        {
+          "literal": "取る",
+          "lectura": "とる",
+          "significado": "tomar (clase), obtener; aquí: quitar (una ceja)"
+        },
+        {
+          "literal": "1本",
+          "lectura": "いっぽん",
+          "significado": "una (ceja; contador de objetos largos)",
+          "exclusion": true
+        },
+        {
+          "literal": "他の",
+          "lectura": "ほかの",
+          "significado": "otro, otros"
+        },
+        {
+          "literal": "好き",
+          "lectura": "すき",
+          "significado": "gustar"
+        },
+        {
+          "literal": "怖い",
+          "lectura": "こわい",
+          "significado": "que da miedo, espantoso/a"
+        },
+        {
+          "literal": "道",
+          "lectura": "みち",
+          "significado": "camino, calle"
+        },
+        {
+          "literal": "猫",
+          "lectura": "ねこ",
+          "significado": "gato"
+        },
+        {
+          "literal": "犬",
+          "lectura": "いぬ",
+          "significado": "perro"
+        },
+        {
+          "literal": "猿",
+          "lectura": "さる",
+          "significado": "mono"
+        },
+        {
+          "literal": "着物",
+          "lectura": "きもの",
+          "significado": "kimono"
+        },
+        {
+          "literal": "女",
+          "lectura": "おんな",
+          "significado": "mujer"
+        },
+        {
+          "literal": "店",
+          "lectura": "みせ",
+          "significado": "tienda"
+        },
+        {
+          "literal": "働く",
+          "lectura": "はたらく",
+          "significado": "trabajar"
+        },
+        {
+          "literal": "欲しい",
+          "lectura": "ほしい",
+          "significado": "querer, desear; deseable"
+        },
+        {
+          "literal": "歩く",
+          "lectura": "あるく",
+          "significado": "caminar, andar"
+        },
+        {
+          "literal": "武士",
+          "lectura": "ぶし",
+          "significado": "samurái"
+        },
+        {
+          "literal": "若い",
+          "lectura": "わかい",
+          "significado": "joven"
+        },
+        {
+          "literal": "頭がいい",
+          "lectura": "あたまがいい",
+          "significado": "inteligente, listo"
+        },
+        {
+          "literal": "見せる",
+          "lectura": "みせる",
+          "significado": "mostrar, enseñar"
+        },
+        {
+          "literal": "立つ",
+          "lectura": "たつ",
+          "significado": "levantarse / pararse"
+        },
+        {
+          "literal": "そこ",
+          "lectura": "そこ",
+          "significado": "ahí"
+        },
+        {
+          "literal": "お金持ち",
+          "lectura": "おかねもち",
+          "significado": "persona adinerada"
+        },
+        {
+          "literal": "おじいさん",
+          "lectura": "おじいさん",
+          "significado": "abuelo; anciano"
+        },
+        {
+          "literal": "おもしろい",
+          "lectura": "おもしろい",
+          "significado": "interesante, divertido/a",
+          "exclusion": true
+        },
+        {
+          "literal": "よかったら",
+          "lectura": "よかったら",
+          "significado": "si quieres, si te parece bien"
+        },
+        {
+          "literal": "教える",
+          "lectura": "おしえる",
+          "significado": "enseñar"
+        },
+        {
+          "literal": "始める",
+          "lectura": "はじめる",
+          "significado": "empezar"
+        },
+        {
+          "literal": "仕事",
+          "lectura": "しごと",
+          "significado": "trabajo"
+        },
+        {
+          "literal": "わかる",
+          "lectura": "わかる",
+          "significado": "entender"
+        },
+        {
+          "literal": "今",
+          "lectura": "いま",
+          "significado": "ahora"
+        },
+        {
+          "literal": "ところで",
+          "lectura": "ところで",
+          "significado": "por cierto"
+        },
+        {
+          "literal": "ちょっと",
+          "lectura": "ちょっと",
+          "significado": "un poco"
+        },
+        {
+          "literal": "一人",
+          "lectura": "ひとり",
+          "significado": "una persona"
+        },
+        {
+          "literal": "夫婦",
+          "lectura": "ふうふ",
+          "significado": "pareja casada, matrimonio"
+        },
+        {
+          "literal": "使う",
+          "lectura": "つかう",
+          "significado": "usar"
+        },
+        {
+          "literal": "楽しい",
+          "lectura": "たのしい",
+          "significado": "divertido/a, agradable"
+        },
+        {
+          "literal": "する",
+          "lectura": "する",
+          "significado": "hacer"
+        },
+        {
+          "literal": "行く",
+          "lectura": "いく",
+          "significado": "ir"
+        }
+      ],
+      "referencias": [
+        "peticion-te-itadakemasen-ka",
+        "deseo-to-ii",
+        "subordinada-toki",
+        "disculpa-te-sumimasen-deshita",
+        "dar-recibir-agemasu-moraimasu",
+        "obligacion-nakereba-ikemasen-oral",
+        "sugerencia-tara-dou-desu-ka",
+        "consejo-houga-ii"
+      ],
+      "nivel": "A2.2",
+      "mapaGramatica": [
+        {
+          "oracion": "だから、男はたくさんのお金を返さなければいけませんでした。",
+          "alias": "obligacion-nakereba-ikemasen"
+        },
+        {
+          "oracion": "男は、毎日、晩御飯の時に、近くの家へ行きました。",
+          "alias": "subordinada-toki"
+        },
+        {
+          "oracion": "前に男を見に来た家の人は、男に「みんなにあなたのことを話して、すみませんでした」と言って、米をくれました。",
+          "alias": "disculpa-te-sumimasen-deshita"
+        },
+        {
+          "oracion": "男はお礼を言って、その米をもらいました。",
+          "alias": "dar-recibir-agemasu-moraimasu"
+        },
+        {
+          "oracion": "そして、大きいオオカミは眉毛を1本取って、男にあげました。",
+          "alias": "dar-recibir-agemasu-moraimasu"
+        },
+        {
+          "oracion": "あなたの町へ帰ったほうがいいですよ。",
+          "alias": "consejo-houga-ii"
+        },
+        {
+          "oracion": "あなたの生活がよくなるといいですね。」",
+          "alias": "deseo-to-ii"
+        },
+        {
+          "oracion": "そして、山でオオカミに食べてもらおうと思った時、オオカミの眉毛をもらいました。",
+          "alias": "subordinada-toki"
+        },
+        {
+          "oracion": "「ところで、その眉毛をちょっと見せていただけませんか。」",
+          "alias": "peticion-te-itadakemasen-ka"
+        },
+        {
+          "oracion": "娘と夫婦になったらどうですか。」",
+          "alias": "sugerencia-tara-dou-desu-ka"
+        },
+        {
+          "oracion": "そして、おじいさんから仕事をもらいました。",
+          "alias": "dar-recibir-agemasu-moraimasu"
+        }
+      ],
+      "texto": "鍋を借りる男\n昔、ある町に、とても親切な男がいました。悪い人が男に嘘をつきました。だから、男はたくさんのお金を返さなければいけませんでした。男はお金が全然なくて、生活に困りました。食べ物を買うこともできませんでした。\n\n男は、毎日、晩御飯の時に、近くの家へ行きました。\n「鍋を借りてもいいですか。」\n「いいですよ。でも、まだ鍋を洗っていません。ちょっと待ってください。」\n「いいです。ここで洗って、返しますから。」\nそして、男は洗っていない鍋を借りて、きれいに洗って返しました。\n\nある日、男が何回も鍋を借りに来たので、家の人が男を見に来ました。男は洗っていない鍋に熱いお湯を入れて、鍋を洗いました。そして、そのお湯を晩御飯に飲んでいました。町の人はその話を知りました。それから、男はどの家でも鍋を借りることができなくなりました。町の男の子と女の子は、「お金がない人だ」と言って、笑いました。男は、とても悲しくなりました。\n\n男は、今まで鍋を借りていた家の人たちに会って、「ありがとうございました。私は他の町へ行きます。今まで、みんなの親切を忘れません」と言いました。前に男を見に来た家の人は、男に「みんなにあなたのことを話して、すみませんでした」と言って、米をくれました。男はお礼を言って、その米をもらいました。\n\n\n---\n\n山のオオカミと眉毛\n家に帰った男は、もらった米で御飯を作りました。この町の近くの山には、人を食べるオオカミがいると、町の人は言っていました。男は、オオカミに食べてもらおうと思って、御飯を持って山へ登りました。山の上に座って、その御飯を食べました。食べた後で、男は「オオカミよ、私は人の鍋を洗った水を飲む男です。もう死にたいです。私を食べてください」と言いました。\n\nどこかから音が聞こえました。男は寝ました。音が近くなって、オオカミが来ました。でも、オオカミは男を食べませんでした。そして、他のオオカミは帰りました。男は起きて、「オオカミよ、私を食べてください。私はもう死にたいです」と言いました。そして、大きいオオカミが来て、男に言いました。\n「私は悪い人しか食べません。あなたはお金がありませんが、とても親切です。だから、あなたを食べません。」\n「でも、私はもう死にたいです。」\n男は悲しい顔をして言いました。そして、大きいオオカミは眉毛を1本取って、男にあげました。\n「この眉毛をあげます。あなたの町へ帰ったほうがいいですよ。あなたの生活がよくなるといいですね。」\nオオカミは他のオオカミとどこかへ行きました。\n\n「ああ、町の人もオオカミも、私のことが好きではありません。」\n男は眉毛を持って、山から帰りました。\n\n\n---\n\n眉毛のひみつと長者\nでも、前の町へ帰るのは怖かったので、他の町へ行きました。男はその町の道で、眉毛を持って、道を行く人を見ました。道を行く人は、猫や犬や猿やくまの顔をしていました。きれいな着物の女の人は、人に嘘をつく猫の顔をしていました。店で働く人は、お金が欲しい犬の顔をしていました。道を歩く武士は、怖いくまの顔をしていました。若い男は、頭が悪い猿の顔をしていました。男は、この眉毛を使った時、人は猫や犬や猿やくまの顔をしていると思いました。\n\n男が道に立っていました。そこへ、とてもお金持ちのおじいさんが来ました。男は、眉毛で見ても、このおじいさんは親切な人だと思いました。\n「それは面白い眉毛ですね。どこでもらいましたか。よかったら、教えてください。」\n「はい、これは…」\n男は今までの話をしました。そして、おじいさんも男に話をしました。おじいさんも悪い人に会いました。悪い人がおじいさんに嘘をつきました。だから、おじいさんもお金が全然ありませんでした。そして、山でオオカミに食べてもらおうと思った時、オオカミの眉毛をもらいました。おじいさんはこの町に来て、仕事を始めました。眉毛があったので、悪い人がわかりました。そして、仕事でお金持ちになりました。今では、この町でとてもお金持ちになりました。\nおじいさんは話をした後で、男に言いました。\n「ところで、その眉毛をちょっと見せていただけませんか。」\n男は眉毛をおじいさんに見せました。おじいさんは眉毛を持って、道を行く人を見ました。\n「おもしろいですね。道には猫や犬や猿やくまがたくさんいますが、あなたは親切な人ですね。」\nおじいさんは眉毛を男に返して、笑って言いました。\n「私には一人の娘がいます。娘は親切な人と夫婦になりたいと言っていました。あなたは親切です。娘と夫婦になったらどうですか。」\nそして、男は娘と夫婦になりました。そして、おじいさんから仕事をもらいました。男は眉毛を使って、悪い人がわかったので、仕事でおじいさんよりお金持ちになりました。男と娘は楽しく生活しました。\nおしまい。\n",
+      "textoEs": "El hombre que pedía prestada una olla\nHace mucho tiempo, en un pueblo había un hombre muy amable. Un hombre malo le mintió. Por eso, el hombre tuvo que devolver mucho dinero. Como no tenía nada de dinero, tuvo problemas para vivir. Tampoco podía comprar comida.\n\nTodos los días, a la hora de la cena, el hombre iba a una casa cercana.\n—¿Puedo pedir prestada una olla?\n—Claro. Pero todavía no he lavado la olla. Espere un momento, por favor.\n—Está bien. La lavo aquí y se la devuelvo.\nY así, el hombre pidió prestada una olla sin lavar, la lavó bien y la devolvió.\n\nUn día, como el hombre venía a pedir prestada una olla muchas veces, una persona de la casa vino a verlo. El hombre echó agua caliente en la olla sin lavar y lavó la olla. Y se bebía aquel agua caliente para cenar. La gente del pueblo se enteró de aquello. Desde entonces, el hombre ya no pudo pedir prestada una olla en ninguna casa. Los niños y las niñas del pueblo dijeron «Es un hombre sin dinero» y se rieron. El hombre se entristeció mucho.\n\nEl hombre se encontró con las personas de las casas a las que hasta entonces había pedido prestada la olla y les dijo: «Muchas gracias. Me voy a otro pueblo. No olvidaré la amabilidad de todos». La persona de la casa que antes había venido a verlo le dijo: «Perdón por haber contado a todos lo de usted», y le dio arroz. El hombre le dio las gracias y recibió aquel arroz.\n\n\n---\n\nLos lobos de la montaña y la ceja\nEl hombre, al volver a casa, hizo arroz con el arroz que había recibido. La gente del pueblo decía que en la montaña cercana a este pueblo había un lobo que comía personas. El hombre, pensando que el lobo se lo comiera, llevó el arroz y subió a la montaña. Se sentó en lo alto de la montaña y comió aquel arroz. Después de comer, dijo: «¡Lobo! Soy un hombre que bebe el agua con que se lavó la olla de otra persona. Ya quiero morir. Cómeme, por favor».\n\nSe oyó un sonido desde algún lugar. El hombre se durmió. El sonido se acercó y vino el lobo. Pero el lobo no se comió al hombre. Y los otros lobos se marcharon. El hombre se levantó y dijo: «¡Lobo! Cómeme, por favor. Ya quiero morir». Entonces vino un lobo grande y le dijo al hombre:\n—Yo solo como personas malas. Tú no tienes dinero, pero eres muy amable. Por eso, no te comeré.\n—Pero ya quiero morir.\nEl hombre lo dijo con cara triste. Entonces el lobo grande se quitó una ceja y se la dio al hombre.\n—Te doy esta ceja. Sería mejor que volvieras a tu pueblo. Ojalá tu vida mejore.\nEl lobo se fue a algún lugar con otros lobos.\n\n—Ah, ni a la gente del pueblo ni a los lobos les gusto.\nEl hombre cogió la ceja y volvió de la montaña.\n\n\n---\n\nEl secreto de la ceja y el hombre rico\nPero como le daba miedo volver al pueblo anterior, se fue a otro pueblo. En el camino de aquel pueblo, el hombre sostuvo la ceja y miró a la gente que pasaba por la calle. La gente que pasaba tenía cara de gato, de perro, de mono o de oso. La mujer del kimono bonito tenía cara de gato que mentía a la gente. La persona que trabajaba en la tienda tenía cara de perro que deseaba dinero. El samurái que caminaba por la calle tenía cara de oso que daba miedo. El hombre joven tenía cara de mono poco inteligente. El hombre pensó que, cuando usaba aquella ceja, las personas tenían cara de gato, de perro, de mono o de oso.\n\nEl hombre estaba de pie en el camino. Entonces llegó un anciano muy rico. Al mirarlo con la ceja, el hombre pensó que aquel anciano era una persona amable.\n—Qué ceja tan interesante. ¿Dónde la consiguió? Si le parece bien, cuéntemelo.\n—Sí, esto es...\nEl hombre contó su historia hasta entonces. Entonces el anciano también le contó su historia al hombre. El anciano también se encontró con un hombre malo. El hombre malo le mintió. Por eso, el anciano tampoco tenía nada de dinero. Y cuando pensó en que el lobo se lo comiera en la montaña, recibió la ceja del lobo. El anciano vino a este pueblo y empezó a trabajar. Como tenía la ceja, reconocía a las personas malas. Y con su trabajo se hizo rico. Ahora es un anciano muy rico en este pueblo.\nDespués de contar su historia, el anciano le dijo al hombre:\n—Por cierto, ¿podría mostrarme un poco esa ceja?\nEl hombre mostró la ceja al anciano. El anciano la sostuvo y miró a la gente que pasaba por el camino.\n—Es interesante. En el camino hay muchos gatos, perros, monos y osos, pero usted es una persona amable.\nEl anciano devolvió la ceja al hombre, se rio y dijo:\n—Tengo una hija. Mi hija decía que quería casarse con una persona amable. Usted es amable. ¿Por qué no se casa con mi hija?\nY el hombre se casó con la hija. Y recibió el trabajo del anciano. Como el hombre usaba la ceja y reconocía a las personas malas, con su trabajo se hizo más rico que el anciano. El hombre y la hija vivieron felices.\nFin.\n"
+    }
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "ActividadLectura",
+    "metadata": {
       "name": "a2.2-s2-choushiro"
     },
     "data": {
