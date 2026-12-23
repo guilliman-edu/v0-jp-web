@@ -15066,6 +15066,381 @@
     "apiVersion": "v1",
     "kind": "ActividadLectura",
     "metadata": {
+      "name": "a2.2-s9-kasa-jizou"
+    },
+    "data": {
+      "genero": "practica",
+      "titulo": "かさじぞう",
+      "tituloEs": "Los jizō de los sombreros de paja",
+      "procedencia": "Adaptación a A2.2 s9 de «かさじぞう» (福娘童話集, http://hukumusume.com/douwa/pc/jap/12/31.htm), revisión de la issue #107.",
+      "modoFurigana": "templado",
+      "furiganaList": [
+        "むかしむかし",
+        "おばあさん",
+        "大晦日",
+        "かぶる",
+        "かさ",
+        "お地蔵さま",
+        "かわいそう",
+        "いい",
+        "いりません",
+        "うれしかった"
+      ],
+      "nombres_propios": [],
+      "texto": "むかしむかし、ある所に、あまりお金がありませんでしたが、親切なおじいさんとおばあさんがいました。\n\n大晦日、二人はお正月の食べ物がほしかったです。ですから、二人でかさを作りました。\n\n「かさは五つもあるから、お正月の食べ物を買うことができるでしょう」とおじいさんは言いました。\n「今晩は雪になるかもしれませんから、早く帰ってくださいね」とおばあさんは言いました。\n\nおじいさんは五つのかさを持って、かさを一つかぶって、家を出ました。そして、町へ売りに行きました。\n\nおじいさんは町で「かさを買いませんか」と言いましたが、誰も買いませんでした。おじいさんは悲しくなって、家へ帰りました。\n\n帰る時、六人のお地蔵さまが立っていました。お地蔵さまは雪で白くなっていました。おじいさんはお地蔵さまを見て、かわいそうだと思いました。\n\n「お地蔵さま、雪で寒いでしょう。このかさをかぶったほうがいいですよ」とおじいさんは言いました。おじいさんは売れなかったかさをお地蔵さまにあげました。でも、お地蔵さまは六人いますが、かさは五つしかありません。おじいさんは「このかさをかぶったらどうですか」と言いました。そして、今かぶっているかさもお地蔵さまにあげました。\n\n家へ帰った時、おばあさんは「おかえりなさい。寒かったでしょう。かさはどうしましたか。おじいさんのかさもありませんね」と言いました。おじいさんはお地蔵さまのことを話しました。おばあさんは「それはいいことをしましたね。お正月の食べ物はいりませんよ」と言いました。おばあさんは笑いました。\n\nその夜、誰かが「おじいさんの家はどこですか。かさのお礼を言いに来ました」と歌っていました。歌は近くなって、おじいさんの家の前まで聞こえてきました。そして、何かを置く音がしました。その後で、何も聞こえなくなりました。\n\nおじいさんは家の前を見ました。そこに、かさをかぶったお地蔵さまがいました。六人のお地蔵さまは山へ歩いて帰りました。そして、家の前に、お正月の食べ物がたくさんありました。おじいさんはお地蔵さまからお正月の食べ物をもらいました。二人はうれしかったです。おしまい。\n",
+      "textoEs": "Hace mucho tiempo, en un lugar, vivían un abuelo y una abuela que no tenían mucho dinero, pero eran amables y bondadosos.\n\nEn Nochevieja, los dos querían comida de Año Nuevo. Por eso, entre los dos hicieron sombreros de paja.\n\n—Como hay cinco sombreros de paja, podemos comprar comida de Año Nuevo, ¿verdad? —dijo el abuelo.\n—Esta noche puede que nieve, así que vuelve pronto, ¿de acuerdo? —dijo la abuela.\n\nEl abuelo, llevando cinco sombreros de paja, se puso uno y salió de casa. Después fue al pueblo a venderlos.\n\nEn el pueblo, el abuelo dijo: —¿No quiere comprar un sombrero de paja? —, pero nadie compró. El abuelo se puso triste y volvió a casa.\n\nCuando volvía, había seis jizō de pie. Los jizō se habían vuelto blancos por la nieve. Al verlos, el abuelo pensó que daban lástima.\n\n—Jizō, con la nieve debe de hacer frío. Es mejor que se ponga este sombrero de paja —dijo el abuelo. El abuelo les dio a los jizō los sombreros de paja que no había podido vender. Pero había seis jizō y solo había cinco sombreros de paja. El abuelo dijo: —¿Qué tal si se pone este sombrero de paja? —. Y luego les dio también el sombrero de paja que llevaba puesto.\n\nCuando volvió a casa, la abuela le dijo: —Bienvenido. Habrá pasado frío, ¿verdad? ¿Qué ha pasado con los sombreros de paja? Tampoco está tu sombrero de paja, ¿eh? —. El abuelo le contó lo de los jizō. La abuela dijo: —¡Qué buena acción has hecho! No hace falta comida de Año Nuevo —. La abuela se rio.\n\nAquella noche, alguien cantaba: —¿Dónde está la casa del abuelo? He venido a dar las gracias por los sombreros de paja —. La canción se acercó y se oyó hasta delante de la casa del abuelo. Luego se oyó el sonido de algo que se ponía. Después, ya no se oyó nada.\n\nEl abuelo miró delante de la casa. Allí estaban los jizō con los sombreros de paja puestos. Los seis jizō volvieron andando a la montaña. Y delante de la casa había mucha comida de Año Nuevo. El abuelo recibió de los jizō la comida de Año Nuevo. Los dos se alegraron. Fin.\n",
+      "preguntas": [
+        "おじいさんとおばあさんは、何を作りましたか。",
+        "おじいさんは町で、どうして悲しくなりましたか。",
+        "帰る時、お地蔵さまはどうなっていましたか。",
+        "おじいさんはお地蔵さまに、何をあげましたか。",
+        "その夜、歌は何と言いましたか。",
+        "家の前に、何がありましたか。"
+      ],
+      "preguntasEs": [
+        "¿Qué hicieron el abuelo y la abuela?",
+        "¿Por qué se entristeció el abuelo en el pueblo?",
+        "Al volver, ¿cómo estaban los jizō?",
+        "¿Qué les dio el abuelo a los jizō?",
+        "¿Qué dijo la canción aquella noche?",
+        "¿Qué había delante de la casa?"
+      ],
+      "vocabulario": [
+        {
+          "literal": "むかしむかし",
+          "lectura": "むかしむかし",
+          "significado": "hace mucho tiempo",
+          "exclusion": true
+        },
+        {
+          "literal": "所",
+          "lectura": "ところ",
+          "significado": "lugar"
+        },
+        {
+          "literal": "お金",
+          "lectura": "おかね",
+          "significado": "dinero"
+        },
+        {
+          "literal": "あまり",
+          "lectura": "あまり",
+          "significado": "no mucho"
+        },
+        {
+          "literal": "親切",
+          "lectura": "しんせつ",
+          "significado": "amable, bondadoso"
+        },
+        {
+          "literal": "おじいさん",
+          "lectura": "おじいさん",
+          "significado": "abuelo; anciano"
+        },
+        {
+          "literal": "おばあさん",
+          "lectura": "おばあさん",
+          "significado": "abuela",
+          "exclusion": true
+        },
+        {
+          "literal": "大晦日",
+          "lectura": "おおみそか",
+          "significado": "Nochevieja",
+          "exclusion": true
+        },
+        {
+          "literal": "お正月",
+          "lectura": "おしょうがつ",
+          "significado": "Año Nuevo"
+        },
+        {
+          "literal": "前",
+          "lectura": "まえ",
+          "significado": "delante"
+        },
+        {
+          "literal": "二人",
+          "lectura": "ふたり",
+          "significado": "dos personas"
+        },
+        {
+          "literal": "食べ物",
+          "lectura": "たべもの",
+          "significado": "comida"
+        },
+        {
+          "literal": "作る",
+          "lectura": "つくる",
+          "significado": "hacer"
+        },
+        {
+          "literal": "持つ",
+          "lectura": "もつ",
+          "significado": "llevar / sostener"
+        },
+        {
+          "literal": "町",
+          "lectura": "まち",
+          "significado": "pueblo"
+        },
+        {
+          "literal": "売る",
+          "lectura": "うる",
+          "significado": "vender"
+        },
+        {
+          "literal": "行く",
+          "lectura": "いく",
+          "significado": "ir"
+        },
+        {
+          "literal": "買う",
+          "lectura": "かう",
+          "significado": "comprar"
+        },
+        {
+          "literal": "言う",
+          "lectura": "いう",
+          "significado": "decir"
+        },
+        {
+          "literal": "今晩",
+          "lectura": "こんばん",
+          "significado": "esta noche"
+        },
+        {
+          "literal": "雪",
+          "lectura": "ゆき",
+          "significado": "nieve"
+        },
+        {
+          "literal": "早い",
+          "lectura": "はやい",
+          "significado": "temprano"
+        },
+        {
+          "literal": "帰る",
+          "lectura": "かえる",
+          "significado": "volver a casa"
+        },
+        {
+          "literal": "家",
+          "lectura": "いえ",
+          "significado": "casa"
+        },
+        {
+          "literal": "出る",
+          "lectura": "でる",
+          "significado": "salir"
+        },
+        {
+          "literal": "後",
+          "lectura": "あと",
+          "significado": "después"
+        },
+        {
+          "literal": "歩く",
+          "lectura": "あるく",
+          "significado": "caminar, andar"
+        },
+        {
+          "literal": "近い",
+          "lectura": "ちかい",
+          "significado": "cerca; cercano"
+        },
+        {
+          "literal": "来る",
+          "lectura": "くる",
+          "significado": "venir"
+        },
+        {
+          "literal": "立つ",
+          "lectura": "たつ",
+          "significado": "levantarse / pararse"
+        },
+        {
+          "literal": "たくさん",
+          "lectura": "たくさん",
+          "significado": "muchos, mucho"
+        },
+        {
+          "literal": "見る",
+          "lectura": "みる",
+          "significado": "ver"
+        },
+        {
+          "literal": "寒い",
+          "lectura": "さむい",
+          "significado": "frío/a (clima)"
+        },
+        {
+          "literal": "かぶる",
+          "lectura": "かぶる",
+          "significado": "ponerse (sombrero)",
+          "exclusion": true
+        },
+        {
+          "literal": "かさ",
+          "lectura": "かさ",
+          "significado": "sombrero de paja",
+          "exclusion": true
+        },
+        {
+          "literal": "お地蔵さま",
+          "lectura": "おじぞうさま",
+          "significado": "Jizo (estatua protectora de los caminos)",
+          "exclusion": true
+        },
+        {
+          "literal": "かわいそう",
+          "lectura": "かわいそう",
+          "significado": "lástima",
+          "exclusion": true
+        },
+        {
+          "literal": "白い",
+          "lectura": "しろい",
+          "significado": "blanco"
+        },
+        {
+          "literal": "話す",
+          "lectura": "はなす",
+          "significado": "hablar"
+        },
+        {
+          "literal": "いい",
+          "lectura": "いい",
+          "significado": "bueno",
+          "exclusion": true
+        },
+        {
+          "literal": "いりません",
+          "lectura": "いりません",
+          "significado": "no hace falta",
+          "exclusion": true
+        },
+        {
+          "literal": "笑う",
+          "lectura": "わらう",
+          "significado": "reír, reírse"
+        },
+        {
+          "literal": "夜",
+          "lectura": "よる",
+          "significado": "noche"
+        },
+        {
+          "literal": "歌",
+          "lectura": "うた",
+          "significado": "canción"
+        },
+        {
+          "literal": "歌う",
+          "lectura": "うたう",
+          "significado": "cantar"
+        },
+        {
+          "literal": "聞こえる",
+          "lectura": "きこえる",
+          "significado": "oírse, ser audible"
+        },
+        {
+          "literal": "何か",
+          "lectura": "なにか",
+          "significado": "algo"
+        },
+        {
+          "literal": "置く",
+          "lectura": "おく",
+          "significado": "poner, colocar"
+        },
+        {
+          "literal": "音",
+          "lectura": "おと",
+          "significado": "sonido"
+        },
+        {
+          "literal": "何も",
+          "lectura": "なにも",
+          "significado": "nada (con negación)"
+        },
+        {
+          "literal": "もらう",
+          "lectura": "もらう",
+          "significado": "recibir (de alguien)"
+        },
+        {
+          "literal": "お礼",
+          "lectura": "おれい",
+          "significado": "agradecimiento, gratitud"
+        },
+        {
+          "literal": "悲しい",
+          "lectura": "かなしい",
+          "significado": "triste"
+        },
+        {
+          "literal": "思う",
+          "lectura": "おもう",
+          "significado": "pensar"
+        },
+        {
+          "literal": "うれしかった",
+          "lectura": "うれしかった",
+          "significado": "se alegraron, estuvieron contentos",
+          "exclusion": true
+        }
+      ],
+      "referencias": [
+        "deseo-hoshii",
+        "cantidad-mo-shika-nai",
+        "conjetura-kamoshiremasen",
+        "sugerencia-tara-dou-desu-ka",
+        "dar-recibir-agemasu-moraimasu",
+        "consejo-houga-ii"
+      ],
+      "nivel": "A2.2",
+      "mapaGramatica": [
+        {
+          "oracion": "大晦日、二人はお正月の食べ物がほしかったです。",
+          "alias": "deseo-hoshii"
+        },
+        {
+          "oracion": "「今晩は雪になるかもしれませんから、早く帰ってくださいね」とおばあさんは言いました。",
+          "alias": "conjetura-kamoshiremasen"
+        },
+        {
+          "oracion": "お地蔵さまは雪で白くなっていました。",
+          "alias": "cambio-estado-narimasu"
+        },
+        {
+          "oracion": "このかさをかぶったほうがいいですよ」とおじいさんは言いました。",
+          "alias": "consejo-houga-ii"
+        },
+        {
+          "oracion": "おじいさんは売れなかったかさをお地蔵さまにあげました。",
+          "alias": "dar-recibir-agemasu-moraimasu"
+        },
+        {
+          "oracion": "でも、お地蔵さまは六人いますが、かさは五つしかありません。",
+          "alias": "cantidad-mo-shika-nai"
+        },
+        {
+          "oracion": "おじいさんは「このかさをかぶったらどうですか」と言いました。",
+          "alias": "sugerencia-tara-dou-desu-ka"
+        },
+        {
+          "oracion": "おじいさんはお地蔵さまのことを話しました。",
+          "alias": "substantivacion-koto"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "ActividadLectura",
+    "metadata": {
       "name": "a2.2-s9-shichinin-no-samurai"
     },
     "data": {
