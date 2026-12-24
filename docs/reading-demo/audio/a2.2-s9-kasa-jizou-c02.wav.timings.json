@@ -1,0 +1,210 @@
+{
+  "audio_file": "a2.2-s9-kasa-jizou-c02.wav",
+  "sample_rate": 44100,
+  "pause_ms": 500,
+  "total_duration_ms": 54469,
+  "sentences": [
+    {
+      "index": 0,
+      "text": "六人のおじぞうさま",
+      "start_ms": 0,
+      "end_ms": 2435,
+      "duration_ms": 2435,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "六人のおじぞうさま",
+          "start_ms": 0,
+          "end_ms": 2435,
+          "duration_ms": 2435
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "かえる時、六人のおじぞうさまが立っていました。",
+      "start_ms": 2935,
+      "end_ms": 8241,
+      "duration_ms": 5306,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "かえる時、",
+          "start_ms": 2935,
+          "end_ms": 4592,
+          "duration_ms": 1657
+        },
+        {
+          "index": 1,
+          "text": "六人のおじぞうさまが立っていました。",
+          "start_ms": 4842,
+          "end_ms": 8241,
+          "duration_ms": 3399
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "おじぞうさまはゆきで白くなっていました。",
+      "start_ms": 8741,
+      "end_ms": 12418,
+      "duration_ms": 3677,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "おじぞうさまはゆきで白くなっていました。",
+          "start_ms": 8741,
+          "end_ms": 12418,
+          "duration_ms": 3677
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "おじいさんはおじぞうさまを見て、かわいそうだと思いました。",
+      "start_ms": 12918,
+      "end_ms": 19152,
+      "duration_ms": 6234,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "おじいさんはおじぞうさまを見て、",
+          "start_ms": 12918,
+          "end_ms": 16235,
+          "duration_ms": 3317
+        },
+        {
+          "index": 1,
+          "text": "かわいそうだと思いました。",
+          "start_ms": 16485,
+          "end_ms": 19152,
+          "duration_ms": 2667
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "「おじぞうさま、ゆきでさむいでしょう。",
+      "start_ms": 19652,
+      "end_ms": 23972,
+      "duration_ms": 4320,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "「おじぞうさま、",
+          "start_ms": 19652,
+          "end_ms": 21391,
+          "duration_ms": 1739
+        },
+        {
+          "index": 1,
+          "text": "ゆきでさむいでしょう。",
+          "start_ms": 21641,
+          "end_ms": 23972,
+          "duration_ms": 2331
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "このかさをかぶったほうがいいですよ」とおじいさんは言いました。",
+      "start_ms": 24472,
+      "end_ms": 29415,
+      "duration_ms": 4943,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "このかさをかぶったほうがいいですよ」とおじいさんは言いました。",
+          "start_ms": 24472,
+          "end_ms": 29415,
+          "duration_ms": 4943
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "おじいさんは売れなかったかさをおじぞうさまにあげました。",
+      "start_ms": 29915,
+      "end_ms": 34986,
+      "duration_ms": 5071,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "おじいさんは売れなかったかさをおじぞうさまにあげました。",
+          "start_ms": 29915,
+          "end_ms": 34986,
+          "duration_ms": 5071
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "でも、おじぞうさまは六人いますが、かさは五つしかありません。",
+      "start_ms": 35486,
+      "end_ms": 42861,
+      "duration_ms": 7375,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "でも、",
+          "start_ms": 35486,
+          "end_ms": 36481,
+          "duration_ms": 995
+        },
+        {
+          "index": 1,
+          "text": "おじぞうさまは六人いますが、",
+          "start_ms": 36731,
+          "end_ms": 39607,
+          "duration_ms": 2876
+        },
+        {
+          "index": 2,
+          "text": "かさは五つしかありません。",
+          "start_ms": 39857,
+          "end_ms": 42861,
+          "duration_ms": 3004
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "おじいさんは「このかさをかぶったらどうですか」と言いました。",
+      "start_ms": 43361,
+      "end_ms": 48211,
+      "duration_ms": 4850,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "おじいさんは「このかさをかぶったらどうですか」と言いました。",
+          "start_ms": 43361,
+          "end_ms": 48211,
+          "duration_ms": 4850
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "そして、今かぶっているかさもおじぞうさまにあげました。",
+      "start_ms": 48711,
+      "end_ms": 54469,
+      "duration_ms": 5758,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "そして、",
+          "start_ms": 48711,
+          "end_ms": 50066,
+          "duration_ms": 1355
+        },
+        {
+          "index": 1,
+          "text": "今かぶっているかさもおじぞうさまにあげました。",
+          "start_ms": 50316,
+          "end_ms": 54469,
+          "duration_ms": 4153
+        }
+      ]
+    }
+  ]
+}
