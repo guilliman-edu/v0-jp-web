@@ -1,0 +1,346 @@
+{
+  "audio_file": "a2.2-s12-navidad.wav",
+  "sample_rate": 44100,
+  "pause_ms": 500,
+  "total_duration_ms": 88767,
+  "sentences": [
+    {
+      "index": 0,
+      "text": "とうじの話",
+      "start_ms": 0,
+      "end_ms": 1936,
+      "duration_ms": 1936,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "とうじの話",
+          "start_ms": 0,
+          "end_ms": 1936,
+          "duration_ms": 1936
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "text": "とうじは、一年で一番、よるが長くて、ひるがみじかいひです。",
+      "start_ms": 2436,
+      "end_ms": 11346,
+      "duration_ms": 8910,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "とうじは、",
+          "start_ms": 2436,
+          "end_ms": 3942,
+          "duration_ms": 1506
+        },
+        {
+          "index": 1,
+          "text": "一年で一番、",
+          "start_ms": 4192,
+          "end_ms": 6499,
+          "duration_ms": 2307
+        },
+        {
+          "index": 2,
+          "text": "よるが長くて、",
+          "start_ms": 6749,
+          "end_ms": 8673,
+          "duration_ms": 1924
+        },
+        {
+          "index": 3,
+          "text": "ひるがみじかいひです。",
+          "start_ms": 8923,
+          "end_ms": 11346,
+          "duration_ms": 2423
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "毎年、十二月の二十一ひか二十二ひです。",
+      "start_ms": 11846,
+      "end_ms": 17732,
+      "duration_ms": 5886,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "毎年、",
+          "start_ms": 11846,
+          "end_ms": 13422,
+          "duration_ms": 1576
+        },
+        {
+          "index": 1,
+          "text": "十二月の二十一ひか二十二ひです。",
+          "start_ms": 13672,
+          "end_ms": 17732,
+          "duration_ms": 4060
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "このひから、ひるが少しずつ長くなります。",
+      "start_ms": 18232,
+      "end_ms": 23387,
+      "duration_ms": 5155,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "このひから、",
+          "start_ms": 18232,
+          "end_ms": 19831,
+          "duration_ms": 1599
+        },
+        {
+          "index": 1,
+          "text": "ひるが少しずつ長くなります。",
+          "start_ms": 20081,
+          "end_ms": 23387,
+          "duration_ms": 3306
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "とうじには、かぼちゃをたべるしゅうかんがあります。",
+      "start_ms": 23887,
+      "end_ms": 28856,
+      "duration_ms": 4969,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "とうじには、",
+          "start_ms": 23887,
+          "end_ms": 25498,
+          "duration_ms": 1611
+        },
+        {
+          "index": 1,
+          "text": "かぼちゃをたべるしゅうかんがあります。",
+          "start_ms": 25748,
+          "end_ms": 28856,
+          "duration_ms": 3108
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "かぼちゃは夏から秋にとれるやさいです。",
+      "start_ms": 29356,
+      "end_ms": 33231,
+      "duration_ms": 3875,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "かぼちゃは夏から秋にとれるやさいです。",
+          "start_ms": 29356,
+          "end_ms": 33231,
+          "duration_ms": 3875
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "涼しい場所で長くほぞんできますから、ふゆにやさいがすくない時、むかしの人はかぼちゃを食べていました。",
+      "start_ms": 33731,
+      "end_ms": 44845,
+      "duration_ms": 11114,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "涼しい場所で長くほぞんできますから、",
+          "start_ms": 33731,
+          "end_ms": 37687,
+          "duration_ms": 3956
+        },
+        {
+          "index": 1,
+          "text": "ふゆにやさいがすくない時、",
+          "start_ms": 37937,
+          "end_ms": 40697,
+          "duration_ms": 2760
+        },
+        {
+          "index": 2,
+          "text": "むかしの人はかぼちゃを食べていました。",
+          "start_ms": 40947,
+          "end_ms": 44845,
+          "duration_ms": 3898
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "かぼちゃはビタミンが多いやさいです。",
+      "start_ms": 45345,
+      "end_ms": 49197,
+      "duration_ms": 3852,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "かぼちゃはビタミンが多いやさいです。",
+          "start_ms": 45345,
+          "end_ms": 49197,
+          "duration_ms": 3852
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "もう一つのしゅうかんはゆずゆです。",
+      "start_ms": 49697,
+      "end_ms": 53316,
+      "duration_ms": 3619,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "もう一つのしゅうかんはゆずゆです。",
+          "start_ms": 49697,
+          "end_ms": 53316,
+          "duration_ms": 3619
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "ゆずゆは、ゆずを入れたおふろです。",
+      "start_ms": 53816,
+      "end_ms": 58251,
+      "duration_ms": 4435,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "ゆずゆは、",
+          "start_ms": 53816,
+          "end_ms": 55438,
+          "duration_ms": 1622
+        },
+        {
+          "index": 1,
+          "text": "ゆずを入れたおふろです。",
+          "start_ms": 55688,
+          "end_ms": 58251,
+          "duration_ms": 2563
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "ゆずのしゅうかくは十一月から十二月です。",
+      "start_ms": 58751,
+      "end_ms": 63508,
+      "duration_ms": 4757,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "ゆずのしゅうかくは十一月から十二月です。",
+          "start_ms": 58751,
+          "end_ms": 63508,
+          "duration_ms": 4757
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "text": "おふろはいいにおいになって、からだがあたたかくなります。",
+      "start_ms": 64008,
+      "end_ms": 69616,
+      "duration_ms": 5608,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "おふろはいいにおいになって、",
+          "start_ms": 64008,
+          "end_ms": 66513,
+          "duration_ms": 2505
+        },
+        {
+          "index": 1,
+          "text": "からだがあたたかくなります。",
+          "start_ms": 66763,
+          "end_ms": 69616,
+          "duration_ms": 2853
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "text": "むかしの人は、ゆずがからだにいいことを知っていました。",
+      "start_ms": 70116,
+      "end_ms": 75654,
+      "duration_ms": 5538,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "むかしの人は、",
+          "start_ms": 70116,
+          "end_ms": 71994,
+          "duration_ms": 1878
+        },
+        {
+          "index": 1,
+          "text": "ゆずがからだにいいことを知っていました。",
+          "start_ms": 72244,
+          "end_ms": 75654,
+          "duration_ms": 3410
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "text": "みなさんも、あたたかいゆずゆに入れるといいですね。",
+      "start_ms": 76154,
+      "end_ms": 81077,
+      "duration_ms": 4923,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "みなさんも、",
+          "start_ms": 76154,
+          "end_ms": 77475,
+          "duration_ms": 1321
+        },
+        {
+          "index": 1,
+          "text": "あたたかいゆずゆに入れるといいですね。",
+          "start_ms": 77725,
+          "end_ms": 81077,
+          "duration_ms": 3352
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "text": "とうじのひは、かぼちゃを食べて、ゆずゆに入ったほうがいいです。",
+      "start_ms": 81577,
+      "end_ms": 88767,
+      "duration_ms": 7190,
+      "clauses": [
+        {
+          "index": 0,
+          "text": "とうじのひは、",
+          "start_ms": 81577,
+          "end_ms": 83327,
+          "duration_ms": 1750
+        },
+        {
+          "index": 1,
+          "text": "かぼちゃを食べて、",
+          "start_ms": 83577,
+          "end_ms": 85559,
+          "duration_ms": 1982
+        },
+        {
+          "index": 2,
+          "text": "ゆずゆに入ったほうがいいです。",
+          "start_ms": 85809,
+          "end_ms": 88767,
+          "duration_ms": 2958
+        }
+      ]
+    }
+  ]
+}

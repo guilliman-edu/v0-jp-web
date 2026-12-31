@@ -5157,6 +5157,196 @@
     "apiVersion": "v1",
     "kind": "ActividadLectura",
     "metadata": {
+      "name": "a2.2-s12-navidad"
+    },
+    "data": {
+      "genero": "practica",
+      "titulo": "冬至の話",
+      "tituloEs": "La historia del solsticio de invierno",
+      "procedencia": "Adaptación educativa a A2.2 del artículo «【冬至とは】2026年はいつ？かぼちゃを食べる理由や柚子湯に入る風習など解説！» (じゃらんニュース, https://www.jalan.net/news/article/481354/).",
+      "modoFurigana": "templado",
+      "furiganaList": [
+        "冬至",
+        "かぼちゃ",
+        "柚子",
+        "柚子湯",
+        "ビタミン",
+        "保存",
+        "収穫",
+        "昼"
+      ],
+      "ilustracion": {
+        "escena": "toji",
+        "alt": "Bodegón de invierno con el rótulo とうじ: una calabaza naranja con un trozo cortado en primer plano, un baño de madera con yuzu flotando y vapor, tres yuzu con hojas sobre el suelo y un sol pálido al fondo.",
+        "ruta": "lectura/imagenes/a2.2-s12-navidad.webp"
+      },
+      "nombres_propios": [],
+      "texto": "冬至は、一年で一番、夜が長くて、昼が短い日です。毎年、十二月の二十一日か二十二日です。この日から、昼が少しずつ長くなります。\n\n冬至には、かぼちゃを食べる習慣があります。かぼちゃは夏から秋にとれる野菜です。涼しい場所で長く保存できますから、冬に野菜が少ない時、昔の人はかぼちゃを食べていました。かぼちゃはビタミンが多い野菜です。\n\nもう一つの習慣は柚子湯です。柚子湯は、柚子を入れたお風呂です。柚子の収穫は十一月から十二月です。お風呂はいいにおいになって、からだがあたたかくなります。昔の人は、柚子がからだにいいことを知っていました。\n\nみなさんも、あたたかい柚子湯に入れるといいですね。冬至の日は、かぼちゃを食べて、柚子湯に入ったほうがいいです。\n",
+      "textoEs": "El solsticio de invierno es el día del año en que la noche es más larga y el día es más corto. Cada año cae el 21 o el 22 de diciembre. A partir de este día, el día se alarga poco a poco.\n\nEn el solsticio de invierno existe la costumbre de comer calabaza. La calabaza es una verdura que se recolecta del verano al otoño. Como se puede conservar mucho tiempo en un lugar fresco, cuando en invierno hay pocas verduras, hace mucho tiempo la gente comía calabaza. La calabaza es una verdura con muchas vitaminas.\n\nOtra costumbre es el yuzuyu (baño de yuzu). El yuzuyu es un baño en el que se ha puesto yuzu. La cosecha de los yuzu es de noviembre a diciembre. El baño adquiere un buen olor y el cuerpo se calienta. Hace mucho tiempo, la gente sabía que el yuzu era bueno para el cuerpo.\n\nOjalá vosotros también podáis bañaros en un yuzuyu caliente. El día del solsticio de invierno, es mejor comer calabaza y bañarse en yuzuyu.\n",
+      "preguntas": [
+        "冬至は、どんな日ですか。",
+        "冬至は、毎年、いつですか。",
+        "冬至の日から、昼はどうなりますか。",
+        "冬に野菜が少ない時、昔の人は何を食べていましたか。",
+        "柚子の収穫は、いつですか。",
+        "柚子をお風呂に入れて、からだはどうなりますか。",
+        "冬至の日は、何を食べて、何に入ったほうがいいですか。"
+      ],
+      "preguntasEs": [
+        "¿Qué día es el solsticio de invierno?",
+        "¿Cuándo es el solsticio de invierno cada año?",
+        "¿Qué pasa con las horas de luz a partir del solsticio de invierno?",
+        "Cuando en invierno había pocas verduras, ¿qué comía la gente hace mucho tiempo?",
+        "¿Cuándo es la cosecha de los yuzu?",
+        "Al meter yuzu en el baño, ¿qué le pasa al cuerpo?",
+        "El día del solsticio de invierno, ¿qué es mejor comer y en qué es mejor bañarse?"
+      ],
+      "vocabulario": [
+        {
+          "literal": "冬至",
+          "lectura": "とうじ",
+          "significado": "solsticio de invierno",
+          "exclusion": true
+        },
+        {
+          "literal": "かぼちゃ",
+          "lectura": "かぼちゃ",
+          "significado": "calabaza",
+          "exclusion": true
+        },
+        {
+          "literal": "柚子",
+          "lectura": "ゆず",
+          "significado": "yuzu",
+          "exclusion": true
+        },
+        {
+          "literal": "柚子湯",
+          "lectura": "ゆずゆ",
+          "significado": "baño de yuzu",
+          "exclusion": true
+        },
+        {
+          "literal": "ビタミン",
+          "lectura": "びたみん",
+          "significado": "vitamina",
+          "exclusion": true
+        },
+        {
+          "literal": "保存",
+          "lectura": "ほぞん",
+          "significado": "conservación",
+          "exclusion": true
+        },
+        {
+          "literal": "収穫",
+          "lectura": "しゅうかく",
+          "significado": "cosecha",
+          "exclusion": true
+        },
+        {
+          "literal": "昼",
+          "lectura": "ひる",
+          "significado": "día; horas de luz",
+          "exclusion": true
+        },
+        {
+          "literal": "冬",
+          "lectura": "ふゆ",
+          "significado": "invierno"
+        },
+        {
+          "literal": "夜",
+          "lectura": "よる",
+          "significado": "noche"
+        },
+        {
+          "literal": "日",
+          "lectura": "ひ",
+          "significado": "día; sol"
+        },
+        {
+          "literal": "短い",
+          "lectura": "みじかい",
+          "significado": "corto"
+        },
+        {
+          "literal": "野菜",
+          "lectura": "やさい",
+          "significado": "verdura"
+        },
+        {
+          "literal": "習慣",
+          "lectura": "しゅうかん",
+          "significado": "costumbre; hábito"
+        },
+        {
+          "literal": "食べる",
+          "lectura": "たべる",
+          "significado": "comer"
+        },
+        {
+          "literal": "昔",
+          "lectura": "むかし",
+          "significado": "hace mucho tiempo, tiempos pasados"
+        },
+        {
+          "literal": "少ない",
+          "lectura": "すくない",
+          "significado": "poco, escaso"
+        },
+        {
+          "literal": "お風呂",
+          "lectura": "おふろ",
+          "significado": "baño"
+        }
+      ],
+      "referencias": [
+        "subordinada-toki",
+        "deseo-to-ii",
+        "consejo-houga-ii"
+      ],
+      "nivel": "A2.2",
+      "mapaGramatica": [
+        {
+          "oracion": "冬至は、一年で一番、夜が長くて、昼が短い日です。",
+          "alias": "combinar-adjetivos"
+        },
+        {
+          "oracion": "この日から、昼が少しずつ長くなります。",
+          "alias": "cambio-estado-narimasu"
+        },
+        {
+          "oracion": "冬至には、かぼちゃを食べる習慣があります。",
+          "alias": "subordinadas-modificar-sustantivo"
+        },
+        {
+          "oracion": "かぼちゃは夏から秋にとれる野菜です。",
+          "alias": "subordinadas-modificar-sustantivo"
+        },
+        {
+          "oracion": "涼しい場所で長く保存できますから、冬に野菜が少ない時、昔の人はかぼちゃを食べていました。",
+          "alias": "subordinada-toki"
+        },
+        {
+          "oracion": "お風呂はいいにおいになって、からだがあたたかくなります。",
+          "alias": "cambio-estado-narimasu"
+        },
+        {
+          "oracion": "みなさんも、あたたかい柚子湯に入れるといいですね。",
+          "alias": "deseo-to-ii"
+        },
+        {
+          "oracion": "冬至の日は、かぼちゃを食べて、柚子湯に入ったほうがいいです。",
+          "alias": "consejo-houga-ii"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "ActividadLectura",
+    "metadata": {
       "name": "a2.2-s12-nobita"
     },
     "data": {
